@@ -29,6 +29,7 @@ interface SimulatorState {
   clockValid: boolean;
   meterValid: boolean;
   temperatureValid: boolean;
+  temperatureC: number | null;
   timeValid: boolean;
   timeSource: "sntp" | "api" | "mqtt" | "manual" | "none";
   lastSync: string | null;
@@ -56,6 +57,7 @@ export class SimulatedDevice {
       clockValid: true,
       meterValid: true,
       temperatureValid: true,
+      temperatureC: 42.5,
       timeValid: options.startTimeValid ?? true,
       timeSource: (options.startTimeValid ?? true) ? "sntp" : "none",
       lastSync: (options.startTimeValid ?? true) ? new Date().toISOString() : null,
@@ -360,7 +362,8 @@ export class SimulatedDevice {
       state_version: this.state.stateVersion,
       clock_valid: this.state.clockValid,
       meter_valid: this.state.meterValid,
-      temperature_valid: this.state.temperatureValid
+      temperature_valid: this.state.temperatureValid,
+      temperature_c: this.state.temperatureC
     };
   }
 

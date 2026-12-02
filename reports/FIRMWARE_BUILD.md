@@ -1,7 +1,7 @@
 # Firmware Build — ESP-IDF v6.1 / ESP32-S3
 
 **Status:** `PASS` (target build only)
-**Date:** 2026-11-16
+**Date:** 2026-12-02
 **Design revision:** `REV_D_CORE_ONLY`
 
 ## Result
@@ -17,10 +17,10 @@
 | Command | `powershell -ExecutionPolicy Bypass -File scripts\build_firmware.ps1` |
 | Exit code | 0 |
 | Binary | `firmware/build/smartplug.bin` (mirror: `D:\AI INSTALLS\artifacts\smartplug.bin`) |
-| Size | 264,544 bytes (0x40960) |
-| SHA-256 | `D8D6E81D32F97D9ED1232321D88DD9622CD52A2FA8B9E907D150E455C8D5D4DD` |
+| Size | 265,824 bytes (0x40E60) |
+| SHA-256 | `9D4255E7F8E7112B15CEEB66381C639790A6BE1A8B4D12DE9E29A22D3C275139` |
 | Log | `reports/logs/firmware-idf-build.log` |
-| Partition free | 0x5D1010 of 0x600000 bytes (97%) |
+| Partition free | 0x5BF1A0 of 0x600000 bytes (96%) |
 | Bootloader free | 0x2D30 of 0x8000 bytes (35%) |
 
 **Reproducibility note:** the hash is per-build, not a byte-for-byte reproducibility
@@ -38,7 +38,7 @@ Project build complete. To flash, run:
 ## What this proves
 
 - The portable core (`firmware/core`) compiles as an ESP-IDF component.
-- The minimal app (`firmware/main/app_main.c`) compiles and links for ESP32-S3.
+- The minimal app (`firmware/main/app_main.c`) and DS18B20 driver (`firmware/main/ds18b20.c`) compile and link for ESP32-S3.
 - The dual-OTA partition table and `sdkconfig.defaults` are accepted.
 - A real `.bin` exists with the hash above.
 
@@ -47,6 +47,7 @@ Project build complete. To flash, run:
 - No board was flashed.
 - No boot waveform, relay timing, or boot-safe GPIO behavior was measured.
 - PZEM, OLED, RGB, RTC, Wi-Fi, MQTT, OTA, and provisioning are not integrated.
+- The DS18B20 rework, 1-Wire read, CRC, and 24 h soak were not physically tested.
 - No thermal, isolation, PE, or mains test was performed.
 - The binary is **not** released for use or fabrication.
 

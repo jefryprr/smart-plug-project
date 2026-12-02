@@ -25,7 +25,7 @@
 
 /* CORE-only external interface. No OLED, RTC, or external RGB. */
 #define PIN_RELAY_CTRL 4
-#define PIN_RELAY_FEEDBACK 11
+#define PIN_TEMP_DS18B20 11
 #define PIN_BUTTON 5
 #define PIN_PZEM_TX 17
 #define PIN_PZEM_RX 18
@@ -40,8 +40,13 @@
 #define TIME_SNTP_SERVER_1 "pool.ntp.org"
 #define TIME_SNTP_SERVER_2 "time.google.com"
 
-/* No temperature sensor is installed. Thermal protection is hardware only
- * (fuse + one-shot thermal cutoff). Do not define a temperature GPIO. */
+/* DS18B20 temperature sensor on GPIO11 / J1A pin 17.
+ * 1-Wire, 3.3 V, external 4.7k pull-up to 3.3 V required.
+ * This is a monitoring sensor, not a safety-rated thermal protector.
+ * The hardware TCO/fuse remain the safety protection. */
+#define TEMP_WARN_C 70.0f
+#define TEMP_VALID_MIN_C (-40.0f)
+#define TEMP_VALID_MAX_C 125.0f
 
 /*
  * Relay module: common 2-channel 5 V optocoupler module, OFF-BOARD.

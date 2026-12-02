@@ -30,6 +30,7 @@ interface DeviceState {
   clock_valid: boolean;
   meter_valid: boolean;
   temperature_valid: boolean;
+  temperature_c?: number | null;
   time_valid?: boolean;
   time_source?: "sntp" | "api" | "mqtt" | "manual" | "none";
   last_sync?: string | null;
@@ -411,6 +412,22 @@ export default function App() {
               <Text style={styles.muted}>Belum ada telemetry. Nilai tidak ditampilkan sebagai nol.</Text>
             )}
             <Text style={styles.hint}>Sampel: {telemetry ? formatTime(telemetry.sampled_at) : "—"}. Estimasi biaya bukan tagihan PLN.</Text>
+
+            <Text style={styles.sectionTitle}>Suhu perangkat</Text>
+            <View style={styles.grid}>
+              <Reading
+                label="Suhu"
+                value={
+                  selected.state.temperature_valid && typeof selected.state.temperature_c === "number"
+                    ? `${formatNumber(selected.state.temperature_c, 1)} °C`
+                    : "—"
+                }
+              />
+              <Reading label="Sensor" value={selected.state.temperature_valid ? "VALID" : "TIDAK VALID"} />
+            </View>
+            <Text style={styles.hint}>
+              DS18B20 pada GPIO11. Monitoring, bukan proteksi safety-rated; TCO/fuse tetap proteksi hardware.
+            </Text>
 
             <Text style={styles.sectionTitle}>Event terbaru</Text>
             {events.length === 0 ? <Text style={styles.muted}>Belum ada event.</Text> : null}

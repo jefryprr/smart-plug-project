@@ -18,7 +18,7 @@
 | Time | SNTP + NVS last-known + API/MQTT/manual; no RTC hardware; invalid time blocks schedules | SELV |
 | Network/backend | MQTT, API, DB, web, Android, notifications | Cloud/LAN |
 | Power controller | Priority, lockout, fail-safe | Firmware |
-| Safety monitor | Meter validity; **no temperature sensor**; fuse + one-shot TCO are hardware protection | Firmware + hardware |
+| Safety monitor | Meter validity; DS18B20 temperature validity/telemetry on GPIO11; fuse + one-shot TCO remain hardware protection | Firmware + hardware |
 
 ## 2. Data flow
 

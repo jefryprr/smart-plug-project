@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-11-27T10:25:09.976339</dc:date>
+    <dc:date>2026-12-02T19:28:08.713717</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -1025,7 +1025,7 @@ L 367.56 242.82
 L 367.56 68.184 
 L 34.92 68.184 
 z
-" clip-path="url(#p80430bc212)" style="fill: #ffffff; stroke: #e53e3e; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: #ffffff; stroke: #e53e3e; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 34.92 364.788 
@@ -1033,7 +1033,7 @@ L 367.56 364.788
 L 367.56 256.68 
 L 34.92 256.68 
 z
-" clip-path="url(#p80430bc212)" style="fill: #ffffff; stroke: #cbd5e0; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: #ffffff; stroke: #cbd5e0; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 34.92 492.3 
@@ -1041,7 +1041,7 @@ L 367.56 492.3
 L 367.56 378.648 
 L 34.92 378.648 
 z
-" clip-path="url(#p80430bc212)" style="fill: #ffffff; stroke: #e53e3e; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: #ffffff; stroke: #e53e3e; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 384.192 558.828 
@@ -1049,7 +1049,7 @@ L 727.92 558.828
 L 727.92 68.184 
 L 384.192 68.184 
 z
-" clip-path="url(#p80430bc212)" style="fill: #ffffff; stroke: #cbd5e0; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: #ffffff; stroke: #cbd5e0; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 739.008 375.876 
@@ -1057,7 +1057,7 @@ L 1088.28 375.876
 L 1088.28 68.184 
 L 739.008 68.184 
 z
-" clip-path="url(#p80430bc212)" style="fill: #ffffff; stroke: #38a169; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: #ffffff; stroke: #38a169; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 739.008 561.6 
@@ -1065,7 +1065,7 @@ L 1088.28 561.6
 L 1088.28 392.508 
 L 739.008 392.508 
 z
-" clip-path="url(#p80430bc212)" style="fill: #ffffff; stroke: #cbd5e0; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: #ffffff; stroke: #cbd5e0; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 34.92 658.62 
@@ -1073,7 +1073,7 @@ L 1088.28 658.62
 L 1088.28 583.776 
 L 34.92 583.776 
 z
-" clip-path="url(#p80430bc212)" style="fill: #fff5f5; stroke: #e53e3e; stroke-linejoin: miter"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: #fff5f5; stroke: #e53e3e; stroke-linejoin: miter"/>
    </g>
    <g id="text_3">
     <!-- DO NOT ENERGIZE FROM MAINS until an engineer has reviewed this schematic, the PCB, the enclosure, and the harness, and until PE continuity, hipot/leakage, and thermal/load tests pass. -->
@@ -2386,57 +2386,57 @@ Q 882.0432 25.4952 882.0432 29.376
 L 882.0432 51.552 
 Q 882.0432 55.4328 885.924 55.4328 
 z
-" clip-path="url(#p80430bc212)" style="fill: #fff5f5; stroke: #e53e3e; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: #fff5f5; stroke: #e53e3e; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 744.552 425.772 
 L 1079.964 425.772 
-" clip-path="url(#p80430bc212)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 744.552 440.7408 
 L 1079.964 440.7408 
-" clip-path="url(#p80430bc212)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 744.552 455.7096 
 L 1079.964 455.7096 
-" clip-path="url(#p80430bc212)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
     <path d="M 744.552 470.6784 
 L 1079.964 470.6784 
-" clip-path="url(#p80430bc212)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
     <path d="M 744.552 485.6472 
 L 1079.964 485.6472 
-" clip-path="url(#p80430bc212)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_6">
     <path d="M 744.552 500.616 
 L 1079.964 500.616 
-" clip-path="url(#p80430bc212)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_7">
     <path d="M 744.552 515.5848 
 L 1079.964 515.5848 
-" clip-path="url(#p80430bc212)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_8">
     <path d="M 744.552 530.5536 
 L 1079.964 530.5536 
-" clip-path="url(#p80430bc212)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_9">
     <path d="M 744.552 545.5224 
 L 1079.964 545.5224 
-" clip-path="url(#p80430bc212)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_10">
     <path d="M 744.552 560.4912 
 L 1079.964 560.4912 
-" clip-path="url(#p80430bc212)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
+" clip-path="url(#pa9d46fe1cd)" style="fill: none; stroke: #e2e8f0; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="text_6">
     <!-- NOT FOR USE / NOT FOR FABRICATION -->
@@ -5921,10 +5921,70 @@ z
      <use xlink:href="#DejaVuSansMono-5c" transform="translate(2829.546875 0)"/>
      <use xlink:href="#DejaVuSansMono-11" transform="translate(2889.75 0)"/>
     </g>
+    <!--    Solder DS18B20 3-wire to J1A 1/2/17/22 + 4.7k pull-up. -->
+    <g style="fill: #1a202c" transform="translate(390.8448 242.376644) scale(0.058 -0.058)">
+     <use xlink:href="#DejaVuSansMono-3"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(120.40625 0)"/>
+     <use xlink:href="#DejaVuSansMono-36" transform="translate(180.609375 0)"/>
+     <use xlink:href="#DejaVuSansMono-52" transform="translate(240.8125 0)"/>
+     <use xlink:href="#DejaVuSansMono-4f" transform="translate(301.015625 0)"/>
+     <use xlink:href="#DejaVuSansMono-47" transform="translate(361.21875 0)"/>
+     <use xlink:href="#DejaVuSansMono-48" transform="translate(421.421875 0)"/>
+     <use xlink:href="#DejaVuSansMono-55" transform="translate(481.625 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(541.828125 0)"/>
+     <use xlink:href="#DejaVuSansMono-27" transform="translate(602.03125 0)"/>
+     <use xlink:href="#DejaVuSansMono-36" transform="translate(662.234375 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(722.4375 0)"/>
+     <use xlink:href="#DejaVuSansMono-1b" transform="translate(782.640625 0)"/>
+     <use xlink:href="#DejaVuSansMono-25" transform="translate(842.84375 0)"/>
+     <use xlink:href="#DejaVuSansMono-15" transform="translate(903.046875 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(963.25 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(1023.453125 0)"/>
+     <use xlink:href="#DejaVuSansMono-16" transform="translate(1083.65625 0)"/>
+     <use xlink:href="#DejaVuSansMono-10" transform="translate(1143.859375 0)"/>
+     <use xlink:href="#DejaVuSansMono-5a" transform="translate(1204.0625 0)"/>
+     <use xlink:href="#DejaVuSansMono-4c" transform="translate(1264.265625 0)"/>
+     <use xlink:href="#DejaVuSansMono-55" transform="translate(1324.46875 0)"/>
+     <use xlink:href="#DejaVuSansMono-48" transform="translate(1384.671875 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(1444.875 0)"/>
+     <use xlink:href="#DejaVuSansMono-57" transform="translate(1505.078125 0)"/>
+     <use xlink:href="#DejaVuSansMono-52" transform="translate(1565.28125 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(1625.484375 0)"/>
+     <use xlink:href="#DejaVuSansMono-2d" transform="translate(1685.6875 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(1745.890625 0)"/>
+     <use xlink:href="#DejaVuSansMono-24" transform="translate(1806.09375 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(1866.296875 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(1926.5 0)"/>
+     <use xlink:href="#DejaVuSansMono-12" transform="translate(1986.703125 0)"/>
+     <use xlink:href="#DejaVuSansMono-15" transform="translate(2046.90625 0)"/>
+     <use xlink:href="#DejaVuSansMono-12" transform="translate(2107.109375 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(2167.3125 0)"/>
+     <use xlink:href="#DejaVuSansMono-1a" transform="translate(2227.515625 0)"/>
+     <use xlink:href="#DejaVuSansMono-12" transform="translate(2287.71875 0)"/>
+     <use xlink:href="#DejaVuSansMono-15" transform="translate(2347.921875 0)"/>
+     <use xlink:href="#DejaVuSansMono-15" transform="translate(2408.125 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(2468.328125 0)"/>
+     <use xlink:href="#DejaVuSansMono-e" transform="translate(2528.53125 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(2588.734375 0)"/>
+     <use xlink:href="#DejaVuSansMono-17" transform="translate(2648.9375 0)"/>
+     <use xlink:href="#DejaVuSansMono-11" transform="translate(2709.140625 0)"/>
+     <use xlink:href="#DejaVuSansMono-1a" transform="translate(2769.34375 0)"/>
+     <use xlink:href="#DejaVuSansMono-4e" transform="translate(2829.546875 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(2889.75 0)"/>
+     <use xlink:href="#DejaVuSansMono-53" transform="translate(2949.953125 0)"/>
+     <use xlink:href="#DejaVuSansMono-58" transform="translate(3010.15625 0)"/>
+     <use xlink:href="#DejaVuSansMono-4f" transform="translate(3070.359375 0)"/>
+     <use xlink:href="#DejaVuSansMono-4f" transform="translate(3130.5625 0)"/>
+     <use xlink:href="#DejaVuSansMono-10" transform="translate(3190.765625 0)"/>
+     <use xlink:href="#DejaVuSansMono-58" transform="translate(3250.96875 0)"/>
+     <use xlink:href="#DejaVuSansMono-53" transform="translate(3311.171875 0)"/>
+     <use xlink:href="#DejaVuSansMono-11" transform="translate(3371.375 0)"/>
+    </g>
     <!--  -->
-    <g style="fill: #1a202c" transform="translate(390.8448 240.7608) scale(0.058 -0.058)"/>
+    <g style="fill: #1a202c" transform="translate(390.8448 248.4168) scale(0.058 -0.058)"/>
     <!-- 8. Wire PZEM: L/N sense from TB2; CT only L; -->
-    <g style="fill: #1a202c" transform="translate(390.8448 250.032644) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(390.8448 257.688644) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-1b"/>
      <use xlink:href="#DejaVuSansMono-11" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(120.40625 0)"/>
@@ -5971,7 +6031,7 @@ z
      <use xlink:href="#DejaVuSansMono-1e" transform="translate(2588.734375 0)"/>
     </g>
     <!--    5V/GND from PSU J7; TX/RX to CAR J2. -->
-    <g style="fill: #1a202c" transform="translate(390.8448 257.869894) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(390.8448 265.525894) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-3"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(120.40625 0)"/>
@@ -6013,9 +6073,9 @@ z
      <use xlink:href="#DejaVuSansMono-11" transform="translate(2287.71875 0)"/>
     </g>
     <!--  -->
-    <g style="fill: #1a202c" transform="translate(390.8448 263.7288) scale(0.058 -0.058)"/>
+    <g style="fill: #1a202c" transform="translate(390.8448 271.3848) scale(0.058 -0.058)"/>
     <!-- 9. Verify no mains wire enters the SELV carrier. -->
-    <g style="fill: #1a202c" transform="translate(390.8448 272.985238) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(390.8448 280.641238) scale(0.058 -0.058)">
      <defs>
       <path id="DejaVuSansMono-1c" d="M 1863 2069 
 Q 2266 2069 2495 2359 
@@ -6098,7 +6158,7 @@ z
      <use xlink:href="#DejaVuSansMono-11" transform="translate(2829.546875 0)"/>
     </g>
     <!--    Keep mains/SELV clearance; add strain relief. -->
-    <g style="fill: #1a202c" transform="translate(390.8448 280.656644) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(390.8448 288.312644) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-3"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(120.40625 0)"/>
@@ -6149,9 +6209,9 @@ z
      <use xlink:href="#DejaVuSansMono-11" transform="translate(2829.546875 0)"/>
     </g>
     <!--  -->
-    <g style="fill: #1a202c" transform="translate(390.8448 286.6968) scale(0.058 -0.058)"/>
+    <g style="fill: #1a202c" transform="translate(390.8448 294.3528) scale(0.058 -0.058)"/>
     <!-- 10. Fit gasket, gland, socket, lid. Torque terminals. -->
-    <g style="fill: #1a202c" transform="translate(390.8448 295.948706) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(390.8448 303.604706) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-14"/>
      <use xlink:href="#DejaVuSansMono-13" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-11" transform="translate(120.40625 0)"/>
@@ -6207,7 +6267,7 @@ z
      <use xlink:href="#DejaVuSansMono-11" transform="translate(3130.5625 0)"/>
     </g>
     <!--     Do not over-torque plastic bosses. -->
-    <g style="fill: #1a202c" transform="translate(390.8448 303.618753) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(390.8448 311.274753) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-3"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(120.40625 0)"/>
@@ -6248,9 +6308,9 @@ z
      <use xlink:href="#DejaVuSansMono-11" transform="translate(2227.515625 0)"/>
     </g>
     <!--  -->
-    <g style="fill: #1a202c" transform="translate(390.8448 309.6648) scale(0.058 -0.058)"/>
+    <g style="fill: #1a202c" transform="translate(390.8448 317.3208) scale(0.058 -0.058)"/>
     <!-- BUILD NOTES: -->
-    <g style="fill: #1a202c" transform="translate(390.8448 319.431909) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(390.8448 327.087909) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-25"/>
      <use xlink:href="#DejaVuSansMono-38" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-2c" transform="translate(120.40625 0)"/>
@@ -6265,7 +6325,7 @@ z
      <use xlink:href="#DejaVuSansMono-1d" transform="translate(662.234375 0)"/>
     </g>
     <!-- - Terminal: design KF129 25 A. Cart KF301 15 A is PROVISIONAL. -->
-    <g style="fill: #1a202c" transform="translate(390.8448 326.572706) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(390.8448 334.228706) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-10"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-37" transform="translate(120.40625 0)"/>
@@ -6330,7 +6390,7 @@ z
      <use xlink:href="#DejaVuSansMono-11" transform="translate(3672.390625 0)"/>
     </g>
     <!-- - ESP32: if unsoldered, solder 2x22 headers; verify 22.86 mm. -->
-    <g style="fill: #1a202c" transform="translate(390.8448 334.248644) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(390.8448 341.904644) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-10"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-28" transform="translate(120.40625 0)"/>
@@ -6394,7 +6454,7 @@ z
      <use xlink:href="#DejaVuSansMono-11" transform="translate(3612.1875 0)"/>
     </g>
     <!-- - TCO/socket: measure body/pitch/depth before assembly. -->
-    <g style="fill: #1a202c" transform="translate(390.8448 341.904644) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(390.8448 349.560644) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-10"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-37" transform="translate(120.40625 0)"/>
@@ -6452,7 +6512,7 @@ z
      <use xlink:href="#DejaVuSansMono-11" transform="translate(3250.96875 0)"/>
     </g>
     <!--  -->
-    <g style="fill: #1a202c" transform="translate(390.8448 347.9448) scale(0.058 -0.058)"/>
+    <g style="fill: #1a202c" transform="translate(390.8448 355.6008) scale(0.058 -0.058)"/>
    </g>
    <g id="text_15">
     <!-- PRE-POWER CHECKLIST -->
@@ -6974,8 +7034,61 @@ z
      <use xlink:href="#DejaVuSansMono-12" transform="translate(2769.34375 0)"/>
      <use xlink:href="#DejaVuSansMono-31" transform="translate(2829.546875 0)"/>
     </g>
+    <!-- [ ] DS18B20 DQ/3V3/GND; 1-Wire CRC; SELV side only -->
+    <g style="fill: #1a202c" transform="translate(745.6608 173.472644) scale(0.058 -0.058)">
+     <use xlink:href="#DejaVuSansMono-3e"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
+     <use xlink:href="#DejaVuSansMono-40" transform="translate(120.40625 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(180.609375 0)"/>
+     <use xlink:href="#DejaVuSansMono-27" transform="translate(240.8125 0)"/>
+     <use xlink:href="#DejaVuSansMono-36" transform="translate(301.015625 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(361.21875 0)"/>
+     <use xlink:href="#DejaVuSansMono-1b" transform="translate(421.421875 0)"/>
+     <use xlink:href="#DejaVuSansMono-25" transform="translate(481.625 0)"/>
+     <use xlink:href="#DejaVuSansMono-15" transform="translate(541.828125 0)"/>
+     <use xlink:href="#DejaVuSansMono-13" transform="translate(602.03125 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(662.234375 0)"/>
+     <use xlink:href="#DejaVuSansMono-27" transform="translate(722.4375 0)"/>
+     <use xlink:href="#DejaVuSansMono-34" transform="translate(782.640625 0)"/>
+     <use xlink:href="#DejaVuSansMono-12" transform="translate(842.84375 0)"/>
+     <use xlink:href="#DejaVuSansMono-16" transform="translate(903.046875 0)"/>
+     <use xlink:href="#DejaVuSansMono-39" transform="translate(963.25 0)"/>
+     <use xlink:href="#DejaVuSansMono-16" transform="translate(1023.453125 0)"/>
+     <use xlink:href="#DejaVuSansMono-12" transform="translate(1083.65625 0)"/>
+     <use xlink:href="#DejaVuSansMono-2a" transform="translate(1143.859375 0)"/>
+     <use xlink:href="#DejaVuSansMono-31" transform="translate(1204.0625 0)"/>
+     <use xlink:href="#DejaVuSansMono-27" transform="translate(1264.265625 0)"/>
+     <use xlink:href="#DejaVuSansMono-1e" transform="translate(1324.46875 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(1384.671875 0)"/>
+     <use xlink:href="#DejaVuSansMono-14" transform="translate(1444.875 0)"/>
+     <use xlink:href="#DejaVuSansMono-10" transform="translate(1505.078125 0)"/>
+     <use xlink:href="#DejaVuSansMono-3a" transform="translate(1565.28125 0)"/>
+     <use xlink:href="#DejaVuSansMono-4c" transform="translate(1625.484375 0)"/>
+     <use xlink:href="#DejaVuSansMono-55" transform="translate(1685.6875 0)"/>
+     <use xlink:href="#DejaVuSansMono-48" transform="translate(1745.890625 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(1806.09375 0)"/>
+     <use xlink:href="#DejaVuSansMono-26" transform="translate(1866.296875 0)"/>
+     <use xlink:href="#DejaVuSansMono-35" transform="translate(1926.5 0)"/>
+     <use xlink:href="#DejaVuSansMono-26" transform="translate(1986.703125 0)"/>
+     <use xlink:href="#DejaVuSansMono-1e" transform="translate(2046.90625 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(2107.109375 0)"/>
+     <use xlink:href="#DejaVuSansMono-36" transform="translate(2167.3125 0)"/>
+     <use xlink:href="#DejaVuSansMono-28" transform="translate(2227.515625 0)"/>
+     <use xlink:href="#DejaVuSansMono-2f" transform="translate(2287.71875 0)"/>
+     <use xlink:href="#DejaVuSansMono-39" transform="translate(2347.921875 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(2408.125 0)"/>
+     <use xlink:href="#DejaVuSansMono-56" transform="translate(2468.328125 0)"/>
+     <use xlink:href="#DejaVuSansMono-4c" transform="translate(2528.53125 0)"/>
+     <use xlink:href="#DejaVuSansMono-47" transform="translate(2588.734375 0)"/>
+     <use xlink:href="#DejaVuSansMono-48" transform="translate(2648.9375 0)"/>
+     <use xlink:href="#DejaVuSansMono-3" transform="translate(2709.140625 0)"/>
+     <use xlink:href="#DejaVuSansMono-52" transform="translate(2769.34375 0)"/>
+     <use xlink:href="#DejaVuSansMono-51" transform="translate(2829.546875 0)"/>
+     <use xlink:href="#DejaVuSansMono-4f" transform="translate(2889.75 0)"/>
+     <use xlink:href="#DejaVuSansMono-5c" transform="translate(2949.953125 0)"/>
+    </g>
     <!-- [ ] No solder bridges; mains/SELV clearance -->
-    <g style="fill: #1a202c" transform="translate(745.6608 173.452706) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(745.6608 181.108706) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-3e"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-40" transform="translate(120.40625 0)"/>
@@ -7021,7 +7134,7 @@ z
      <use xlink:href="#DejaVuSansMono-48" transform="translate(2528.53125 0)"/>
     </g>
     <!-- [ ] Gland/gasket/strain relief; lid screws -->
-    <g style="fill: #1a202c" transform="translate(745.6608 181.108706) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(745.6608 188.764706) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-3e"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-40" transform="translate(120.40625 0)"/>
@@ -7066,7 +7179,7 @@ z
      <use xlink:href="#DejaVuSansMono-56" transform="translate(2468.328125 0)"/>
     </g>
     <!-- [ ] Insulation/hipot/leakage per lab procedure -->
-    <g style="fill: #1a202c" transform="translate(745.6608 188.764706) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(745.6608 196.420706) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-3e"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-40" transform="translate(120.40625 0)"/>
@@ -7115,7 +7228,7 @@ z
      <use xlink:href="#DejaVuSansMono-48" transform="translate(2709.140625 0)"/>
     </g>
     <!-- [ ] No-load 5 V and 3.3 V; ripple/current limit -->
-    <g style="fill: #1a202c" transform="translate(745.6608 196.440644) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(745.6608 204.096644) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-3e"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-40" transform="translate(120.40625 0)"/>
@@ -7165,7 +7278,7 @@ z
      <use xlink:href="#DejaVuSansMono-57" transform="translate(2769.34375 0)"/>
     </g>
     <!-- [ ] Relay click + contact continuity; button -->
-    <g style="fill: #1a202c" transform="translate(745.6608 204.096644) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(745.6608 211.752644) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-3e"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-40" transform="translate(120.40625 0)"/>
@@ -7212,7 +7325,7 @@ z
      <use xlink:href="#DejaVuSansMono-51" transform="translate(2588.734375 0)"/>
     </g>
     <!-- [ ] PZEM voltage/current/power reading -->
-    <g style="fill: #1a202c" transform="translate(745.6608 211.732706) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(745.6608 219.388706) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-3e"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-40" transform="translate(120.40625 0)"/>
@@ -7253,7 +7366,7 @@ z
      <use xlink:href="#DejaVuSansMono-4a" transform="translate(2227.515625 0)"/>
     </g>
     <!-- [ ] Thermal/load test at 6 A, closed enclosure -->
-    <g style="fill: #1a202c" transform="translate(745.6608 219.6053) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(745.6608 227.2613) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-3e"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-40" transform="translate(120.40625 0)"/>
@@ -7302,7 +7415,7 @@ z
      <use xlink:href="#DejaVuSansMono-48" transform="translate(2709.140625 0)"/>
     </g>
     <!-- [ ] Engineer sign-off before any mains energization -->
-    <g style="fill: #1a202c" transform="translate(745.6608 227.0293) scale(0.058 -0.058)">
+    <g style="fill: #1a202c" transform="translate(745.6608 234.6853) scale(0.058 -0.058)">
      <use xlink:href="#DejaVuSansMono-3e"/>
      <use xlink:href="#DejaVuSansMono-3" transform="translate(60.203125 0)"/>
      <use xlink:href="#DejaVuSansMono-40" transform="translate(120.40625 0)"/>
@@ -7865,7 +7978,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p80430bc212">
+  <clipPath id="pa9d46fe1cd">
    <rect x="7.2" y="7.2" width="1108.8" height="665.28"/>
   </clipPath>
  </defs>

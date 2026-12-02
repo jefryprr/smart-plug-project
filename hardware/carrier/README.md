@@ -14,7 +14,8 @@ A 2-layer SELV carrier for:
 - REV_D 2026-11-24: C3 moved to ~3.2 mm from U9 pin 14, C4 100 nF gate-source, JP1 PSU/USB 5 V jumper, and TP1/TP2/TP4/TP5 test points added. **JP1 must be bridged for PSU operation; open it before connecting USB service power.**
 
 No mains. No TMP102. No ADuM1201/B0505S. PZEM internal optocouplers are the
-UART galvanic barrier.
+UART galvanic barrier. DS18B20 is off-board on J1A pin 17 (GPIO11), 3.3 V from
+J1A pin 1/2, GND from J1A pin 22, with a 4.7k pull-up; no PCB change.
 
 ## DevKit header map
 
@@ -23,6 +24,7 @@ UART galvanic barrier.
 | J1A | J1 | 1, 2 | +3V3 |
 | J1A | J1 | 4 | GPIO4 / RELAY_CTRL |
 | J1A | J1 | 5 | GPIO5 / BUTTON |
+| J1A | J1 | 17 | GPIO11 / DS18B20 DQ |
 | J1A | J1 | 10 | GPIO17 / PZEM_TX_3V3 |
 | J1A | J1 | 11 | GPIO18 / PZEM_RX_3V3 |
 | J1A | J1 | 21 | +5V |
@@ -43,11 +45,13 @@ Do not use a 2x22 IDC socket (2.54 mm rows); it will not fit. See
 
 ## Digital verification
 
-- DRC: **0 violations / 0 unconnected** at 0.15 mm default clearance
+- DRC: **0 violations / 0 unconnected** at **0.50 mm clearance**, 0.30 mm min track, 0.80 mm min drill, 0.50 mm hole clearance, 0.50 mm hole-to-hole
 - ERC (block schematic): **0 violations**
-- Nets: 11 named; footprints: 23 total (16 assembled + 3 fiducials + 4 mounting holes); board: 100 x 70 mm
+- Nets: 11 named; footprints: 29 total (22 assembled + 3 fiducials + 4 mounting holes); board: 100 x 70 mm
+- Routing: 0.40 mm signal / 0.60 mm power; 14 vias 1.10 mm / 0.80 mm drill (annular 0.15 mm)
+- FAB_RULES_2026-11-28: JP1 pad 0.7 × 1.5 (gap 0.6 mm), TP1/TP2/TP4/TP5 drill 0.8 mm
 - 5 V input: JST-XH J8 from PSU J5; relay/PZEM 5 V from PSU J6/J7; J2/J3 pin 1 NC; no PTC/TVS on the carrier; 3 fiducials
-- Gerber/drill/POS exported by KiCad 10.0.8
+- Gerber/drill exported by KiCad 10.0.8; package: `hardware/manufacturing/provisional/carrier_fab_rules_2026-11-28/`
 
 ## What is not proven
 

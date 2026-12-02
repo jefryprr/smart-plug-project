@@ -39,21 +39,21 @@ pins:
     test: "T-HW-014 boot-safe waveform"
     verified_board_revision: "v1.0-user-confirmed"
     notes: "Drives AO3400 gate; MOSFET pulls both IN1/IN2 of the off-board active-LOW 2-channel module low. Mandatory OFF at reset/boot; external pulldown. Verify module pinout/active-low before use."
-  - function: relay_feedback_optional
+  - function: temperature_ds18b20
     board_pin_name: IO11
     physical_header: "J1A pin 17 (DevKitC-1 J1)"
     esp_gpio: 11
-    direction: input
+    direction: input_output
     voltage_level: "3.3 V"
-    external_pull: "10 kΩ pullup (feedback module open-drain)"
-    boot_default: "HIGH (not populated)"
-    hazard_if_high: "No direct hazard; feedback only"
-    peripheral: diagnostics
-    firmware_define: PIN_RELAY_FEEDBACK
+    external_pull: "4.7 kohm pullup to 3.3 V (external, in cable)"
+    boot_default: "HIGH (1-Wire idle)"
+    hazard_if_high: "No direct hazard; SELV sensor only"
+    peripheral: temperature_monitor
+    firmware_define: PIN_TEMP_DS18B20
     schematic_ref: U1-IO11
-    test: "T-HW-016 relay feedback model"
+    test: "T-HW-017 DS18B20 1-Wire/CRC"
     verified_board_revision: "v1.0-user-confirmed"
-    notes: "Optional. observed_output stays null if not installed."
+    notes: "DS18B20 DQ on GPIO11. VDD 3.3 V and GND from J1A pins 1/2/22. Solder to existing header pads only; no PCB copper/enclosure change. Monitoring only; hardware TCO remains the safety protection. External 4.7k pullup required."
   - function: button
     board_pin_name: IO5
     physical_header: "J1A pin 5 (DevKitC-1 J1)"

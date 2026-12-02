@@ -77,14 +77,21 @@ Total 5 V load estimate is ≤1 A; HLK is 1 A. Peak is not measured. Do not add 
 | Item | Function |
 |---|---|
 | **J1A / J1B** | Two 1×22 sockets for the ESP32-S3 DevKitC-1, 22.86 mm row spacing. Do not use a 2×22 IDC socket. |
-| **J2** | PZEM TTL connector: 5 V, GND, TX, RX |
-| **J3** | Relay module connector: 5 V, GND, IN1, IN2 |
-| **J6** | Button connector |
+| **J2** | PZEM TTL connector: TX, RX, GND; pin 1 NC (PZEM 5 V/GND from PSU J7) |
+| **J3** | Relay module connector: GND, IN1, IN2; pin 1 NC (relay 5 V/GND from PSU J6) |
+| **carrier J6** | Button connector (distinct from PSU J6 relay output) |
 | **J8** | 5 V input from PSU J5 |
 | **U9** | 74HCT125 level shifter (3.3 V TX → 5 V PZEM RX) |
 | **R4/R5** | 10k/20k divider (5 V PZEM TX → 3.3 V GPIO18) |
 | **Q1** | AO3400A MOSFET relay driver, pulls both active-LOW inputs |
 | **R2** | 100k pulldown on the relay gate (boot-safe OFF) |
+| **U10** | DS18B20 temperature sensor on GPIO11 / J1A pin 17; 3.3 V, GND, 4.7k pull-up; monitoring only |
+
+> **DS18B20 rework:** no PCB/enclosure change. Solder 3 wires to the bottom of J1A pins 1/2 (3.3 V), 17 (GPIO11), 22 (GND); add a 4.7k pull-up. See [`DS18B20_INTEGRATION.md`](DS18B20_INTEGRATION.md).
+>
+> **J2.4 / J3.2 GND:** both are GND on the PCB but are **spare** in the harness. PZEM GND comes from PSU J7; relay GND comes from PSU J6. Do not populate both the spare GND pin and the PSU GND wire without a ground-loop review.
+>
+> **Relay module:** HW-383-class, **50 × 41 × 18 mm including terminal block**, mounted on the 55 × 43 mm printed shelf. Header is **VCC / IN1 / IN2 / GND**; use PSU J6 for VCC/GND and carrier J3 pins 3/4 for IN1/IN2. A straight 4-pin J3-to-module cable will not map correctly (J3 pin1 is NC).
 
 **Board facts:** 100 × 70 mm, 2-layer FR4 1.6 mm, 23 footprints total (16 assembled + 3 fiducials + 4 mounting holes), 11 named nets, DRC 0/0 at 0.15 mm. Onboard DevKitC-1 v1.0 RGB = GPIO48; no external RGB. The carrier is **SELV-only by design**. No mains trace, terminal, or module pin is routed onto it.
 

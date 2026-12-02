@@ -1,6 +1,6 @@
 project: esp32-s3-iot-smart-plug
 design_revision: REV_D_CORE_ONLY
-generated_at: '2026-11-24T14:21:59.353184+00:00'
+generated_at: '2026-12-02T12:17:51.329634+00:00'
 approval_policy: User approved the research direction, not final MPNs. No component
   is approved for fabrication.
 approved_by: null
@@ -40,6 +40,35 @@ items:
   approved_for_fabrication: false
   blocking_reason: Battery/supercap holder and drift budget must be selected. Invalid
     clock blocks automatic ON.
+- item_id: E-060
+  mpn: DS18B20
+  status: PROVISIONAL
+  approved_for_purchase: false
+  approved_for_fabrication: false
+  blocking_reason: Connected to J1A pin 17 (GPIO11), 3.3 V on pin 1/2, GND on pin
+    22, 4.7k pull-up. No PCB/enclosure change; solder to existing header pads from
+    the bottom. Monitoring only; TCO/fuse remain safety. A missing/invalid sensor
+    blocks ON.
+- item_id: E-061
+  mpn: CFR-25JB-52-4K7
+  status: PROVISIONAL
+  approved_for_purchase: false
+  approved_for_fabrication: false
+  blocking_reason: Pull-up from DQ to 3.3 V; can be in the cable/connector. No PCB
+    change.
+- item_id: E-062
+  mpn: B3B-XH-A
+  status: PROVISIONAL
+  approved_for_purchase: false
+  approved_for_fabrication: false
+  blocking_reason: Optional; direct solder to J1A pads is allowed. Keyed connector
+    preferred.
+- item_id: E-063
+  mpn: 3W-28AWG-SIL
+  status: PROVISIONAL
+  approved_for_purchase: false
+  approved_for_fabrication: false
+  blocking_reason: Strain relief; route away from mains. No PCB/enclosure change.
 - item_id: E-008
   mpn: AO3400A
   status: PENDING_APPROVAL
@@ -70,10 +99,10 @@ items:
   status: DOCUMENTATION_DEFICIENT
   approved_for_purchase: false
   approved_for_fabrication: false
-  blocking_reason: User-selected common 2-channel module, off-board. Two independent
-    SPDT channels (L/N), NOT mechanically linked DPST. 10 A is a vendor claim, not
-    a validated continuous rating. Provisional system rating is 6 A because the BLX-A
-    fuse holder i
+  blocking_reason: Actual replacement is BEST A&Y 5 V 2-channel optocoupler module,
+    active LOW, 10 A/250 VAC claim, 50 x 41 mm including terminal block. Two independent
+    SPDT channels (L/N), NOT mechanically linked DPST. Provisional system rating is
+    6 A becaus
 - item_id: E-010A
   mpn: BRACKET-2CH-RELAY
   status: PROVISIONAL
@@ -154,10 +183,10 @@ items:
   status: PROVISIONAL
   approved_for_purchase: false
   approved_for_fabrication: false
-  blocking_reason: Shopee part is 1.0 A hold, not 1.1 A. Protects the PSU board total
-    5 V output (J5/J6/J7) and wiring. Verify trip current and voltage drop; 5 V load
-    must stay below hold with margin. Not a substitute for the mains fuse. The carrier
-    has no PT
+  blocking_reason: 12 V 1 A variant selected (model 119324833062); 6 V Lisu rejected
+    because 6 V is too close to the 5 V rail + TVS clamp. 1.0 A hold, 1206. Protects
+    the PSU board total 5 V output (J5/J6/J7) and wiring. Verify trip current and
+    voltage drop; 5
 - item_id: E-051
   mpn: SMBJ5.0A
   status: PROVISIONAL

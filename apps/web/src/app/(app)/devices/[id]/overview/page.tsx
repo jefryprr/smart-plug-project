@@ -5,6 +5,7 @@ import { useParams } from "next/navigation";
 import { useAnalytics, useDevice, useDiagnostics, useEvents, useTelemetry } from "@/lib/hooks";
 import { PowerControl } from "@/components/PowerControl";
 import { ElectricalReadings } from "@/components/ElectricalReadings";
+import { TemperatureReading } from "@/components/TemperatureReading";
 import { UsageAndCost } from "@/components/UsageAndCost";
 import { EnergyGraph } from "@/components/EnergyGraph";
 import { EventList } from "@/components/EventList";
@@ -47,6 +48,7 @@ export default function OverviewPage() {
         <TimeStatusPanel device={device.data} onChanged={refresh} />
       </div>
       <ElectricalReadings telemetry={telemetry.data} />
+      <TemperatureReading device={device.data} />
       <UsageAndCost analytics={analytics.data} />
       <div className="span-2">
         <EnergyGraph buckets={analytics.data?.buckets ?? []} title="Energi 24 jam terakhir" />

@@ -57,6 +57,7 @@ The external **ADuM1201 + B0505S** barrier is not fitted in REV_D_CORE_ONLY. It 
 - TCO SF96E has a 99 °C rated functioning temperature and **84 °C holding temperature**.
 - The 8 A path includes terminals, fuse clips, TCO, traces, and the relay contacts.
 - The enclosure is 3D-printed; flame rating and thermal behavior are unverified.
+- A DS18B20 on GPIO11 monitors enclosure/SELV temperature and logs a 70 °C warning. It is **not** safety-rated and does not replace the TCO/fuse. A missing/invalid sensor blocks ON in firmware.
 
 No 8 A thermal test has been performed. The design must keep the TCO hotspot below 84 °C with margin in the closed enclosure.
 

@@ -1,0 +1,72 @@
+
+> esp32-s3-iot-smart-plug@0.1.0 build
+> npm run build:packages && npm run build -w @smartplug/api && npm run build -w @smartplug/web
+
+
+> esp32-s3-iot-smart-plug@0.1.0 build:packages
+> npm run build -w @smartplug/domain && npm run build -w @smartplug/api-contract && npm run build -w @smartplug/mqtt-contract && npm run build -w @smartplug/device-simulator
+
+
+> @smartplug/domain@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @smartplug/api-contract@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @smartplug/mqtt-contract@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @smartplug/device-simulator@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @smartplug/api@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @smartplug/web@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.4.6 (Turbopack)
+Γ£ô Running next.config.mjs took 32ms
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 968ms
+  Running TypeScript ...
+  Finished TypeScript in 4.0s ...
+  Collecting page data using 17 workers ...
+  Generating static pages using 17 workers (0/13) ...
+  Generating static pages using 17 workers (3/13) 
+  Generating static pages using 17 workers (6/13) 
+  Generating static pages using 17 workers (9/13) 
+Γ£ô Generating static pages using 17 workers (13/13) in 629ms
+  Finalizing page optimization ...
+
+Route (app)
+Γöî Γùï /
+Γö£ Γùï /_not-found
+Γö£ Γùï /admin/firmware-releases
+Γö£ Γùï /dashboard
+Γö£ Γùï /devices
+Γö£ ╞Æ /devices/[id]/analytics
+Γö£ ╞Æ /devices/[id]/automation
+Γö£ ╞Æ /devices/[id]/diagnostics
+Γö£ ╞Æ /devices/[id]/events
+Γö£ ╞Æ /devices/[id]/overview
+Γö£ ╞Æ /devices/[id]/schedules
+Γö£ ╞Æ /devices/[id]/settings
+Γö£ Γùï /login
+Γö£ Γùï /onboarding
+Γö£ Γùï /onboarding/pair-device
+Γö£ Γùï /settings/account
+Γö£ Γùï /settings/notifications
+Γö£ Γùï /settings/security
+Γöö Γùï /settings/tariffs
+
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+

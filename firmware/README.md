@@ -1,6 +1,6 @@
 # Firmware ESP32-S3 — REV_D_CORE_ONLY
 
-**Host core tests:** `PASS` — 75 checks, 0 failures (compiled with Zig 0.17.1 `zig cc`).
+**Host core tests:** `PASS` — 89 checks, 0 failures (compiled with Zig 0.17.1 `zig cc`).
 **ESP-IDF build:** `PASS` — ESP-IDF v6.1, target `esp32s3`; `.bin` exists. No board was flashed.
 **Target:** ESP32-S3-DevKitC-1 N16R8, revision unverified.
 **Load rating:** 8 A / ~1.840 W final (electronics/SMPS only).
@@ -14,19 +14,19 @@
 | Command | `powershell -ExecutionPolicy Bypass -File scripts\build_firmware.ps1` |
 | Exit code | 0 |
 | Binary | `firmware/build/smartplug.bin` |
-| Size | 192,496 bytes (0x2EFF0) |
-| SHA-256 | `498356348097F45F7853747C08037B05801D34BACAC65392BA466D857EFBCF0E` |
+| Size | 265,824 bytes (0x40E60) |
+| SHA-256 | `9D4255E7F8E7112B15CEEB66381C639790A6BE1A8B4D12DE9E29A22D3C275139` |
 | Log | `reports/logs/firmware-idf-build.log` |
 | Report | `reports/FIRMWARE_BUILD.md` |
 
 This is a target build, not a hardware test. Flashing, boot-waveform, relay timing,
-and sensor integration remain `BLOCKED` without a board and lab procedure.
+DS18B20 rework/read/24 h soak remain `BLOCKED` without a board and lab procedure.
 
 ## What is implemented
 
 - `core/smartplug_core.c` — portable C state machine, command priority, TTL/replay/sequence checks, lockout, measurement validation, energy delta, weekly schedule evaluation, CRC16 Modbus, telemetry JSON formatting.
-- `test/host/test_core.c` — 75 host assertions covering safe/unsafe command paths, sensor failures, energy reset/gap, schedule, CRC, and JSON NaN handling.
-- `main/app_main.c` — minimal boot-safe local app: relay GPIO forced OFF, debounced button, core state machine, ON refused while meter is invalid; no temperature sensor is installed in REV_D_CORE_ONLY.
+- `test/host/test_core.c` — 89 host assertions covering safe/unsafe command paths, sensor failures, energy reset/gap, schedule, CRC, and JSON NaN handling.
+- `main/app_main.c` — minimal boot-safe local app: relay GPIO forced OFF, debounced button, core state machine, ON refused while meter or temperature is invalid; DS18B20 on GPIO11 is required.
 - `main/board_config.h` — provisional GPIO profile; **not final** until board revision is verified.
 - `components/smartplug_core/CMakeLists.txt` — ESP-IDF component wrapper for the portable core.
 - `partitions.csv`, `sdkconfig.defaults` — dual OTA partitions, 16 MB flash, rollback enabled, HTTPS OTA only.
@@ -74,7 +74,7 @@ relay coil/load simulator and a qualified procedure.
 3. `BOOT_SAFE` never accepts ON.
 4. Lockout/fault rejects ON; OFF remains accepted.
 5. Auto ON requires valid clock.
-6. ON requires a valid meter. REV_D_CORE_ONLY has no temperature sensor; temperature validity is not required, and thermal protection is hardware-only (fuse + TCO).
+6. ON requires a valid meter and a valid DS18B20 reading; `temperature_required=true`. A missing/invalid sensor blocks ON. The TCO/fuse remain the hardware protection; the sensor is monitoring only, not safety-rated.
 7. Command replay, stale sequence, wrong device, expiry, and future timestamps are rejected.
 8. OTA/rollback config defaults to OFF; no eFuse/secure boot action is automated.
 

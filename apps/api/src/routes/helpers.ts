@@ -64,6 +64,7 @@ export function toDeviceSummary(access: DeviceAccessRow, now: Date): DeviceSumma
       clock_valid: state.clock_valid,
       meter_valid: state.meter_valid,
       temperature_valid: state.temperature_valid,
+      temperature_c: state.temperature_c ?? null,
       time_valid: state.time_valid,
       time_source: state.time_source,
       last_sync: state.last_sync,

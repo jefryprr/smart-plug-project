@@ -21,6 +21,8 @@
     "state_version": 7,
     "clock_valid": true,
     "meter_valid": true,
-    "temperature_valid": true
+    "temperature_valid": true,
+    "temperature_c": 42.5,
+    "temperature_required": true
   }
 }

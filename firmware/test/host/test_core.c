@@ -148,8 +148,8 @@ static void test_decisions(void) {
     CHECK(!decision.accepted);
     CHECK(strcmp(decision.reason_code, "TEMPERATURE_INVALID") == 0);
 
-    /* REV_B has no temperature sensor: hardware TCO/fuse only. ON is allowed
-     * when temperature monitoring is explicitly not required. */
+    /* temperature_required=false keeps the optional-sensor path valid. The
+     * DS18B20 build sets it true; TCO/fuse remain hardware protection. */
     state = ready_state();
     state.temperature_required = false;
     state.temperature_valid = false;
@@ -301,6 +301,8 @@ static void test_crc_and_json(void) {
     state.commanded_output = SP_OUTPUT_ON;
     state.observed_output_valid = false;
     state.state_version = 7;
+    state.temperature_valid = true;
+    state.temperature_c = 42.5f;
     sp_measurement_t measurement;
     memset(&measurement, 0, sizeof(measurement));
     measurement.voltage_v = 230.1f;
@@ -322,6 +324,7 @@ static void test_crc_and_json(void) {
     CHECK(strstr(buffer, "\"voltage_v\":230.10") != NULL);
     CHECK(strstr(buffer, "\"commanded_output\":\"ON\"") != NULL);
     CHECK(strstr(buffer, "\"observed_output\":null") != NULL);
+    CHECK(strstr(buffer, "\"temperature_c\":42.50") != NULL);
 
     measurement.voltage_v = NAN;
     sp_format_telemetry(&measurement, &state, buffer, sizeof(buffer));

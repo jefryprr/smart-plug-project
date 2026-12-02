@@ -519,6 +519,7 @@ int sp_format_telemetry(const sp_measurement_t *measurement,
     char energy[24];
     char pf[24];
     char frequency[24];
+    char temperature[24];
     format_float(voltage, sizeof(voltage), measurement->voltage_v, 2);
     format_float(current, sizeof(current), measurement->current_a, 3);
     format_float(power, sizeof(power), measurement->active_power_w, 2);
@@ -532,6 +533,11 @@ int sp_format_telemetry(const sp_measurement_t *measurement,
         format_float(frequency, sizeof(frequency), measurement->frequency_hz, 2);
     } else {
         sp_copy_string(frequency, sizeof(frequency), "null");
+    }
+    if (state->temperature_valid) {
+        format_float(temperature, sizeof(temperature), state->temperature_c, 2);
+    } else {
+        sp_copy_string(temperature, sizeof(temperature), "null");
     }
 
     char fault[SP_FAULT_CODE_MAX + 8];
@@ -552,7 +558,7 @@ int sp_format_telemetry(const sp_measurement_t *measurement,
         "\"clock_valid\":%s,\"time_valid\":%s,\"time_source\":\"%s\","
         "\"last_sync_ms\":%lld,\"last_known_time_ms\":%lld,\"time_age_s\":%lld,"
         "\"meter_valid\":%s,\"temperature_valid\":%s,"
-        "\"temperature_required\":%s}}",
+        "\"temperature_c\":%s,\"temperature_required\":%s}}",
         state->device_id,
         (long long)measurement->sampled_at_ms,
         measurement->quality == SP_QUALITY_VALID ? "VALID" :
@@ -577,6 +583,7 @@ int sp_format_telemetry(const sp_measurement_t *measurement,
         (long long)(state->time.valid && state->time.last_sync_ms > 0 ? (measurement->sampled_at_ms - state->time.last_sync_ms) / 1000 : -1),
         state->meter_valid ? "true" : "false",
         state->temperature_valid ? "true" : "false",
+        temperature,
         state->temperature_required ? "true" : "false");
     return written;
 }

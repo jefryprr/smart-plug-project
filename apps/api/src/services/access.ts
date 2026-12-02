@@ -76,6 +76,7 @@ export interface StoredDeviceState {
   clock_valid: boolean;
   meter_valid: boolean;
   temperature_valid: boolean;
+  temperature_c?: number | null;
   time_valid: boolean;
   time_source: "sntp" | "api" | "mqtt" | "manual" | "none";
   last_sync: string | null;
@@ -94,6 +95,7 @@ export function defaultDeviceState(now: Date = new Date()): StoredDeviceState {
     clock_valid: false,
     meter_valid: false,
     temperature_valid: false,
+    temperature_c: null,
     time_valid: false,
     time_source: "none",
     last_sync: null,
@@ -116,6 +118,7 @@ export function parseDeviceState(raw: string): StoredDeviceState {
       clock_valid: parsed.clock_valid === true,
       meter_valid: parsed.meter_valid === true,
       temperature_valid: parsed.temperature_valid === true,
+      temperature_c: typeof parsed.temperature_c === "number" && Number.isFinite(parsed.temperature_c) ? parsed.temperature_c : null,
       time_valid: parsed.time_valid === true,
       time_source:
         parsed.time_source === "sntp" || parsed.time_source === "api" || parsed.time_source === "mqtt" ||

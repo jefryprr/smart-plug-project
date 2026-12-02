@@ -34,7 +34,7 @@
 | U-027 | MCU | Board N16R8 compatible vs official Espressif; regulator/RGB/strapping/RF belum diukur | GPIO, firmware, safety | Foto, pinout, RF, dan uji beban |
 | U-028 | Enclosure | MG Duradus ABS IP65; flame rating/UL94 belum ada | Fire/mechanical safety | Sertifikat material + thermal/impact test |
 | U-029 | Isolation | PZEM internal optocoupler creepage/hipot; no external ADuM/B0505S | Isolation safety | Hipot/leakage + creepage review |
-| U-030 | Thermal | No temperature sensor in REV_D_CORE_ONLY; TCO/fuse only | Thermal safety | Thermal test + TCO batch data |
+| U-030 | Thermal | DS18B20 monitoring added on GPIO11; sensor read/soak not tested; TCO/fuse remain protection | Thermal safety | DS18B20 read + 24 h soak + thermal test + TCO batch data |
 | U-031 | UART | PZEM 5V TX divider and 74HCT125 RX drive levels | UART reliability | Bench 9600-baud test |
 
 ## Aturan penutupan

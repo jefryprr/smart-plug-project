@@ -1,6 +1,6 @@
 # BOM Master — REV_D_CORE_ONLY
 
-**Generated:** 2026-11-24T14:21:59.353184+00:00
+**Generated:** 2026-12-02T12:17:51.329634+00:00
 
 > **DESIGN BOM (UNPRICED) / NOT APPROVED.** Ini adalah BOM rekayasa, bukan daftar belanja.
 > Harga, stok, dan tautan pembelian ada di `BOM_PROCUREMENT.md` / `BOM_PROCUREMENT.csv`.
@@ -12,10 +12,14 @@
 | E-002 | U2 | Metering | PZEM-004T V4 AC energy meter, 100 A CT (closed or split), TTL/Modbus | PZEM-004T-V4-100A-CT | 1 pcs | DOCUMENTATION_DEFICIENT |
 | E-003 | PS1 | Power | AC/DC 5 V 1 A isolated power module, 5 W, 90-264 VAC input (on REV_D_CORE_ONLY PSU board) | HLK-5M05 | 1 pcs | PENDING_APPROVAL |
 | E-005 | U5 | Sensing | I2C real-time clock with integrated crystal, 3.3 V | DS3231MZ+ | 1 pcs | DEFERRED_CORE_ONLY |
+| E-060 | U10 | Sensing | DS18B20 digital temperature sensor, 1-Wire, 3.3 V, TO-92 or 3-wire probe | DS18B20 | 1 pcs | PROVISIONAL |
+| E-061 | R9 | Passives | 4.7 kohm 1% 1/4 W resistor, DS18B20 1-Wire pull-up | CFR-25JB-52-4K7 | 1 pcs | PROVISIONAL |
+| E-062 | J9 | Connectors | JST-XH 3-pin connector/cable for DS18B20 (3.3V, DQ, GND) | B3B-XH-A | 1 pcs | PROVISIONAL |
+| E-063 | W_TEMP | Cable | Silicone cable 3-wire 28-30 AWG, 0.3 m, for DS18B20 | 3W-28AWG-SIL | 1 pcs | PROVISIONAL |
 | E-008 | Q1 | Switching | N-channel MOSFET relay driver, logic-level, SOT-23 | AO3400A | 1 pcs | PENDING_APPROVAL |
 | E-009 | U9 | UI/Level shift | Quad buffer/level shifter, 5 V, 74HCT125D SOP-14 + SOP14-DIP adapter | 74HCT125D | 1 pcs | PROVISIONAL |
 | E-009A | AD1 | UI/Level shift | SOP14 to DIP14 adapter PCB for 74HCT125D | SOP14-DIP14 | 1 pcs | PROVISIONAL |
-| E-010 | K1 | Switching | 2-channel 5 V optocoupler relay module, 10 A class claim, off-board, active-low input | 2CH-5V-OPTO-10A | 1 pcs | DOCUMENTATION_DEFICIENT |
+| E-010 | K1 | Switching | 2-channel 5 V optocoupler relay module, HW-383 class, 10 A claim, off-board, active-low input | 2CH-5V-OPTO-10A | 1 pcs | DOCUMENTATION_DEFICIENT |
 | E-010A | BRK1 | Mechanical | Relay module mounting bracket/standoffs, flame-retardant, M3 | BRACKET-2CH-RELAY | 1 pcs | PROVISIONAL |
 | E-010B | BRK2 | Mechanical | PZEM-004T mounting bracket/standoffs, flame-retardant, M3 | BRACKET-PZEM-V4 | 1 pcs | PROVISIONAL |
 | E-011 | F1 | Protection | Fuse, 5x20 mm, 6.3 A, 250 VAC, time-lag (Littelfuse 215 series claim) | 021506.3MXP | 1 pcs | PROVISIONAL |

@@ -55,7 +55,7 @@ Plain-language definitions for terms used across the repository. Where a term ha
 | **Relay module** | Off-board 2-channel 5 V optocoupler relay board. Active-LOW inputs, two independent SPDT channels. |
 | **OLED** | SSD1306 I²C display. **DEFERRED** in REV_D_CORE_ONLY. |
 | **RTC** | Real-time clock. **Not fitted** in REV_D_CORE_ONLY; time comes from SNTP/NVS/API/MQTT/manual. |
-| **TMP102** | Temperature sensor present in earlier revisions; removed in REV_D_CORE_ONLY. Hardware thermal protection is fuse + TCO only. |
+| **TMP102** | Temperature sensor present in earlier revisions; removed in REV_D. REV_D now adds a **DS18B20** on GPIO11 for monitoring; fuse + TCO remain the hardware protection. |
 | **JST-XH** | 2.5 mm pitch wire-to-board connector family. REV_D_CORE_ONLY uses 2-pin JST-XH for 5 V outputs and several peripherals. |
 | **Terminal block** | Screw-clamp connector for mains wires. REV_D_CORE_ONLY uses 5.08 mm pitch parts. |
 | **Gerber** | Standard PCB fabrication file format. The exported files are provisional and not released. |

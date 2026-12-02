@@ -656,6 +656,8 @@ components:
         clock_valid: { type: boolean }
         meter_valid: { type: boolean }
         temperature_valid: { type: boolean }
+        temperature_c: { type: number, nullable: true }
+        temperature_required: { type: boolean }
         time_valid: { type: boolean }
         time_source: { type: string, enum: [sntp, api, mqtt, manual, none] }
         last_sync: { type: string, format: date-time, nullable: true }

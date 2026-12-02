@@ -1,6 +1,6 @@
 project: esp32-s3-iot-smart-plug
 design_revision: REV_D_CORE_ONLY
-generated_at: '2026-11-24T14:21:59.353184+00:00'
+generated_at: '2026-12-02T12:17:51.329634+00:00'
 items:
 - item_id: E-001
   reference_designators: U1
@@ -123,6 +123,109 @@ items:
     blocks automatic ON.
   source_evidence: Analog Devices DS3231M datasheet; RTC drift and backup runtime
     require measurement.
+- item_id: E-060
+  reference_designators: U10
+  category: Sensing
+  description: DS18B20 digital temperature sensor, 1-Wire, 3.3 V, TO-92 or 3-wire
+    probe
+  manufacturer: Analog Devices / Maxim
+  manufacturer_part_number: DS18B20
+  module_revision: '-'
+  qty_per_unit: 1
+  unit: pcs
+  price_idr_per_unit: ''
+  tax_shipment_included: 'FALSE'
+  total_idr: ''
+  price_checked_at: ''
+  seller: ''
+  seller_url: ''
+  datasheet_url: https://www.analog.com/media/en/technical-documentation/data-sheets/DS18B20.pdf
+  datasheet_revision: UNKNOWN
+  approved_status: PROVISIONAL
+  alternative_mpn: MCP9808 (I2C, 2 GPIO); 10k NTC (analog, ADC)
+  footprint_id: OFF_BOARD_WIRE
+  mechanical_model: ds18b20_to92_approx
+  supplier_stock_status: UNKNOWN
+  rating_verified: 'FALSE'
+  notes: Connected to J1A pin 17 (GPIO11), 3.3 V on pin 1/2, GND on pin 22, 4.7k pull-up.
+    No PCB/enclosure change; solder to existing header pads from the bottom. Monitoring
+    only; TCO/fuse remain safety. A missing/invalid sensor blocks ON.
+  source_evidence: Analog Devices/Maxim DS18B20 datasheet; docs/hardware/DS18B20_INTEGRATION.md.
+- item_id: E-061
+  reference_designators: R9
+  category: Passives
+  description: 4.7 kohm 1% 1/4 W resistor, DS18B20 1-Wire pull-up
+  manufacturer: Yageo
+  manufacturer_part_number: CFR-25JB-52-4K7
+  module_revision: '-'
+  qty_per_unit: 1
+  unit: pcs
+  price_idr_per_unit: ''
+  tax_shipment_included: 'FALSE'
+  total_idr: ''
+  price_checked_at: ''
+  seller: ''
+  seller_url: ''
+  datasheet_url: ''
+  datasheet_revision: UNKNOWN
+  approved_status: PROVISIONAL
+  alternative_mpn: ''
+  footprint_id: OFF_BOARD_WIRE
+  mechanical_model: ''
+  supplier_stock_status: UNKNOWN
+  rating_verified: 'FALSE'
+  notes: Pull-up from DQ to 3.3 V; can be in the cable/connector. No PCB change.
+  source_evidence: Standard 1-Wire pull-up; DS18B20 datasheet.
+- item_id: E-062
+  reference_designators: J9
+  category: Connectors
+  description: JST-XH 3-pin connector/cable for DS18B20 (3.3V, DQ, GND)
+  manufacturer: JST
+  manufacturer_part_number: B3B-XH-A
+  module_revision: '-'
+  qty_per_unit: 1
+  unit: pcs
+  price_idr_per_unit: ''
+  tax_shipment_included: 'FALSE'
+  total_idr: ''
+  price_checked_at: ''
+  seller: ''
+  seller_url: ''
+  datasheet_url: ''
+  datasheet_revision: UNKNOWN
+  approved_status: PROVISIONAL
+  alternative_mpn: ''
+  footprint_id: OFF_BOARD_WIRE
+  mechanical_model: ''
+  supplier_stock_status: UNKNOWN
+  rating_verified: 'FALSE'
+  notes: Optional; direct solder to J1A pads is allowed. Keyed connector preferred.
+  source_evidence: JST XH datasheet; sensor rework doc.
+- item_id: E-063
+  reference_designators: W_TEMP
+  category: Cable
+  description: Silicone cable 3-wire 28-30 AWG, 0.3 m, for DS18B20
+  manufacturer: Generic
+  manufacturer_part_number: 3W-28AWG-SIL
+  module_revision: '-'
+  qty_per_unit: 1
+  unit: pcs
+  price_idr_per_unit: ''
+  tax_shipment_included: 'FALSE'
+  total_idr: ''
+  price_checked_at: ''
+  seller: ''
+  seller_url: ''
+  datasheet_url: ''
+  datasheet_revision: UNKNOWN
+  approved_status: PROVISIONAL
+  alternative_mpn: ''
+  footprint_id: OFF_BOARD_WIRE
+  mechanical_model: ''
+  supplier_stock_status: UNKNOWN
+  rating_verified: 'FALSE'
+  notes: Strain relief; route away from mains. No PCB/enclosure change.
+  source_evidence: Assembly note.
 - item_id: E-008
   reference_designators: Q1
   category: Switching
@@ -210,11 +313,11 @@ items:
 - item_id: E-010
   reference_designators: K1
   category: Switching
-  description: 2-channel 5 V optocoupler relay module, 10 A class claim, off-board,
+  description: 2-channel 5 V optocoupler relay module, HW-383 class, 10 A claim, off-board,
     active-low input
-  manufacturer: Generic module (Songle-class relay)
+  manufacturer: BEST A&Y (generic HW-383 class)
   manufacturer_part_number: 2CH-5V-OPTO-10A
-  module_revision: TBD batch
+  module_revision: 2026-11-27 replacement
   qty_per_unit: 1
   unit: pcs
   price_idr_per_unit: ''
@@ -226,19 +329,20 @@ items:
   datasheet_url: https://www.handsontec.com/dataspecs/module/2Ch-relay.pdf
   datasheet_revision: UNKNOWN
   approved_status: DOCUMENTATION_DEFICIENT
-  alternative_mpn: TE RT2 DPST-NO 8A PCB relay (earlier concept); 2P 16A contactor
-    (larger)
+  alternative_mpn: Starlectric 14183026/19179363660 (HIGH/LOW jumper); SNW JAYA 10630793/4739563679
   footprint_id: OFF_BOARD_MODULE
-  mechanical_model: relay_module_2ch_approx
+  mechanical_model: relay_module_2ch_50x41_approx
   supplier_stock_status: UNKNOWN
   rating_verified: 'FALSE'
-  notes: User-selected common 2-channel module, off-board. Two independent SPDT channels
-    (L/N), NOT mechanically linked DPST. 10 A is a vendor claim, not a validated continuous
-    rating. Provisional system rating is 6 A because the BLX-A fuse holder is 6.3
-    A. Active-LOW input; verify JD-VCC/pinout. Priced module is a generic optocoupler
-    board; relay brand/batch/rating/lifecycle are unverified.
-  source_evidence: Handsontec 2Ch relay datasheet; DigiKey TS0010D; verify exact batch/pinout/rating
-    on arrival.
+  notes: Actual replacement is BEST A&Y 5 V 2-channel optocoupler module, active LOW,
+    10 A/250 VAC claim, 50 x 41 mm including terminal block. Two independent SPDT
+    channels (L/N), NOT mechanically linked DPST. Provisional system rating is 6 A
+    because the BLX-A fuse holder is 6.3 A. Verify pinout VCC/IN1/IN2/GND, mounting-hole
+    spacing, and weld/lifecycle. The enclosure relay shelf was widened to 55 x 43
+    mm for this module.
+  source_evidence: Shopee BEST A&Y listing 173966459/3157447149 (4.9, 437 reviews,
+    1RB+ sold, Surabaya); Handsontec 2Ch relay drawing 50 x 41 mm including terminal
+    block. Exact batch/pinout/rating still to verify.
 - item_id: E-010A
   reference_designators: BRK1
   category: Mechanical
@@ -519,7 +623,7 @@ items:
   reference_designators: F2
   category: Protection
   description: Resettable PTC fuse, 1.0 A hold, 1206, 5 V rail
-  manufacturer: Generic (Marnov Electronic listing)
+  manufacturer: Generic (PPTC Bekasi listing)
   manufacturer_part_number: PTC-1206-1.0A
   module_revision: '-'
   qty_per_unit: 1
@@ -538,11 +642,12 @@ items:
   mechanical_model: fuse_1206_approx
   supplier_stock_status: UNKNOWN
   rating_verified: 'FALSE'
-  notes: Shopee part is 1.0 A hold, not 1.1 A. Protects the PSU board total 5 V output
-    (J5/J6/J7) and wiring. Verify trip current and voltage drop; 5 V load must stay
-    below hold with margin. Not a substitute for the mains fuse. The carrier has no
-    PTC.
-  source_evidence: Shopee PTC 1.0 A 1206 listing; generic datasheet not supplied.
+  notes: 12 V 1 A variant selected (model 119324833062); 6 V Lisu rejected because
+    6 V is too close to the 5 V rail + TVS clamp. 1.0 A hold, 1206. Protects the PSU
+    board total 5 V output (J5/J6/J7) and wiring. Verify trip current and voltage
+    drop; 5 V load must stay below hold with margin. Not a substitute for the mains
+    fuse. The carrier has no PTC.
+  source_evidence: Shopee PPTC 12 V 1 A 1206 listing; generic datasheet not supplied.
     Hold/trip current must be measured.
 - item_id: E-051
   reference_designators: D1

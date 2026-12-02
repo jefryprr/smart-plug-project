@@ -13,7 +13,7 @@ substitute for the PCB netlist (`hardware/carrier/netlist.csv`). CORE-only carri
 | `J1B` | 1×22 socket | ESP32-S3-DevKitC-1 **J3** (GND, GPIO, USB pins) |
 | `J2` | JST-XH 4 | PZEM-004T V4 TTL: RX, TX, GND; pin 1 NC (5 V from PSU J7) |
 | `J3` | JST-XH 4 | Relay module: GND, IN1, IN2; pin 1 NC (5 V from PSU J6) |
-| `J6` | JST-XH 2 | Button: BUTTON, GND |
+| `carrier J6` | JST-XH 2 | Button: BUTTON, GND |
 | `J8` | JST-XH 2 | 5 V input from the REV_D_CORE_ONLY PSU board J5 |
 
 ## DevKit orientation (critical)
@@ -33,12 +33,23 @@ The DevKitC-1 has **two separate 1×22 headers**, not a 2×22 IDC header.
 - PZEM TTL is 5 V. The 10k/20k divider and 74HCT125 are **on the carrier**, not
   in the cable. Do not add an external UART isolator; the PZEM internal
   optocouplers are the barrier.
+- PZEM **L/N voltage sense** connects to PSU TB2 L/N (after fuse/MOV/TCO and
+  before the relay); the CT clamps only the L conductor.
 - Relay/PZEM 5 V is **not** distributed by the carrier. Use the PSU J6/J7
   2-pin cables; J2/J3 pin 1 is intentionally NC.
+- J2.4 and J3.2 are GND on the PCB but are **spare** in the harness: PZEM GND
+  comes from PSU J7, relay GND from PSU J6. Do not populate both the spare GND
+  pin and the PSU GND wire without a ground-loop review.
 - The relay module is active-LOW. J3 pins 3/4 are tied together on the carrier
   and driven by one AO3400; they are not independent GPIOs.
+- The relay module header is **VCC / IN1 / IN2 / GND**. PSU J6 supplies
+  VCC/GND; carrier J3 pins 3/4 supply IN1/IN2. Do **not** use a straight 4-pin
+  J3-to-module cable: J3 pin1 is NC and J3 pin2 GND is a spare.
 - The relay module is **not** a mechanically linked DPST.
 - PE is never switched or fused.
+- DS18B20 is not a JST harness: solder a 3-wire cable to J1A pins 1/2 (3.3 V),
+  17 (GPIO11/DQ), 22 (GND) with a 4.7k pull-up. Route it on the SELV side, away
+  from mains. Monitoring only; TCO/fuse remain protection.
 - USB must not be connected while mains is energized.
 
 ## Renders

@@ -3,7 +3,7 @@
 **Status:** `SYSTEM_BLOCK_SCHEMATIC` + `ROUTED_SELV_CARRIER`  
 **KiCad CLI:** 10.0.8 (portable extract in `tools/kicad`)  
 **ERC:** 0 violations on the block-level schematic (not a component-level netlist)  
-**DRC:** 0 violations / 0 unconnected on the routed 100 × 70 mm SELV carrier (0.15 mm)  
+**DRC:** 0 violations / 0 unconnected on the routed 100 × 70 mm SELV carrier (0.50 mm clearance, 0.80 mm drill)  
 **Gerber/drill/POS:** routed provisional export; `NOT_FOR_FABRICATION`  
 **Functional schematic/netlist:** `hardware/schematic/carrier_schematic.*`, `hardware/carrier/netlist.csv`
 
@@ -29,15 +29,27 @@
 - The KiCad schematic is a **system block schematic** (text/labels), not a
   symbol-level production schematic. The functional schematic and pin/net table
   are in `hardware/schematic/` and `hardware/carrier/netlist.csv`.
-- The PCB is **routed**: 23 footprints total (16 assembled + 3 fiducials + 4 mounting holes), 11 named nets, copper tracks, vias, B.Cu GND
-  zone, 100 × 70 mm. DRC is 0/0 at 0.15 mm clearance.
+- The PCB is **routed**: 29 footprints total (22 assembled + 3 fiducials + 4 mounting holes), 11 named nets, copper tracks, vias, B.Cu GND
+  zone, 100 × 70 mm. DRC is 0/0 at **0.50 mm clearance**, 0.30 mm min track,
+  0.80 mm min drill, 0.50 mm hole clearance and hole-to-hole.
+- **FAB_RULES_2026-11-28 revision:** 0.40 mm signal / 0.60 mm power tracks,
+  14 vias at 1.10 mm / 0.80 mm drill, JP1 pad 0.7 × 1.5, TP drill 0.8 mm.
+  The checked-in board is the source for this revision. The previous board is
+  backed up in `hardware/manufacturing/provisional/source_backup_2026-11-28/`.
+  The old `route_carrier.py` flow used 0.15 mm clearance / 0.4 mm vias; do not
+  run it over this board without porting the new rules.
 - It is **not released for fabrication**: no engineer sign-off, no physical fit,
   no hipot/thermal/load test, no vendor footprint review.
 - The mains-entry PSU board (`psu_rev_d.kicad_pcb`, 50 x 65 mm) carries TB1/TB2, fuse/MOV/TCO, HLK-5M05 and the 3x JST 5 V outputs. The carrier is SELV-only and receives 5 V at J8; relay/PZEM 5 V comes directly from PSU J6/J7, and carrier J2/J3 pin 1 is NC.
 - PZEM internal optocouplers are the only UART isolation barrier. No ADuM1201 or
-  B0505S. No temperature sensor in REV_D_CORE_ONLY.
+  B0505S. A DS18B20 monitoring sensor is added off-board on J1A pin 17 / GPIO11;
+  no PCB change. TCO/fuse remain the thermal protection.
 
 ## Regenerate
+
+> **Do not run these over the FAB_RULES_2026-11-28 board.** The generator and
+> router still describe the older 0.15 mm clearance / 0.4 mm-via flow. The
+> checked-in `smartplug.kicad_pcb` is the source for the current revision.
 
 ```powershell
 .venv\Scripts\python.exe hardware\generators\generate_kicad.py

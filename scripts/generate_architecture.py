@@ -37,9 +37,10 @@ with dot.subgraph(name="cluster_selv") as selv:
     selv.attr(label="DOMAIN C — SELV 5 V / 3.3 V", style="rounded", color="#067647", bgcolor="#e6f6ee", fontcolor="#067647")
     selv.node("PSU5", "PSU 5 V outputs\nJ5 carrier / J6 relay / J7 PZEM", fillcolor="#c9f2dd")
     selv.node("U1", "ESP32-S3\nDevKitC-1 N16R8", fillcolor="#c9f2dd")
-    selv.node("CARR", "Low-voltage carrier\nGPIO / I2C / UART", fillcolor="#c9f2dd")
-    selv.node("UI", "OLED + button\n+ RGB", fillcolor="#c9f2dd")
-    selv.node("RTC", "DS3231 RTC\n(no temperature sensor)", fillcolor="#c9f2dd")
+    selv.node("CARR", "Low-voltage carrier\nGPIO / UART / 1-Wire", fillcolor="#c9f2dd")
+    selv.node("UI", "Button + onboard RGB\n(no OLED/RTC)", fillcolor="#c9f2dd")
+    selv.node("SENSOR", "DS18B20 temperature\nJ1A.17 / GPIO11\nmonitor only, SELV", fillcolor="#c9f2dd")
+    selv.node("TIME", "Time service\nSNTP / NVS", fillcolor="#c9f2dd")
     selv.node("LS", "74HCT125\n+ 10k/20k divider", fillcolor="#c9f2dd")
     selv.node("DRV", "Relay driver\nAO3400 + pulldown", fillcolor="#c9f2dd")
 
@@ -66,7 +67,8 @@ dot.edge("P1", "PZEMISO", label="PZEM voltage/CT\n(mains side)", style="dashed",
 dot.edge("PZEMISO", "LS", label="TTL 5 V", style="dashed", color="#9a5b00")
 dot.edge("LS", "CARR", label="3.3 V UART", style="dashed", color="#9a5b00")
 dot.edge("CARR", "U1", label="3.3 V / GPIO")
-dot.edge("CARR", "UI", label="I2C / GPIO")
+dot.edge("CARR", "UI", label="GPIO")
+dot.edge("CARR", "SENSOR", label="1-Wire")
 dot.edge("U1", "TIME", label="time service")
 dot.edge("U1", "DRV", label="RELAY_CTRL")
 dot.edge("DRV", "K1", label="active-LOW inputs\n(SELV)", style="dashed")
@@ -76,7 +78,7 @@ dot.edge("API", "WEB", label="REST / WS")
 dot.edge("API", "APP", label="REST")
 dot.edge("API", "NOTIF", label="alerts")
 
-dot.attr(label="Smart Plug ESP32-S3 — Functional Architecture & Safety Boundaries\nREV_D_CORE_ONLY — SEPARATE PSU BOARD — PZEM INTERNAL ISOLATION — NOT APPROVED FOR FABRICATION", labelloc="t", fontsize="14", fontcolor="#14213d")
+dot.attr(label="Smart Plug ESP32-S3 — Functional Architecture & Safety Boundaries\nREV_D_CORE_ONLY + DS18B20 MONITOR — SEPARATE PSU BOARD — PZEM INTERNAL ISOLATION — NOT APPROVED FOR FABRICATION", labelloc="t", fontsize="14", fontcolor="#14213d")
 
 base = OUT / "SYSTEM_ARCHITECTURE"
 dot.render(filename=str(base), cleanup=True)

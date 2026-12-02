@@ -19,6 +19,7 @@
 | `ADR-015-DEVKITC-1-SOCKET.md` | Two 1x22 sockets at 22.86 mm; no 2x22 IDC socket | Accepted (digital) |
 | `ADR-016-PZEM-ISOLATION-REV-C.md` | REV_D_CORE_ONLY uses PZEM internal optocouplers only; OUT3 conditional | Accepted as design input; batch/hipot unverified |
 | `ADR-017-CORE-ONLY-TIME-SYNC.md` | CORE-only build; SNTP/NVS/API/MQTT/manual time; no RTC; schedules blocked when invalid | Accepted as design input; physical validation blocked |
+| `ADR-018-DS18B20-TEMPERATURE.md` | DS18B20 on GPIO11; monitoring only; no PCB/enclosure change | Accepted as prototype rework; physical validation blocked |
 
 ## Superseding
 

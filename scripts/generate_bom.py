@@ -128,6 +128,36 @@ ROWS = [
         evidence="Analog Devices DS3231M datasheet; RTC drift and backup runtime require measurement."
     ),
     row(
+        "E-060", "U10", "Sensing", "DS18B20 digital temperature sensor, 1-Wire, 3.3 V, TO-92 or 3-wire probe",
+        "Analog Devices / Maxim", "DS18B20",
+        datasheet="https://www.analog.com/media/en/technical-documentation/data-sheets/DS18B20.pdf",
+        status="PROVISIONAL", alt="MCP9808 (I2C, 2 GPIO); 10k NTC (analog, ADC)",
+        footprint="OFF_BOARD_WIRE", mech="ds18b20_to92_approx",
+        notes="Connected to J1A pin 17 (GPIO11), 3.3 V on pin 1/2, GND on pin 22, 4.7k pull-up. No PCB/enclosure change; solder to existing header pads from the bottom. Monitoring only; TCO/fuse remain safety. A missing/invalid sensor blocks ON.",
+        evidence="Analog Devices/Maxim DS18B20 datasheet; docs/hardware/DS18B20_INTEGRATION.md."
+    ),
+    row(
+        "E-061", "R9", "Passives", "4.7 kohm 1% 1/4 W resistor, DS18B20 1-Wire pull-up",
+        "Yageo", "CFR-25JB-52-4K7", status="PROVISIONAL",
+        footprint="OFF_BOARD_WIRE", mech="",
+        notes="Pull-up from DQ to 3.3 V; can be in the cable/connector. No PCB change.",
+        evidence="Standard 1-Wire pull-up; DS18B20 datasheet."
+    ),
+    row(
+        "E-062", "J9", "Connectors", "JST-XH 3-pin connector/cable for DS18B20 (3.3V, DQ, GND)",
+        "JST", "B3B-XH-A", status="PROVISIONAL",
+        footprint="OFF_BOARD_WIRE", mech="",
+        notes="Optional; direct solder to J1A pads is allowed. Keyed connector preferred.",
+        evidence="JST XH datasheet; sensor rework doc."
+    ),
+    row(
+        "E-063", "W_TEMP", "Cable", "Silicone cable 3-wire 28-30 AWG, 0.3 m, for DS18B20",
+        "Generic", "3W-28AWG-SIL", status="PROVISIONAL",
+        footprint="OFF_BOARD_WIRE", mech="",
+        notes="Strain relief; route away from mains. No PCB/enclosure change.",
+        evidence="Assembly note."
+    ),
+    row(
         "E-008", "Q1", "Switching", "N-channel MOSFET relay driver, logic-level, SOT-23",
         "Alpha & Omega Semiconductor", "AO3400A", datasheet="https://www.aosmd.com/res/data_sheets/AO3400A.pdf",
         status="PENDING_APPROVAL", alt="2N7002 (lower current); ULN2003 (module driver)",
@@ -150,13 +180,13 @@ ROWS = [
         evidence="Shopee Mega Electronics adapter listing; pinout not yet measured."
     ),
     row(
-        "E-010", "K1", "Switching", "2-channel 5 V optocoupler relay module, 10 A class claim, off-board, active-low input",
-        "Generic module (TBD)", "2CH-5V-OPTO-10A", revision="TBD batch",
+        "E-010", "K1", "Switching", "2-channel 5 V optocoupler relay module, HW-383 class, 10 A claim, off-board, active-low input",
+        "BEST A&Y (generic HW-383 class)", "2CH-5V-OPTO-10A", revision="2026-11-27 replacement",
         datasheet="https://www.handsontec.com/dataspecs/module/2Ch-relay.pdf",
-        status="DOCUMENTATION_DEFICIENT", alt="TE RT2 DPST-NO 8A PCB relay (earlier concept); 2P 16A contactor (larger)",
-        footprint="OFF_BOARD_MODULE", mech="relay_module_2ch_approx",
-        notes="User-selected common 2-channel module, off-board, mounted in enclosure. Two independent SPDT channels (L/N); NOT mechanically linked DPST. 10A is a vendor claim, not validated continuous rating. Provisional system rating is 6A because the BLX-A holder is 6.3A. Active-LOW input; verify JD-VCC/pinout. Do not claim safety-rated two-pole.",
-        evidence="Handsontec 2Ch relay datasheet; DigiKey TS0010D; verify exact batch/pinout/rating on arrival."
+        status="DOCUMENTATION_DEFICIENT", alt="Starlectric 14183026/19179363660 (HIGH/LOW jumper); SNW JAYA 10630793/4739563679",
+        footprint="OFF_BOARD_MODULE", mech="relay_module_2ch_50x41_approx",
+        notes="Actual replacement is BEST A&Y 5 V 2-channel optocoupler module, active LOW, 10 A/250 VAC claim. Module is 50 x 41 mm including the terminal block (Handsontec HW-383 drawing), not 50 x 26 mm; the enclosure relay shelf is 55 x 43 mm and shifted to y=-8. Two independent SPDT channels (L/N), NOT mechanically linked DPST. Provisional system rating is 6 A because the BLX-A holder is 6.3 A. Verify pinout VCC/IN1/IN2/GND and mounting-hole spacing on the sample.",
+        evidence="Shopee BEST A&Y listing 173966459/3157447149 (4.9, 437 reviews, 1RB+ sold, Surabaya); Handsontec 2Ch relay drawing 50 x 41 mm including terminal block. Exact batch/pinout/rating still to verify."
     ),
     row(
         "E-010A", "BRK1", "Mechanical", "Relay module mounting bracket/standoffs, flame-retardant, M3",
@@ -227,10 +257,10 @@ ROWS = [
         notes="Place close to LED data input.", evidence="Yageo datasheet."
     ),
     row(
-        "E-050", "F2", "Protection", "Resettable PTC fuse, 1.0 A hold, 1206, 5 V rail", "Generic (Marnov Electronic listing)", "PTC-1206-1.0A",
+        "E-050", "F2", "Protection", "Resettable PTC fuse, 1.0 A hold, 1206, 5 V rail", "Generic (PPTC Bekasi listing)", "PTC-1206-1.0A",
         status="PROVISIONAL", footprint="Fuse_1206_3216Metric", mech="fuse_1206_approx",
-        notes="Shopee part is 1.0 A hold, not 1.1 A. Protects the PSU board total 5 V output (J5/J6/J7) and wiring. Verify trip current and voltage drop; 5 V load must stay below hold with margin. Not a substitute for the mains fuse. The carrier has no PTC.",
-        evidence="Shopee PTC 1.0 A 1206 listing; generic datasheet not supplied. Hold/trip current must be measured."
+        notes="12 V 1 A variant selected (model 119324833062); 6 V Lisu rejected because 6 V is too close to the 5 V rail + TVS clamp. 1.0 A hold, 1206. Protects the PSU board total 5 V output (J5/J6/J7) and wiring. Verify trip current and voltage drop; 5 V load must stay below hold with margin. Not a substitute for the mains fuse. The carrier has no PTC.",
+        evidence="Shopee PPTC 12 V 1 A 1206 listing; generic datasheet not supplied. Hold/trip current must be measured."
     ),
     row(
         "E-051", "D1", "Protection", "TVS diode, 5 V standoff, 400 W, SMB", "Littelfuse", "SMBJ5.0A",
@@ -846,6 +876,38 @@ PROCUREMENT = [
         "notes": "PZEM TTL connector; J2 pin 1 is NC, PZEM 5V from PSU J7. Pin order must match the V4 batch. Can be soldered directly if the cable is not available.",
     },
     {
+        "line_id": "E-060", "stage": "CORE",
+        "selected": "DS18B20 TO-92 or 3-wire probe, 3.3 V",
+        "qty": 1, "unit_price": 15000,
+        "seller": "Shopee/local", "url": "",
+        "stock": "ESTIMATED", "verification": "ESTIMATED",
+        "notes": "Second sensor for course. 3-wire powered, 3.3 V, 4.7k pull-up. Solder to J1A pads; no PCB/enclosure change. Monitoring only.",
+    },
+    {
+        "line_id": "E-061", "stage": "CORE",
+        "selected": "4.7 kohm 1% 1/4 W resistor",
+        "qty": 1, "unit_price": 500,
+        "seller": "Shopee/local", "url": "",
+        "stock": "ESTIMATED", "verification": "ESTIMATED",
+        "notes": "1-Wire DQ pull-up to 3.3 V.",
+    },
+    {
+        "line_id": "E-062", "stage": "CORE",
+        "selected": "JST-XH 3-pin connector/cable",
+        "qty": 1, "unit_price": 3000,
+        "seller": "Shopee/local", "url": "",
+        "stock": "ESTIMATED", "verification": "ESTIMATED",
+        "notes": "Optional; direct solder allowed.",
+    },
+    {
+        "line_id": "E-063", "stage": "CORE",
+        "selected": "Silicone 3-wire cable 0.3 m",
+        "qty": 1, "unit_price": 5000,
+        "seller": "Shopee/local", "url": "",
+        "stock": "ESTIMATED", "verification": "ESTIMATED",
+        "notes": "Strain relief; keep away from mains.",
+    },
+    {
         "line_id": "E-026", "stage": "CORE",
         "selected": "JST-XH 4-pin cable for relay module",
         "qty": 1, "unit_price": 12300,
@@ -915,7 +977,7 @@ PROCUREMENT = [
         "seller": "Shopee",
         "url": "https://shopee.co.id/product/83275056/4659955289",
         "stock": "LISTED", "verification": "VERIFIED_AGGREGATOR",
-        "notes": "Strain relief must anchor the cable to the enclosure, not the PCB. Verify thread, seal, and flammability.",
+        "notes": "Listing minimum order 20; buy 20 (1 used, 19 spares). Strain relief must anchor the cable to the enclosure, not the PCB. Verify PA66/UL94 V-0, thread, seal, and flammability.",
     },
     {
         "line_id": "E-037", "stage": "CORE",
@@ -1033,8 +1095,8 @@ PROCUREMENT_OVERRIDES = {
         "notes": "Off-board module. The priced prototype uses a closed 100 A CT; a split CT is electrically equivalent for non-invasive sensing and easier to install. Official Peacefair V4 datasheet for the exact batch is not verified. UART level, isolation, terminal rating, and CT ratio must be measured. Do not confuse CT rating with output current rating.",
     },
     "E-010": {
-        "manufacturer": "Generic module (Songle-class relay)",
-        "notes": "User-selected common 2-channel module, off-board. Two independent SPDT channels (L/N), NOT mechanically linked DPST. 10 A is a vendor claim, not a validated continuous rating. Provisional system rating is 6 A because the BLX-A fuse holder is 6.3 A. Active-LOW input; verify JD-VCC/pinout. Priced module is a generic optocoupler board; relay brand/batch/rating/lifecycle are unverified.",
+        "manufacturer": "BEST A&Y (generic HW-383 class)",
+        "notes": "Actual replacement is BEST A&Y 5 V 2-channel optocoupler module, active LOW, 10 A/250 VAC claim, 50 x 41 mm including terminal block. Two independent SPDT channels (L/N), NOT mechanically linked DPST. Provisional system rating is 6 A because the BLX-A fuse holder is 6.3 A. Verify pinout VCC/IN1/IN2/GND, mounting-hole spacing, and weld/lifecycle. The enclosure relay shelf was widened to 55 x 43 mm for this module.",
     },
     "E-021": {
         "manufacturer": "Generic (SSD1306)",
@@ -1105,17 +1167,17 @@ SHOPEE_PROCUREMENT = {
     },
     "E-003": {
         "selected": "Hi-Link HLK-5M05, 5 V 1 A, 5 W",
-        "qty": 1, "unit_price": 30000,
-        "seller": "Shopee / toko elektronik malang",
-        "url": "https://shopee.co.id/product/310343993/44568415081",
-        "notes": "Price is far below market; verify authenticity, batch marking, and isolation. Batch certificate/hipot still required. Efficiency ~70%, so ~2.1 W heat.",
+        "qty": 1, "unit_price": 44000,
+        "seller": "Shopee / 14439227 (Surabaya)",
+        "url": "https://shopee.co.id/product/14439227/9182876993",
+        "notes": "HLK-5M05 variant, model 83755637313. Listing can be bought as 1 pc; the Rp30.000 listing required 10 pcs. Verify authenticity, batch marking, and isolation. Batch certificate/hipot still required. Efficiency ~70%, so ~2.1 W heat.",
     },
     "E-008": {
         "selected": "AO3400A SOT-23 N-channel MOSFET, 3 pcs",
         "qty": 3, "unit_price": 2597,
         "seller": "Shopee / GOODWORK Electronics",
         "url": "https://shopee.co.id/product/9011098/5116010755",
-        "notes": "3 pcs (1 used + 2 spares). Verify AO3400A marking and Vgs(th). Gate pulldown 100k and series 1k are mandatory.",
+        "notes": "Minimum order 4; buy 4 (1 used + 3 spares). Verify AO3400A marking and Vgs(th). Gate pulldown 100k and series 1k are mandatory.",
     },
     "E-009": {
         "selected": "74HCT125D SOP-14 level shifter + SOP14-DIP14 adapter",
@@ -1132,11 +1194,11 @@ SHOPEE_PROCUREMENT = {
         "notes": "Map pin 1 to pin 1 and verify continuity before inserting into U9.",
     },
     "E-010": {
-        "selected": "2-channel 5 V optocoupler relay module, 10 A class claim",
-        "qty": 1, "unit_price": 18000,
-        "seller": "Shopee / EasyWare Electronics",
-        "url": "https://shopee.co.id/product/65450634/6712855562",
-        "notes": "Two independent SPDT channels, NOT mechanically linked. 10 A is a vendor claim; provisional system rating is 6 A because the BLX-A holder is 6.3 A. Verify active-LOW input and weld behavior.",
+        "selected": "2-channel 5 V optocoupler relay module, HW-383 class, active LOW",
+        "qty": 1, "unit_price": 13900,
+        "seller": "Shopee / BEST A&Y",
+        "url": "https://shopee.co.id/product/173966459/3157447149",
+        "notes": "Replacement for the out-of-stock EasyWare HW-383. BEST A&Y, 4.9 (437 reviews), 1RB+ sold, Surabaya, active LOW. Module 50 x 41 mm including terminal block; enclosure relay shelf updated to 55 x 43 mm. Verify pinout VCC/IN1/IN2/GND and mounting holes.",
     },
     "E-011": {
         "selected": "Littelfuse 215-series 6.3 A 250 V slow-blow ceramic fuse, 5x20 mm",
@@ -1160,39 +1222,46 @@ SHOPEE_PROCUREMENT = {
         "notes": "Generic 10D271K, 10 pcs. Measure disc diameter and lead pitch; D12/7.5 mm PCB footprint is provisional. Surge coordination/end-of-life unverified.",
     },
     "E-014": {
-        "selected": "Generic thermal cutoff 96 C, 10 A / 250 VAC, 2 pcs",
-        "qty": 2, "unit_price": 2100,
-        "seller": "Shopee / Aneka Teknik Surabaya",
-        "url": "https://shopee.co.id/product/129979722/22351099166",
-        "notes": "Generic 96 C, NOT SEFUSE SF96E. Verify marking 96 C/RFT 99 C/holding 84 C, body dimensions, and lead pitch. Clamp to the hottest terminal/HLK/PCB spot. One-shot, independent of firmware.",
+        "selected": "Generic thermal cutoff 96 C, 10 A / 250 VAC, 96C variant",
+        "qty": 2, "unit_price": 1500,
+        "seller": "Shopee / 51364444 (Bogor)",
+        "url": "https://shopee.co.id/product/51364444/16542509113",
+        "notes": "96 C variant, model 215056826571. Minimum order 10; buy 10 (1 used + 9 spares). Generic, NOT SEFUSE SF96E. Verify marking 96 C/RFT 99 C/holding 84 C, body dimensions, and lead pitch. Clamp to the hottest terminal/HLK/PCB spot. One-shot, independent of firmware.",
     },
     "E-050": {
-        "selected": "PTC resettable fuse 1.0 A, 1206",
-        "qty": 2, "unit_price": 3500,
-        "seller": "Shopee / Marnov Electronic",
-        "url": "https://shopee.co.id/product/29614947/24440996652",
-        "notes": "1.0 A hold, not 1.1 A. Verify trip current and voltage drop; keep 5 V load below hold with margin. 1 used + 1 spare.",
+        "selected": "PTC resettable fuse 1.0 A, 12 V, 1206",
+        "qty": 2, "unit_price": 1500,
+        "seller": "Shopee / 292092948 (Bekasi)",
+        "url": "https://shopee.co.id/product/292092948/27668136392",
+        "notes": "12 V 1 A variant, model 119324833062. Minimum order 1; buy 2 (1 used + 1 spare). Chosen over the Lisu 6 V PTC because 6 V is too close to the 5 V rail + TVS clamp. Verify trip current and voltage drop; keep 5 V load below hold with margin.",
     },
     "E-051": {
         "selected": "SMBJ5.0A TVS diode, 600 W, SMB",
         "qty": 2, "unit_price": 927,
         "seller": "Shopee / GOODWORK Electronics",
         "url": "https://shopee.co.id/product/9011098/45700185815",
-        "notes": "SMBJ5.0A 600 W. Cathode to +5V, anode to GND; place near the 5 V output.",
+        "notes": "Minimum order 10; buy 10 (1 used + 9 spares). SMBJ5.0A 600 W. Cathode to +5V, anode to GND; place near the 5 V output.",
     },
     "E-053": {
         "selected": "JST-XH 2-pin PCB connector, straight, 5 pcs",
         "qty": 5, "unit_price": 350,
         "seller": "Shopee / Sleman Electronic",
         "url": "https://shopee.co.id/product/147804825/12393968788",
-        "notes": "3 used + 2 spares. Verify 3 A rating and keying.",
+        "notes": "5 used + 20 spares. Listing minimum order 25; buy 25. Verify 3 A rating and keying.",
     },
     "E-054": {
         "selected": "JST-XH 2-pin cable 20 cm male+female, 3 sets",
         "qty": 3, "unit_price": 1800,
         "seller": "Shopee / Sleman Electronic",
         "url": "https://shopee.co.id/product/147804825/23455158888",
-        "notes": "3 sets for 5 V/carrier/relay/spare. Label both ends; do not swap polarity.",
+        "notes": "3 power + 1 button = 4 used; listing minimum order 6, buy 6 (2 spares). Label both ends; do not swap polarity.",
+    },
+    "E-023": {
+        "selected": "6x6x5 mm tactile switch, 2 pcs (1 + 1 spare)",
+        "qty": 1, "unit_price": 250,
+        "seller": "Shopee / jogjarobotika",
+        "url": "https://shopee.co.id/product/92457567/1869185702",
+        "notes": "6x6x5, model 23635918268. Minimum order 1; buy 2. The 15 mm cap is not used because the enclosure uses a printed 56.9 mm plunger. Do not use the EELIC 6x6x8 pack.",
     },
     "E-029": {
         "selected": "KF129-2P 5.08 mm terminal block, 300 V / 25 A claim",
@@ -1390,7 +1459,7 @@ def main() -> None:
         "design_revision": "REV_D_CORE_ONLY",
         "currency": "IDR",
         "generated_at": now,
-        "pricing_status": "PROCUREMENT_PRICED_2026-11-16",
+        "pricing_status": "PROCUREMENT_PRICED_2026-11-27",
         "design_bom_pricing_status": "UNPRICED",
         "procurement_matrix": "bom/BOM_PROCUREMENT.csv",
         "procurement_report": "research/PROCUREMENT_INDONESIA.md",
@@ -1415,10 +1484,10 @@ def main() -> None:
         "budget_cap_idr": BUDGET_CAP_IDR,
         "shipping_estimate_idr": SHIPPING_ESTIMATE_IDR,
         "batch_10_units": {"subtotal_idr": None, "status": "NOT_QUOTED"},
-        "owned_components": {"market_cost_idr": None, "cash_out_cost_idr": None, "note": "Q28=B: none owned."},
+        "owned_components": {"market_cost_idr": 117114, "cash_out_cost_idr": 0, "note": "ESP32-S3-DevKitC-1 N16R8 is owned; market cost is reference only, cash-out excluded."},
         "notes": [
             "Engineering BOM is still unpriced; dated prototype buy list is bom/BOM_PROCUREMENT.csv.",
-            "The actual Shopee cart (CORE_ONLY_SHOPEE_SHOPPING_LIST.csv, 45 priced lines) subtotal is Rp640,074 before shipping; BOM_PROCUREMENT includes PCB-fab estimates and spares, so its subtotal is not identical.",
+            "The dated shopping list `bom/CORE_ONLY_SHOPEE_SHOPPING_LIST.xlsx` has 46 buy lines: Rp659.038 components + Rp311.328 PCB carrier service = Rp970.366 before shipping. BOM_PROCUREMENT is an engineering allocation and may differ. ESP32-S3 is owned and excluded from cash-out.",
             "Prices are listing prices, not supplier quotes. Shipping/tax are separate estimates.",
             "REV_D is CORE-only. OLED, RTC, external RGB, their connectors, 330R, and I2C pullups are DEFERRED and excluded from procurement.",
             f"CORE electronics is Rp{core_subtotal:,} (Rp{core_subtotal + SHIPPING_ESTIMATE_IDR:,} all-in) at marketplace prices; the mechanical addendum (~Rp{MECH_ADDENDUM_IDR:,}) makes it about Rp{core_subtotal + SHIPPING_ESTIMATE_IDR + MECH_ADDENDUM_IDR:,} all-in. EasyWare restock gives about Rp{core_restock + SHIPPING_ESTIMATE_IDR + MECH_ADDENDUM_IDR:,} all-in with the addendum. FULL UI is deferred in REV_D. Do not downgrade safety.",

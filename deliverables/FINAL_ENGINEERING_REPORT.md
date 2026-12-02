@@ -120,7 +120,7 @@ and is not part of the active build; do not downgrade safety parts to force it.
 - Functional split: mains / isolation barrier / SELV / network.
 - PE continuous; no relay/fuse in PE.
 - Two-channel L/N switching reviewed; off-board 2-channel module is **not** a mechanically linked DPST; final 8 A.
-- PZEM UART isolated by the module’s internal optocouplers; no external ADuM/B0505S. CT around one conductor. No TMP102/temperature sensor.
+- PZEM UART isolated by the module’s internal optocouplers; no external ADuM/B0505S. CT around one conductor. DS18B20 on GPIO11 provides temperature monitoring; TCO/fuse remain protection.
 - Relay driver with 100 kΩ pulldown, flyback diode, boot-safe OFF.
 - Device is source of truth for commanded/fault/lockout; API stores shadow.
 - UI shows `commanded` vs `observed`; `APPLIED` only after ACK.

@@ -1,0 +1,6 @@
+item_id,item,qty,unit,estimated_unit_idr,estimated_total_idr,category,status,notes
+E-060,DS18B20 digital temperature sensor (TO-92 or 3-wire probe) 3.3 V,1,pcs,15000,15000,Sensing,PROVISIONAL,Prefer known-brand 3-wire probe; no parasite power; SELV only
+E-061,Resistor 4.7 kohm 1% 1/4 W,1,pcs,500,500,Passives,PROVISIONAL,1-Wire pull-up DQ to 3.3 V
+E-062,JST-XH 3-pin connector + cable,1,set,3000,3000,Connectors,PROVISIONAL,Optional; direct solder allowed
+E-063,Silicone cable 3-wire 28-30 AWG 0.3 m,1,pcs,5000,5000,Cable,PROVISIONAL,Strain relief; route away from mains
+E-064,Heat-shrink / cable tie,1,set,1000,1000,Consumables,PROVISIONAL,Mechanical retention

@@ -55,7 +55,7 @@ Source: [`reports/VALIDATION_SUMMARY.json`](../reports/VALIDATION_SUMMARY.json),
 | Mains isolation/creepage/clearance | Working voltage, OVC, PD, material group, altitude, coating not finalized | Licensed standard + engineer worksheet + physical creepage check |
 | Hipot/insulation resistance/leakage | No lab/hardware | Qualified lab test |
 | PE continuity/fault current | No hardware/lab | PE bond hardware + continuity/fault test |
-| Thermal 8 A / fuse / TCO / HLK | No closed-enclosure thermal test | Thermal chamber/thermocouples at 8 A |
+| Thermal 8 A / fuse / TCO / HLK / DS18B20 | No closed-enclosure thermal test; DS18B20 rework not built | Thermal chamber/thermocouples at 8 A; DS18B20 read + 24 h soak |
 | Load/inrush/relay lifecycle | No hardware/lab | Load bank + relay lifecycle test |
 | Physical fit/sealing/impact/IP | No printed enclosure | Print, assemble, measure, seal, impact test |
 | Firmware flash/boot waveform | No board/scope | Verified DevKitC-1 + flash + logic analyzer/scope |

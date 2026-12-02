@@ -74,6 +74,7 @@ export interface DeviceSafetySnapshot {
   time?: TimeStatus;
   meterValid: boolean;
   temperatureValid: boolean;
+  temperatureC?: number | null;
   lastCommandSequence: number;
   lastCommandId: string | null;
   stateVersion: number;

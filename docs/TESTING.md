@@ -87,6 +87,7 @@ Examples of BLOCKED:
 - thermal/fuse/surge
 - boot-safe waveform
 - physical load/temperature
+- DS18B20 rework continuity, 1-Wire address/CRC, reference-temperature comparison, 24 h soak
 - PostgreSQL migration
 - production MQTT auth/ACL
 - offline router/cloud test

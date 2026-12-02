@@ -195,7 +195,7 @@ flowchart LR
 | Relay contact / coil | Off-board module; SELV coil driver; contacts in mains zone | Module batch/rating unverified |
 | USB / service | USB restricted while mains present | Design rule; hardware not tested |
 | Enclosure | 220 × 120 × 70 mm, mechanical barrier at x = −4 mm | Digital fit only; material/flame/impact unverified |
-| Thermal | Fuse + 99 °C TCO; no firmware temperature sensor | Not tested at 8 A |
+| Thermal | Fuse + 99 °C TCO; DS18B20 GPIO11 monitoring (not safety-rated) | Not tested at 8 A |
 | PZEM UART | Internal optocouplers only in REV_D_CORE_ONLY; `OUT3` conditional | Batch/hipot unverified; external ADuM/B0505S is the fallback |
 
 Read the full safety case: [`../safety/ISOLATION_PLAN.md`](../safety/ISOLATION_PLAN.md), [`../safety/PROTECTION_COORDINATION.md`](../safety/PROTECTION_COORDINATION.md), [`../safety/CLEARANCE_CREEPAGE_WORKSHEET.md`](../safety/CLEARANCE_CREEPAGE_WORKSHEET.md).

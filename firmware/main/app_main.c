@@ -6,7 +6,7 @@
  *   - force the relay GPIO to a safe OFF level before anything else
  *   - run the portable smartplug_core state machine
  *   - handle a debounced physical button as a local toggle
- *   - refuse ON while meter validity is not established (no temperature sensor)
+ *   - refuse ON while meter or temperature validity is not established
  *
  * This is NOT a complete product firmware: PZEM, Wi-Fi, MQTT, OTA, and
  * provisioning are separate components and are not yet integrated here.
@@ -25,6 +25,7 @@
 #include "nvs_flash.h"
 
 #include "board_config.h"
+#include "ds18b20.h"
 #include "smartplug_core.h"
 #include "status_rgb.h"
 #include "time_service.h"
@@ -33,6 +34,8 @@ static const char *TAG = "smartplug";
 static sp_state_t g_state;
 static uint32_t g_command_sequence = 0;
 static sp_source_t g_last_source = SP_SRC_EMERGENCY;
+static volatile float g_temperature_c = 0.0f;
+static volatile bool g_temperature_valid = false;
 
 static void relay_init_safe(void) {
     /*
@@ -103,6 +106,28 @@ static void issue_button_toggle(void) {
     }
 }
 
+static void temperature_task(void *arg)
+{
+    (void)arg;
+    for (;;) {
+        float celsius = 0.0f;
+        const bool ok = ds18b20_read_celsius(&celsius);
+        if (ok && celsius >= TEMP_VALID_MIN_C && celsius <= TEMP_VALID_MAX_C) {
+            g_temperature_c = celsius;
+            g_temperature_valid = true;
+            if (celsius >= TEMP_WARN_C) {
+                ESP_LOGW(TAG, "temperature %.2f C >= warning %.1f C", (double)celsius, (double)TEMP_WARN_C);
+            } else {
+                ESP_LOGI(TAG, "temperature %.2f C", (double)celsius);
+            }
+        } else {
+            g_temperature_valid = false;
+            ESP_LOGW(TAG, "DS18B20 read invalid; ON is blocked while temperature is required");
+        }
+        vTaskDelay(pdMS_TO_TICKS(2000));
+    }
+}
+
 void app_main(void) {
     esp_err_t nvs_result = nvs_flash_init();
     if (nvs_result == ESP_ERR_NVS_NO_FREE_PAGES || nvs_result == ESP_ERR_NVS_NEW_VERSION_FOUND) {
@@ -113,6 +138,13 @@ void app_main(void) {
 
     relay_init_safe();
     button_init();
+    const esp_err_t temp_init = ds18b20_init(PIN_TEMP_DS18B20);
+    if (temp_init != ESP_OK) {
+        ESP_LOGW(TAG, "DS18B20 init: %s (will retry in task)", esp_err_to_name(temp_init));
+    }
+    if (xTaskCreate(temperature_task, "temperature", 3072, NULL, 3, NULL) != pdPASS) {
+        ESP_LOGE(TAG, "could not start temperature task");
+    }
     time_service_init();
     status_rgb_init();
     status_rgb_set(STATUS_RGB_BOOT);
@@ -124,16 +156,18 @@ void app_main(void) {
     g_state.time = time_service_status(now_ms);
     g_state.clock_valid = g_state.time.valid;
     g_state.meter_valid = false;       /* PZEM not integrated yet -> ON rejected */
-    g_state.temperature_valid = false; /* no temperature sensor installed */
-    g_state.temperature_required = false; /* hardware TCO/fuse only; no firmware thermal monitor */
+    g_state.temperature_valid = false; /* first DS18B20 read pending */
+    g_state.temperature_c = 0.0f;
+    g_state.temperature_required = true; /* DS18B20 is part of this build */
     g_state.lockout = false;
 
-    ESP_LOGW(TAG, "BOOT_SAFE: relay OFF; time invalid; meter not valid; no temperature sensor (hardware TCO only)");
+    ESP_LOGW(TAG, "BOOT_SAFE: relay OFF; time invalid; meter not valid; DS18B20 on GPIO%d; temperature required", PIN_TEMP_DS18B20);
     vTaskDelay(pdMS_TO_TICKS(2000));
 
     /* Only a safe local OFF state is entered automatically. ON remains blocked
-     * until the meter service establishes validity. No temperature sensor is
-     * installed; thermal protection is hardware-only (fuse + TCO). */
+     * until the meter service establishes validity and the DS18B20 reports a
+     * valid temperature. The sensor is monitoring only; TCO/fuse are the
+     * hardware thermal protection. */
     g_state.mode = SP_MODE_READY_OFF;
     status_rgb_set(STATUS_RGB_TIME_INVALID);
 
@@ -142,6 +176,8 @@ void app_main(void) {
         time_service_tick(now_ms);
         g_state.time = time_service_status(now_ms);
         g_state.clock_valid = g_state.time.valid;
+        g_state.temperature_valid = g_temperature_valid;
+        g_state.temperature_c = g_temperature_c;
         if (!g_state.clock_valid && g_state.commanded_output == SP_OUTPUT_ON &&
             g_last_source == SP_SRC_SCHEDULE) {
             g_state.commanded_output = SP_OUTPUT_OFF;

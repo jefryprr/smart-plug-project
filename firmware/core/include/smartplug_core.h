@@ -82,6 +82,7 @@ typedef struct {
     sp_time_status_t time;
     bool meter_valid;
     bool temperature_valid;
+    float temperature_c;
     bool temperature_required;
     uint32_t last_command_sequence;
     char last_command_id[SP_COMMAND_ID_MAX];

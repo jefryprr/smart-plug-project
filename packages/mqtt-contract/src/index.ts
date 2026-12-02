@@ -133,6 +133,8 @@ export const MqttDeviceStateSchema = z
     clock_valid: z.boolean(),
     meter_valid: z.boolean(),
     temperature_valid: z.boolean(),
+    temperature_c: z.number().finite().nullable().optional(),
+    temperature_required: z.boolean().optional(),
     time_valid: z.boolean().optional(),
     time_source: z.enum(["sntp", "api", "mqtt", "manual", "none"]).optional(),
     last_sync: z.string().datetime().nullable().optional(),

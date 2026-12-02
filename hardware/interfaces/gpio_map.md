@@ -8,7 +8,7 @@
 | Function | GPIO | Direction | Pull/Boot | Hazard if high | Firmware define |
 |---|---:|---|---|---|---|
 | relay_control | 4 | output | 100 kΩ pulldown to GND + 1 kΩ series / LOW (external pulldown) | Relay coil energized -> output ON | `PIN_RELAY_CTRL` |
-| relay_feedback_optional | 11 | input | 10 kΩ pullup (feedback module open-drain) / HIGH (not populated) | No direct hazard; feedback only | `PIN_RELAY_FEEDBACK` |
+| temperature_ds18b20 | 11 | input/output | 4.7 kΩ pullup to 3.3 V (external) / HIGH (1-Wire idle) | No direct hazard; SELV sensor only | `PIN_TEMP_DS18B20` |
 | button | 5 | input | 10 kΩ pullup; button to GND / HIGH | No direct hazard; long-press reset must be safe | `PIN_BUTTON` |
 | pzem_uart_tx | 17 | output | none / HIGH (UART idle) | No direct hazard; SELV via PZEM internal isolation | `PIN_PZEM_TX` |
 | pzem_uart_rx | 18 | input | 10 kΩ pullup / HIGH | No direct hazard; SELV via PZEM internal isolation | `PIN_PZEM_RX` |

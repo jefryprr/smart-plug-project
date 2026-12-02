@@ -25,8 +25,8 @@ listing research for 57 BOM lines gives:
 
 REV_D_CORE_ONLY removes the **TMP102** and the external **ADuM1201 + B0505S** barrier.
 The PZEM-004T V4 internal optocouplers are the galvanic barrier; the carrier
-only level-shifts the 5 V TTL UART. There is no firmware temperature sensor;
-thermal protection is hardware-only (fuse + one-shot TCO).
+only level-shifts the 5 V TTL UART. The initial CORE-only build had no temperature sensor;
+the 2026-12-02 rework adds a DS18B20 on GPIO11 for monitoring. TCO/fuse remain the hardware protection.
 
 ## Decision
 
@@ -42,7 +42,7 @@ thermal protection is hardware-only (fuse + one-shot TCO).
    or `BLOCKED`. Price does not imply approval.
 6. Do not remove fuse, MOV, TCO, PE, terminals, enclosure, relay rating, or
    PZEM internal-isolation review to fit the budget.
-7. Do not add a firmware temperature requirement: no sensor is installed.
+7. The 2026-12-02 rework adds DS18B20; temperature_required may be true for the updated build. TCO/fuse remain safety.
 
 ## Consequences
 
@@ -61,7 +61,7 @@ thermal protection is hardware-only (fuse + one-shot TCO).
 
 - Increase the budget to ~Rp850.000–900.000 for FULL.
 - Build CORE only and use web/serial UI; add display/RTC later.
-- Restore a temperature sensor (TMP102/MCP9808/DS18B20) and external UART
+- A DS18B20 temperature sensor has been restored on GPIO11 (monitoring only); external UART
   isolation as a future safety revision; this adds cost and requires a new
   schematic/PCB revision.
 

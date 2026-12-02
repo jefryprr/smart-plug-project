@@ -1,0 +1,48 @@
+
+> esp32-s3-iot-smart-plug@0.1.0 typecheck
+> npm run build:packages && npm run typecheck --workspaces --if-present
+
+
+> esp32-s3-iot-smart-plug@0.1.0 build:packages
+> npm run build -w @smartplug/domain && npm run build -w @smartplug/api-contract && npm run build -w @smartplug/mqtt-contract && npm run build -w @smartplug/device-simulator
+
+
+> @smartplug/domain@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @smartplug/api-contract@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @smartplug/mqtt-contract@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @smartplug/device-simulator@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> @smartplug/api@0.1.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+
+> @smartplug/web@0.1.0 typecheck
+> tsc --noEmit
+
+
+> @smartplug/device-simulator@0.1.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+
+> @smartplug/domain@0.1.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+
+> @smartplug/api-contract@0.1.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+
+> @smartplug/mqtt-contract@0.1.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
