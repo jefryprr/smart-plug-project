@@ -12,14 +12,14 @@
   },
   "dependencies": {
     "@fastify/cors": "^11.4.3",
-    "@fastify/helmet": "^13.2.0",
-    "@fastify/rate-limit": "^11.2.2",
+    "@fastify/helmet": "^13.2.1",
+    "@fastify/rate-limit": "^11.3.0",
     "@smartplug/api-contract": "*",
     "@smartplug/domain": "*",
     "@smartplug/mqtt-contract": "*",
     "fastify": "^5.12.8",
-    "jose": "^6.2.17",
-    "mqtt": "^5.16.1",
+    "jose": "^6.2.19",
+    "mqtt": "^5.17.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
