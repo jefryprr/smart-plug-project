@@ -1,0 +1,431 @@
+{
+  "title": "SMART-PLUG-V2 fabset verification",
+  "overall": "WARN",
+  "boards": [
+    {
+      "title": "FABSET carrier (smartplug.kicad_pcb)",
+      "status": "WARN",
+      "checks": [
+        {
+          "name": "drc",
+          "status": "PASS",
+          "detail": "carrier: 0 violations, 0 unconnected; ignored checks=['missing_courtyard', 'track_not_centered_on_via', 'tuning_profile_track_geometries', 'footprint_filters_mismatch', 'footprint_type_mismatch']",
+          "data": {}
+        },
+        {
+          "name": "board_size",
+          "status": "PASS",
+          "detail": "carrier: 100.10x70.10 mm (including 0.1 mm outline stroke)",
+          "data": {}
+        },
+        {
+          "name": "board_thickness",
+          "status": "PASS",
+          "detail": "carrier: 1.6 mm",
+          "data": {}
+        },
+        {
+          "name": "copper_layers",
+          "status": "PASS",
+          "detail": "carrier: 2 copper layers",
+          "data": {}
+        },
+        {
+          "name": "via_types",
+          "status": "PASS",
+          "detail": "carrier: all 15 vias are through-hole",
+          "data": {}
+        },
+        {
+          "name": "board_stats",
+          "status": "INFO",
+          "detail": "carrier: 29 footprints, 104 pads, 15 vias",
+          "data": {
+            "footprints": 29,
+            "pads": 104,
+            "vias": 15
+          }
+        },
+        {
+          "name": "job_size",
+          "status": "PASS",
+          "detail": "carrier: job size 100.1x70.1 mm matches board + stroke",
+          "data": {}
+        },
+        {
+          "name": "job_layers",
+          "status": "PASS",
+          "detail": "carrier: LayerNumber=2",
+          "data": {}
+        },
+        {
+          "name": "job_thickness",
+          "status": "PASS",
+          "detail": "carrier: BoardThickness=1.6",
+          "data": {}
+        },
+        {
+          "name": "job_functions",
+          "status": "PASS",
+          "detail": "carrier: all 7 fabrication functions present",
+          "data": {}
+        },
+        {
+          "name": "job_file_refs",
+          "status": "PASS",
+          "detail": "carrier: every job-file reference exists",
+          "data": {}
+        },
+        {
+          "name": "job_finish",
+          "status": "WARN",
+          "detail": "carrier: job Finish='None'; set finish in the PO",
+          "data": {}
+        },
+        {
+          "name": "job_revision",
+          "status": "WARN",
+          "detail": "carrier: job Revision='rev?'; set revision in the PO",
+          "data": {}
+        },
+        {
+          "name": "gerber_functions",
+          "status": "PASS",
+          "detail": "carrier: 7 expected layers present",
+          "data": {}
+        },
+        {
+          "name": "empty_layer",
+          "status": "INFO",
+          "detail": "carrier/smartplug-B_Silkscreen.gbo: empty layer (no drawn content)",
+          "data": {}
+        },
+        {
+          "name": "edge_closure",
+          "status": "PASS",
+          "detail": "carrier: closed outline, one component, 4 segments",
+          "data": {}
+        },
+        {
+          "name": "edge_extents",
+          "status": "PASS",
+          "detail": "carrier: Edge_Cuts extents match board bbox",
+          "data": {}
+        },
+        {
+          "name": "extent_silk",
+          "status": "WARN",
+          "detail": "carrier/smartplug-F_Silkscreen.gto: 1.22 mm outside board (fab CAM should clip)",
+          "data": {}
+        },
+        {
+          "name": "extent_copper_mask",
+          "status": "PASS",
+          "detail": "carrier: copper and mask are inside the board outline",
+          "data": {}
+        },
+        {
+          "name": "drill_count",
+          "status": "PASS",
+          "detail": "carrier/PTH: 89 hits",
+          "data": {}
+        },
+        {
+          "name": "drill_alignment",
+          "status": "PASS",
+          "detail": "carrier/PTH: max nearest-target distance 0.0005 mm",
+          "data": {}
+        },
+        {
+          "name": "drill_tools",
+          "status": "PASS",
+          "detail": "carrier/PTH: tools [0.4, 0.7, 0.8, 0.95, 1.0]",
+          "data": {}
+        },
+        {
+          "name": "drill_count",
+          "status": "PASS",
+          "detail": "carrier/NPTH: 4 hits",
+          "data": {}
+        },
+        {
+          "name": "drill_alignment",
+          "status": "PASS",
+          "detail": "carrier/NPTH: max nearest-target distance 0.0000 mm",
+          "data": {}
+        },
+        {
+          "name": "drill_tools",
+          "status": "PASS",
+          "detail": "carrier/NPTH: tools [3.2]",
+          "data": {}
+        },
+        {
+          "name": "mask_openings",
+          "status": "PASS",
+          "detail": "carrier: every pad has a mask opening on its copper side",
+          "data": {}
+        },
+        {
+          "name": "via_tenting",
+          "status": "WARN",
+          "detail": "carrier: 4 vias exposed by nearby pad mask openings; 7 via-in-pad exposed. Confirm assembly intent.",
+          "data": {
+            "near": [
+              [
+                [
+                  "F"
+                ],
+                83.5,
+                33.0,
+                0.565,
+                "near-pad"
+              ],
+              [
+                [
+                  "F"
+                ],
+                77.0,
+                28.5,
+                0.508,
+                "near-pad"
+              ],
+              [
+                [
+                  "F"
+                ],
+                63.5,
+                63.0,
+                0.15,
+                "near-pad"
+              ],
+              [
+                [
+                  "F"
+                ],
+                79.0,
+                19.5,
+                0.508,
+                "near-pad"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "silk_mask_overlap",
+          "status": "PASS",
+          "detail": "carrier/F.Silkscreen: 0 px overlap (0.000%)",
+          "data": {}
+        },
+        {
+          "name": "silk_mask_overlap",
+          "status": "INFO",
+          "detail": "carrier/B.Silkscreen: empty layer",
+          "data": {}
+        }
+      ]
+    },
+    {
+      "title": "FABSET psu (psu_rev_d.kicad_pcb)",
+      "status": "WARN",
+      "checks": [
+        {
+          "name": "drc",
+          "status": "PASS",
+          "detail": "psu: 0 violations, 0 unconnected; ignored checks=['missing_courtyard', 'track_not_centered_on_via', 'tuning_profile_track_geometries', 'footprint_filters_mismatch', 'footprint_type_mismatch']",
+          "data": {}
+        },
+        {
+          "name": "board_size",
+          "status": "PASS",
+          "detail": "psu: 50.10x65.10 mm (including 0.1 mm outline stroke)",
+          "data": {}
+        },
+        {
+          "name": "board_thickness",
+          "status": "PASS",
+          "detail": "psu: 1.6 mm",
+          "data": {}
+        },
+        {
+          "name": "copper_layers",
+          "status": "PASS",
+          "detail": "psu: 2 copper layers",
+          "data": {}
+        },
+        {
+          "name": "via_types",
+          "status": "PASS",
+          "detail": "psu: all 6 vias are through-hole",
+          "data": {}
+        },
+        {
+          "name": "board_stats",
+          "status": "INFO",
+          "detail": "psu: 19 footprints, 34 pads, 6 vias",
+          "data": {
+            "footprints": 19,
+            "pads": 34,
+            "vias": 6
+          }
+        },
+        {
+          "name": "job_size",
+          "status": "PASS",
+          "detail": "psu: job size 50.1x65.1 mm matches board + stroke",
+          "data": {}
+        },
+        {
+          "name": "job_layers",
+          "status": "PASS",
+          "detail": "psu: LayerNumber=2",
+          "data": {}
+        },
+        {
+          "name": "job_thickness",
+          "status": "PASS",
+          "detail": "psu: BoardThickness=1.6",
+          "data": {}
+        },
+        {
+          "name": "job_functions",
+          "status": "PASS",
+          "detail": "psu: all 7 fabrication functions present",
+          "data": {}
+        },
+        {
+          "name": "job_file_refs",
+          "status": "PASS",
+          "detail": "psu: every job-file reference exists",
+          "data": {}
+        },
+        {
+          "name": "job_finish",
+          "status": "WARN",
+          "detail": "psu: job Finish='None'; set finish in the PO",
+          "data": {}
+        },
+        {
+          "name": "job_revision",
+          "status": "WARN",
+          "detail": "psu: job Revision='rev?'; set revision in the PO",
+          "data": {}
+        },
+        {
+          "name": "job_copper_weight",
+          "status": "WARN",
+          "detail": "psu: job stackup says 1 oz; PO must state 2 oz target",
+          "data": {}
+        },
+        {
+          "name": "gerber_functions",
+          "status": "PASS",
+          "detail": "psu: 7 expected layers present",
+          "data": {}
+        },
+        {
+          "name": "edge_closure",
+          "status": "PASS",
+          "detail": "psu: closed outline, one component, 8 segments",
+          "data": {}
+        },
+        {
+          "name": "edge_extents",
+          "status": "PASS",
+          "detail": "psu: Edge_Cuts extents match board bbox",
+          "data": {}
+        },
+        {
+          "name": "extent_silk",
+          "status": "WARN",
+          "detail": "psu/psu_rev_d-F_Silkscreen.gto: 1.72 mm outside board (fab CAM should clip)",
+          "data": {}
+        },
+        {
+          "name": "extent_copper_mask",
+          "status": "PASS",
+          "detail": "psu: copper and mask are inside the board outline",
+          "data": {}
+        },
+        {
+          "name": "drill_count",
+          "status": "PASS",
+          "detail": "psu/PTH: 28 hits",
+          "data": {}
+        },
+        {
+          "name": "drill_alignment",
+          "status": "PASS",
+          "detail": "psu/PTH: max nearest-target distance 0.0000 mm",
+          "data": {}
+        },
+        {
+          "name": "drill_tools",
+          "status": "PASS",
+          "detail": "psu/PTH: tools [0.7, 0.8, 1.0, 1.3, 1.6]",
+          "data": {}
+        },
+        {
+          "name": "drill_count",
+          "status": "PASS",
+          "detail": "psu/NPTH: 3 hits",
+          "data": {}
+        },
+        {
+          "name": "drill_alignment",
+          "status": "PASS",
+          "detail": "psu/NPTH: max nearest-target distance 0.0000 mm",
+          "data": {}
+        },
+        {
+          "name": "drill_tools",
+          "status": "PASS",
+          "detail": "psu/NPTH: tools [3.2]",
+          "data": {}
+        },
+        {
+          "name": "mask_openings",
+          "status": "PASS",
+          "detail": "psu: every pad has a mask opening on its copper side",
+          "data": {}
+        },
+        {
+          "name": "via_tenting",
+          "status": "WARN",
+          "detail": "psu: 1 via-in-pad exposed; vias are tented but not plugged/filled",
+          "data": {
+            "in_pad": [
+              [
+                [
+                  "F"
+                ],
+                12.0,
+                37.9,
+                0.0,
+                "via-in-pad"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "silk_mask_overlap",
+          "status": "PASS",
+          "detail": "psu/F.Silkscreen: 0 px overlap (0.000%)",
+          "data": {}
+        },
+        {
+          "name": "silk_mask_overlap",
+          "status": "PASS",
+          "detail": "psu/B.Silkscreen: 0 px overlap (0.000%)",
+          "data": {}
+        },
+        {
+          "name": "psu_notch",
+          "status": "PASS",
+          "detail": "psu: no copper or mask inside the routed notch",
+          "data": {}
+        }
+      ]
+    }
+  ]
+}

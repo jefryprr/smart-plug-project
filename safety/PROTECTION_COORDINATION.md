@@ -48,6 +48,7 @@ PE → dedicated chassis stud → socket PE (tidak diputus)
 - Nilai prospective short-circuit current di lokasi instalasi **belum diukur**.
 - Jangan memakai fuse kaca murah tanpa breaking capacity yang terdokumentasi.
 - Koordinasi harus dihitung oleh engineer, bukan dipilih dari nama "10 A". Holder BLX-A 6.3 A membatasi arus kontinu; fuse 10 A tidak boleh dipasang di holder ini.
+- **Polaritas:** F1/TF1 hanya di satu kutub. Karena plug Type F bisa dibalik, fuse/TCO dapat berada di N. Ini bukan kegagalan konektivitas, tetapi kegagalan alokasi proteksi; perlu keputusan engineer (double-pole fuse/breaker, input non-reversible, atau safety case).
 
 ## 5. Status
 

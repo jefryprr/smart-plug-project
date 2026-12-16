@@ -1,0 +1,26 @@
+🎚 **[20 PCS] YAGEO 0805 Capacitor 50V ±5% ±10% X5R X7R NP0 C0G 8pF 330pF 4.7nF 10nF 100nF 10uF Multilayer Ceramic Kapasitor SMD SMT MLCC**
+5 variants | Kapasitansi
+
+1. **330pF X7R**
+   💰 Rp4.000
+   ✅ In stock | 🆔 model_id: `246763465438`
+
+2. **4.7nF X7R**
+   💰 Rp4.000
+   ❌ Out of stock | 🆔 model_id: `246763465439`
+
+3. **10pcs 10uF X5R**
+   💰 Rp7.500
+   ❌ Out of stock | 🆔 model_id: `246763465441`
+
+4. **100nF X7R**
+   💰 Rp8.000
+   ✅ In stock | 🆔 model_id: `158829616637`
+
+5. **8pF NP0**
+   💰 Rp4.000
+   ✅ In stock | 🆔 model_id: `246763465437`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/65450634/26463850078

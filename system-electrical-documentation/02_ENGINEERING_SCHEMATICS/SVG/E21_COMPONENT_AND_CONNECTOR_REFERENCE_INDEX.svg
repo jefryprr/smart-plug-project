@@ -1,0 +1,625 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594.0mm" height="420.0mm" viewBox="0 0 594.0 420.0">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="18" y="24" font-family="Arial, Helvetica, sans-serif" font-size="4.6" font-weight="bold" fill="#000000" text-anchor="start">COMPONENT AND CONNECTOR REFERENCE INDEX</text>
+<text x="18" y="31" font-family="Arial, Helvetica, sans-serif" font-size="2.3" font-weight="normal" fill="#000000" text-anchor="start">Original reference -&gt; EasyEDA designator -&gt; page -&gt; device. Board prefixes are preserved.</text>
+<rect x="20" y="55" width="65" height="6" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="21.0" y="58.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">Original ref</text>
+<rect x="85" y="55" width="45" height="6" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="86.0" y="58.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">EasyEDA</text>
+<rect x="130" y="55" width="40" height="6" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="131.0" y="58.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">Board</text>
+<rect x="170" y="55" width="65" height="6" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="171.0" y="58.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">Page</text>
+<rect x="235" y="55" width="55" height="6" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="236.0" y="58.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">Device</text>
+<rect x="290" y="55" width="45" height="6" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="291.0" y="58.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">Status</text>
+<rect x="20" y="61" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="64.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD:P1</text>
+<rect x="85" y="61" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="64.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">P1</text>
+<rect x="130" y="61" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="64.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD</text>
+<rect x="170" y="61" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="64.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S01 AC INPUT PROTECTION</text>
+<rect x="235" y="61" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="64.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">XH2.54-3P</text>
+<rect x="290" y="61" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="64.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">DOCUMENTED-EXTERNAL</text>
+<rect x="20" y="67" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="70.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD:PE1</text>
+<rect x="85" y="67" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="70.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PE1</text>
+<rect x="130" y="67" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="70.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD</text>
+<rect x="170" y="67" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="70.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S01 AC INPUT PROTECTION</text>
+<rect x="235" y="67" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="70.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">TP-橘色测试点</text>
+<rect x="290" y="67" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="70.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">DOCUMENTED-EXTERNAL</text>
+<rect x="20" y="73" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="76.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:TB1</text>
+<rect x="85" y="73" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="76.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">TB1</text>
+<rect x="130" y="73" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="76.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="73" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="76.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S01 AC INPUT PROTECTION</text>
+<rect x="235" y="73" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="76.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">KF129-5.08-2P</text>
+<rect x="290" y="73" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="76.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="79" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="82.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:F1</text>
+<rect x="85" y="79" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="82.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">F1_PSU</text>
+<rect x="130" y="79" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="82.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="79" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="82.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S01 AC INPUT PROTECTION</text>
+<rect x="235" y="79" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="82.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">4A5x20保险管底座</text>
+<rect x="290" y="79" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="82.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="85" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="88.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:MOV1</text>
+<rect x="85" y="85" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="88.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">MOV1_PSU</text>
+<rect x="130" y="85" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="88.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="85" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="88.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S01 AC INPUT PROTECTION</text>
+<rect x="235" y="85" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="88.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">10D271K</text>
+<rect x="290" y="85" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="88.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="91" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="94.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:TF1</text>
+<rect x="85" y="91" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="94.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">TF1_PSU</text>
+<rect x="130" y="91" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="94.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="91" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="94.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S01 AC INPUT PROTECTION</text>
+<rect x="235" y="91" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="94.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">4A5x20保险管底座</text>
+<rect x="290" y="91" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="94.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="97" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="100.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:TB2</text>
+<rect x="85" y="97" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="100.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">TB2</text>
+<rect x="130" y="97" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="100.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="97" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="100.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S01 AC INPUT PROTECTION</text>
+<rect x="235" y="97" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="100.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">KF129-5.08-2P</text>
+<rect x="290" y="97" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="100.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="103" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="106.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD:X1</text>
+<rect x="85" y="103" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="106.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">X1</text>
+<rect x="130" y="103" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="106.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD</text>
+<rect x="170" y="103" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="106.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S01 AC INPUT PROTECTION</text>
+<rect x="235" y="103" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="106.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">XH2.54-3P</text>
+<rect x="290" y="103" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="106.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">DOCUMENTED-EXTERNAL</text>
+<rect x="20" y="109" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="112.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:PS1</text>
+<rect x="85" y="109" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="112.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PS1</text>
+<rect x="130" y="109" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="112.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="109" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="112.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S02 PSU BOARD</text>
+<rect x="235" y="109" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="112.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">HLK-5M05</text>
+<rect x="290" y="109" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="112.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PENDING_APPROVAL</text>
+<rect x="20" y="115" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="118.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:F2</text>
+<rect x="85" y="115" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="118.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">F2_PSU</text>
+<rect x="130" y="115" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="118.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="115" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="118.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S02 PSU BOARD</text>
+<rect x="235" y="115" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="118.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">WH30-300</text>
+<rect x="290" y="115" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="118.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="121" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="124.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:D1</text>
+<rect x="85" y="121" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="124.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">D1_PSU</text>
+<rect x="130" y="121" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="124.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="121" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="124.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S02 PSU BOARD</text>
+<rect x="235" y="121" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="124.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">SMBJ5.0A</text>
+<rect x="290" y="121" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="124.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="127" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="130.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:C1</text>
+<rect x="85" y="127" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="130.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">C1_PSU</text>
+<rect x="130" y="127" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="130.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="127" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="130.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S02 PSU BOARD</text>
+<rect x="235" y="127" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="130.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">100uF 10V</text>
+<rect x="290" y="127" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="130.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="133" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="136.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:C2</text>
+<rect x="85" y="133" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="136.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">C2_PSU</text>
+<rect x="130" y="133" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="136.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="133" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="136.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S02 PSU BOARD</text>
+<rect x="235" y="133" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="136.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">电容35P-C0805</text>
+<rect x="290" y="133" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="136.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="139" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="142.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:J5</text>
+<rect x="85" y="139" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="142.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">J5_PSU</text>
+<rect x="130" y="139" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="142.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="139" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="142.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S03 DC DISTRIBUTION</text>
+<rect x="235" y="139" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="142.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">XH2.54-2P</text>
+<rect x="290" y="139" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="142.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="145" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="148.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:J6</text>
+<rect x="85" y="145" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="148.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">J6_PSU</text>
+<rect x="130" y="145" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="148.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="145" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="148.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S03 DC DISTRIBUTION</text>
+<rect x="235" y="145" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="148.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">XH2.54-2P</text>
+<rect x="290" y="145" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="148.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="151" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="154.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU:J7</text>
+<rect x="85" y="151" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="154.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">J7_PSU</text>
+<rect x="130" y="151" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="154.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PSU</text>
+<rect x="170" y="151" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="154.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S03 DC DISTRIBUTION</text>
+<rect x="235" y="151" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="154.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">XH2.54-2P</text>
+<rect x="290" y="151" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="154.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="157" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="160.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:C1</text>
+<rect x="85" y="157" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="160.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">C1</text>
+<rect x="130" y="157" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="160.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="170" y="157" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="160.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S04 CARRIER POWER</text>
+<rect x="235" y="157" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="160.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">100uF 10V</text>
+<rect x="290" y="157" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="160.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="163" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="166.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:C2</text>
+<rect x="85" y="163" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="166.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">C2</text>
+<rect x="130" y="163" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="166.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="170" y="163" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="166.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S04 CARRIER POWER</text>
+<rect x="235" y="163" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="166.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">电容35P-C0805</text>
+<rect x="290" y="163" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="166.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="169" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="172.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:J8</text>
+<rect x="85" y="169" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="172.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">J8</text>
+<rect x="130" y="169" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="172.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="170" y="169" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="172.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S04 CARRIER POWER</text>
+<rect x="235" y="169" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="172.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">XH2.54-2P</text>
+<rect x="290" y="169" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="172.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="175" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="178.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:JP1</text>
+<rect x="85" y="175" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="178.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">JP1</text>
+<rect x="130" y="175" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="178.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="170" y="175" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="178.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S04 CARRIER POWER</text>
+<rect x="235" y="175" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="178.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">Jumper2</text>
+<rect x="290" y="175" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="178.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="181" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="184.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:J1A</text>
+<rect x="85" y="181" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="184.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">J1A</text>
+<rect x="130" y="181" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="184.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="170" y="181" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="184.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S05 ESP32 MAPPING</text>
+<rect x="235" y="181" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="184.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">YXY-PZ2.54-1X22PIN-DIP</text>
+<rect x="290" y="181" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="184.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="187" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="190.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD:U1</text>
+<rect x="85" y="187" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="190.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">U1</text>
+<rect x="130" y="187" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="190.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD</text>
+<rect x="170" y="187" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="190.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S05 ESP32 MAPPING</text>
+<rect x="235" y="187" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="190.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">ESP32-S3-DEVKITC-1-N8</text>
+<rect x="290" y="187" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="190.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">USER_CONFIRMED</text>
+<rect x="20" y="193" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="196.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:J1B</text>
+<rect x="85" y="193" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="196.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">J1B</text>
+<rect x="130" y="193" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="131.0" y="196.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="170" y="193" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="171.0" y="196.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S05 ESP32 MAPPING</text>
+<rect x="235" y="193" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="236.0" y="196.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">YXY-PZ2.54-1X22PIN-DIP</text>
+<rect x="290" y="193" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="291.0" y="196.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="55" width="65" height="6" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="321.0" y="58.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">OFFBOARD:U2</text>
+<rect x="385" y="55" width="45" height="6" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="386.0" y="58.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">U2</text>
+<rect x="430" y="55" width="40" height="6" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="431.0" y="58.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">OFFBOARD</text>
+<rect x="470" y="55" width="65" height="6" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="471.0" y="58.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">S06 PZEM MEASUREMENT</text>
+<rect x="535" y="55" width="55" height="6" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="536.0" y="58.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">XH2.54-8PIN</text>
+<rect x="590" y="55" width="45" height="6" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="591.0" y="58.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">DOCUMENTATION_DEFICIENT</text>
+<rect x="320" y="61" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="64.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD:CT1</text>
+<rect x="385" y="61" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="64.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CT1</text>
+<rect x="430" y="61" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="64.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD</text>
+<rect x="470" y="61" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="64.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S06 PZEM MEASUREMENT</text>
+<rect x="535" y="61" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="64.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">XH2.54-2P</text>
+<rect x="590" y="61" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="64.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">DOCUMENTED-EXTERNAL</text>
+<rect x="320" y="67" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="70.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:J2</text>
+<rect x="385" y="67" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="70.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">J2</text>
+<rect x="430" y="67" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="70.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="67" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="70.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S06 PZEM MEASUREMENT</text>
+<rect x="535" y="67" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="70.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">XH2.54-4P</text>
+<rect x="590" y="67" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="70.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="73" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="76.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:R4</text>
+<rect x="385" y="73" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="76.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">R4</text>
+<rect x="430" y="73" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="76.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="73" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="76.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S06 PZEM MEASUREMENT</text>
+<rect x="535" y="73" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="76.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">R0805测试</text>
+<rect x="590" y="73" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="76.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="79" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="82.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:R5</text>
+<rect x="385" y="79" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="82.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">R5</text>
+<rect x="430" y="79" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="82.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="79" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="82.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S06 PZEM MEASUREMENT</text>
+<rect x="535" y="79" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="82.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">R0805测试</text>
+<rect x="590" y="79" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="82.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="85" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="88.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:U9</text>
+<rect x="385" y="85" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="88.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">U9</text>
+<rect x="430" y="85" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="88.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="85" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="88.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S07 UART LEVEL INTERFACE</text>
+<rect x="535" y="85" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="88.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">74HCT125DB,118</text>
+<rect x="590" y="85" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="88.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="91" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="94.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:C3</text>
+<rect x="385" y="91" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="94.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">C3</text>
+<rect x="430" y="91" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="94.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="91" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="94.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S07 UART LEVEL INTERFACE</text>
+<rect x="535" y="91" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="94.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">电容35P-C0805</text>
+<rect x="590" y="91" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="94.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="97" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="100.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:R1</text>
+<rect x="385" y="97" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="100.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">R1</text>
+<rect x="430" y="97" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="100.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="97" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="100.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S08 RELAY DRIVER</text>
+<rect x="535" y="97" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="100.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">R0805测试</text>
+<rect x="590" y="97" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="100.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="103" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="106.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:R2</text>
+<rect x="385" y="103" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="106.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">R2</text>
+<rect x="430" y="103" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="106.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="103" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="106.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S08 RELAY DRIVER</text>
+<rect x="535" y="103" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="106.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">R0805测试</text>
+<rect x="590" y="103" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="106.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="109" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="112.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:C4</text>
+<rect x="385" y="109" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="112.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">C4</text>
+<rect x="430" y="109" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="112.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="109" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="112.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S08 RELAY DRIVER</text>
+<rect x="535" y="109" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="112.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">电容35P-C0805</text>
+<rect x="590" y="109" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="112.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="115" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="118.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:Q1</text>
+<rect x="385" y="115" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="118.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">Q1</text>
+<rect x="430" y="115" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="118.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="115" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="118.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S08 RELAY DRIVER</text>
+<rect x="535" y="115" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="118.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">AO3400</text>
+<rect x="590" y="115" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="118.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PENDING_APPROVAL</text>
+<rect x="320" y="121" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="124.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:J3</text>
+<rect x="385" y="121" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="124.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">J3</text>
+<rect x="430" y="121" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="124.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="121" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="124.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S08 RELAY DRIVER</text>
+<rect x="535" y="121" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="124.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">XH2.54-4P</text>
+<rect x="590" y="121" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="124.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="127" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="130.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD:K1</text>
+<rect x="385" y="127" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="130.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">K1</text>
+<rect x="430" y="127" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="130.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD</text>
+<rect x="470" y="127" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="130.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S09 OUTPUT SWITCHING</text>
+<rect x="535" y="127" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="130.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">XH2.54-8PIN</text>
+<rect x="590" y="127" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="130.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">DOCUMENTATION_DEFICIENT</text>
+<rect x="320" y="133" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="136.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:R8</text>
+<rect x="385" y="133" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="136.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">R8</text>
+<rect x="430" y="133" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="136.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="133" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="136.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S10 BUTTON UI</text>
+<rect x="535" y="133" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="136.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">R0805测试</text>
+<rect x="590" y="133" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="136.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="139" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="142.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:J6</text>
+<rect x="385" y="139" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="142.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">J6</text>
+<rect x="430" y="139" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="142.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="139" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="142.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S10 BUTTON UI</text>
+<rect x="535" y="139" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="142.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">XH2.54-2P</text>
+<rect x="590" y="139" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="142.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="145" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="148.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD:SW1</text>
+<rect x="385" y="145" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="148.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">SW1</text>
+<rect x="430" y="145" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="148.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD</text>
+<rect x="470" y="145" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="148.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S10 BUTTON UI</text>
+<rect x="535" y="145" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="148.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">SWITCH</text>
+<rect x="590" y="145" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="148.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">DOCUMENTED-EXTERNAL</text>
+<rect x="320" y="151" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="154.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD:U10</text>
+<rect x="385" y="151" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="154.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">U10</text>
+<rect x="430" y="151" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="154.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD</text>
+<rect x="470" y="151" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="154.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S11 EXTERNAL MODULES</text>
+<rect x="535" y="151" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="154.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">DS18B20</text>
+<rect x="590" y="151" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="154.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="157" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="160.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD:R9</text>
+<rect x="385" y="157" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="160.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">R9</text>
+<rect x="430" y="157" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="160.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD</text>
+<rect x="470" y="157" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="160.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S11 EXTERNAL MODULES</text>
+<rect x="535" y="157" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="160.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">R0805测试</text>
+<rect x="590" y="157" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="160.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="163" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="166.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD:W5V_CARRIER</text>
+<rect x="385" y="163" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="166.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">W5V_CARRIER</text>
+<rect x="430" y="163" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="166.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">OFFBOARD</text>
+<rect x="470" y="163" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="166.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S12 INTERBOARD CONNECTIVITY</text>
+<rect x="535" y="163" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="166.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">XH2.54-2P</text>
+<rect x="590" y="163" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="166.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">DOCUMENTED-EXTERNAL</text>
+<rect x="320" y="169" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="172.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:TP1</text>
+<rect x="385" y="169" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="172.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">TP1</text>
+<rect x="430" y="169" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="172.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="169" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="172.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S15 TEST POINTS</text>
+<rect x="535" y="169" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="172.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">TP-橘色测试点</text>
+<rect x="590" y="169" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="172.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="175" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="178.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:TP2</text>
+<rect x="385" y="175" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="178.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">TP2</text>
+<rect x="430" y="175" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="178.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="175" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="178.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S15 TEST POINTS</text>
+<rect x="535" y="175" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="178.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">TP-橘色测试点</text>
+<rect x="590" y="175" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="178.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="181" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="184.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:TP4</text>
+<rect x="385" y="181" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="184.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">TP4</text>
+<rect x="430" y="181" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="184.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="181" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="184.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S15 TEST POINTS</text>
+<rect x="535" y="181" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="184.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">TP-橘色测试点</text>
+<rect x="590" y="181" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="184.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="320" y="187" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="321.0" y="190.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER:TP5</text>
+<rect x="385" y="187" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="386.0" y="190.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">TP5</text>
+<rect x="430" y="187" width="40" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="431.0" y="190.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">CARRIER</text>
+<rect x="470" y="187" width="65" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="471.0" y="190.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">S15 TEST POINTS</text>
+<rect x="535" y="187" width="55" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="536.0" y="190.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">TP-橘色测试点</text>
+<rect x="590" y="187" width="45" height="6" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="591.0" y="190.72" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="10" y="10" width="574.0" height="400.0" fill="none" stroke="#000000" stroke-width="0.6"/>
+<rect x="15" y="15" width="564.0" height="390.0" fill="none" stroke="#000000" stroke-width="0.25"/>
+<line x1="85.5" y1="10" x2="85.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="85.5" y1="405.0" x2="85.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="85.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">1</text>
+<line x1="156.0" y1="10" x2="156.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="156.0" y1="405.0" x2="156.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="156.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">2</text>
+<line x1="226.5" y1="10" x2="226.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="226.5" y1="405.0" x2="226.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="226.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">3</text>
+<line x1="297.0" y1="10" x2="297.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="297.0" y1="405.0" x2="297.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="297.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">4</text>
+<line x1="367.5" y1="10" x2="367.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="367.5" y1="405.0" x2="367.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="367.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">5</text>
+<line x1="438.0" y1="10" x2="438.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="438.0" y1="405.0" x2="438.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="438.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">6</text>
+<line x1="508.5" y1="10" x2="508.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="508.5" y1="405.0" x2="508.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="508.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">7</text>
+<line x1="10" y1="112.5" x2="15" y2="112.5" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="112.5" x2="584.0" y2="112.5" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="113.3" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<line x1="10" y1="210.0" x2="15" y2="210.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="210.0" x2="584.0" y2="210.0" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="210.8" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">B</text>
+<line x1="10" y1="307.5" x2="15" y2="307.5" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="307.5" x2="584.0" y2="307.5" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="308.3" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">C</text>
+<rect x="399.0" y="367.0" width="180" height="38" fill="none" stroke="#000000" stroke-width="0.5"/>
+<line x1="399.0" y1="367.0" x2="579.0" y2="367.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="375.0" x2="579.0" y2="375.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="383.0" x2="579.0" y2="383.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="391.0" x2="579.0" y2="391.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="397.0" x2="579.0" y2="397.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="405.0" x2="579.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="449.0" y1="367.0" x2="449.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="529.0" y1="367.0" x2="529.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<text x="401.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">PROJECT</text>
+<text x="451.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="bold" fill="#000000" text-anchor="start">SMART-PLUG-V2</text>
+<text x="531.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">DWG</text>
+<text x="531.0" y="395.0" font-family="Arial, Helvetica, sans-serif" font-size="2.2" font-weight="bold" fill="#000000" text-anchor="start">E21</text>
+<text x="401.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">TITLE</text>
+<text x="451.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="bold" fill="#000000" text-anchor="start">COMPONENT_AND_CONNECTOR_REFERENCE_INDEX</text>
+<text x="401.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">REV</text>
+<text x="451.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">A</text>
+<text x="531.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">SHEET 1/1</text>
+<text x="401.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">DATE</text>
+<text x="451.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">2026-12-06</text>
+<text x="531.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">A3</text>
+<text x="401.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">STATUS</text>
+<text x="451.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#800000" text-anchor="start">PROVISIONAL / ENGINEERING HOLD</text>
+<text x="531.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">PREPARED BY: automated</text>
+</svg>

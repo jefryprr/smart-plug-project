@@ -52,3 +52,11 @@ __pycache__/
 .venv/
 .history/
 hardware/kicad/.history/
+
+# Local agent/tool config and Visio lock/temp files
+.opencode/
+~$$*
+*.tmp.vsdx
+
+# Third-party reference repos cloned locally (contains nested git repos)
+engineering-reference-lab/

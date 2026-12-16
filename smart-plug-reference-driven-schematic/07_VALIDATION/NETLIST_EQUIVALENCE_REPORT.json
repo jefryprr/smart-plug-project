@@ -1,0 +1,12 @@
+{
+  "before_project": "Previous 18-page native project (46 components / 225 pins / 134 mapped / 23 nets)",
+  "optimized_project": "SMART-PLUG-UNIFIED-OPTIMIZED (46 components / 225 pins / 134 mapped / 23 nets)",
+  "pre_reopen_pins": 225,
+  "post_reopen_pins": 225,
+  "old_pins": 225,
+  "pre_reopen_identical_post": true,
+  "optimized_identical_old": true,
+  "pre_post_diff": 0,
+  "optimized_old_diff": 0,
+  "result": "PASS"
+}

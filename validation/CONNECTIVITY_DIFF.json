@@ -3,10 +3,12 @@
     "status": "PASS",
     "members": [
       "P1:PE",
-      "WPE:1",
+      "WPE_IN:1",
+      "PE1:PE",
+      "WPE_OUT:1",
       "X1:PE"
     ],
-    "rule": "PE must connect input to output without relay/fuse/thermal cutoff."
+    "rule": "PE must go plug PE -> chassis stud (PE1) -> socket PE, without relay/fuse/thermal cutoff."
   },
   "relay_contacts_separate": {
     "status": "PASS",
@@ -19,7 +21,22 @@
   "pzem_isolation": {
     "status": "PASS",
     "failures": [],
-    "note": "No net may short PZEM mains terminals to its TTL side. PZEM internal optocouplers are the barrier."
+    "mains_sense_connected": true,
+    "l_net": [
+      "PS2:L",
+      "WL_OUT:1",
+      "K1:COM1",
+      "W_PZEM_L:1",
+      "U2:L"
+    ],
+    "n_net": [
+      "PS2:N",
+      "WN_OUT:1",
+      "K1:COM2",
+      "W_PZEM_N:1",
+      "U2:N"
+    ],
+    "note": "No net may short PZEM mains terminals to its TTL side; PZEM L/N must connect to PSU TB2 L/N. PZEM internal optocouplers are the barrier."
   },
   "mains_selv_separation": {
     "status": "PASS",
@@ -37,11 +54,11 @@
   },
   "bom_crosscheck": {
     "status": "PASS",
-    "master_rows": 59,
+    "master_rows": 63,
     "pcba_rows": 17,
     "missing_refs_in_master": [],
-    "unpriced_lines": 59,
-    "unapproved_lines": 59,
+    "unpriced_lines": 63,
+    "unapproved_lines": 63,
     "approved_for_fabrication": 0,
     "limitations": [
       "Engineering BOM is unpriced; bom/BOM_PROCUREMENT.csv is a dated listing matrix, not a supplier quote."

@@ -1,0 +1,27 @@
+PCB FABRICATION ORDER — SMART-PLUG-V2 SELV CARRIER
+Revision/date: REV_D_CORE_ONLY, 2026-11-27
+Toolchain: KiCad 10.0.8
+
+Size: 100 x 70 mm
+Layers: 2 (double-sided, through-hole vias only)
+Material: FR4, UL94 V-0
+Thickness: 1.6 mm +/- 10%
+Copper: 1 oz both sides
+Surface finish: LF-HASL (or ENIG — confirm)
+Solder mask: both sides, green
+Silkscreen: both sides, white (bottom layer is empty by design)
+Min trace/space: 0.30 / 0.15 mm
+Vias: tented both sides, not plugged/filled
+Mounting holes: 4 x 3.2 mm NPTH
+Fiducials: 3 x 1 mm top, 2 mm mask opening
+Electrical test: 100% flying probe / e-test
+Impedance control: not required
+Edge plating / castellation: none
+Paste/stencil: not included (bare board)
+
+Quantity: [fill in] pcs
+Panelization: [single / panel with rails — fill in]
+Shipping: [address]
+
+STATUS: PROVISIONAL / ENGINEERING_REVIEW_REQUIRED / NOT_FOR_FABRICATION
+This is a SELV control board only. No mains on this PCB.

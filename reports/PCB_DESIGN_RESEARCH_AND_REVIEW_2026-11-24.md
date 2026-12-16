@@ -140,10 +140,10 @@ Yang sudah baik:
 | Layer | 2 | 2 |
 | Copper | 1 oz (desain) | 2 oz target (tidak tercantum di stackup) |
 | Footprint | 29 (22 assembled + 3 fiducial + 4 mounting) | 19 (13 assembled + 3 mounting + 3 fiducial) |
-| Track segment | 109 | 37 |
+| Track segment | 101 | 37 |
 | Via | 15 | 6 |
-| Width track | 0.3 mm (59), 0.6 mm (50) | 1.0 mm (18), 1.5 mm (5), 2.5 mm (14) |
-| Layer track | F.Cu 97 / B.Cu 12 | F.Cu 34 / B.Cu 3 |
+| Width track | 0.3 mm (55), 0.6 mm (46) | 1.0 mm (18), 1.5 mm (5), 2.5 mm (14) |
+| Layer track | F.Cu 93 / B.Cu 8 | F.Cu 34 / B.Cu 3 |
 | Copper zone | 1 (GND, B.Cu) | 0 |
 | DRC | 0 violations / 0 unconnected @ 0.15 mm | 0 violations / 0 unconnected @ 0.5 mm |
 | Board min clearance | 0.0 mm | 0.0 mm |

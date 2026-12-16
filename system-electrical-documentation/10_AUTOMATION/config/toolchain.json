@@ -1,0 +1,23 @@
+{
+  "project": "SMART-PLUG-V2",
+  "design_revision": "REV_D_CORE_ONLY",
+  "doc_revision": "DOC-A",
+  "date": "2026-12-06",
+  "host": "Windows 10.0.26300 AMD64",
+  "python_system": "3.11.15",
+  "python_kicad": "3.11.5",
+  "kicad_cli": "10.0.8",
+  "pcbnew": "10.0.8",
+  "easyeda_pro": "4.1.105.0339a6cd",
+  "reportlab": "5.1.0",
+  "pymupdf": "2.2",
+  "pillow": "13.0.0",
+  "native_project": "01_EASYEDA_NATIVE_PROJECT/SMARTPLUG-V2-SYSTEM-EE-R5.eprj3",
+  "easyeda_schematic_name": "Schematic1",
+  "easyeda_pages": 18,
+  "easyeda_components": 46,
+  "easyeda_mapped_pins": 134,
+  "easyeda_drc_errors": 0,
+  "easyeda_drc_warnings": 5,
+  "drawings": 24
+}

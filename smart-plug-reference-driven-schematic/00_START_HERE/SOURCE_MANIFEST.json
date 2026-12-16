@@ -1,0 +1,69 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "id": "carrier_pcb",
+      "path": "hardware/kicad/smartplug.kicad_pcb",
+      "role": "Carrier PCB source",
+      "exists": true,
+      "size": 241306,
+      "sha256": "baeef30f1bf0ff1bb7ddfb49a8c64d37312be24931f3f63243361bbc8676befe"
+    },
+    {
+      "id": "psu_pcb",
+      "path": "hardware/kicad/psu_rev_d.kicad_pcb",
+      "role": "PSU PCB source",
+      "exists": true,
+      "size": 109785,
+      "sha256": "b02657feeb968879c1f470fd06be188e7b6bb1a174d19f154d1c0badc5f91f4e"
+    },
+    {
+      "id": "master_pdf",
+      "path": "smart-plug-reference-driven-schematic/01_MASTER_ENGINEERING_DRAWING/SMART_PLUG_MASTER_UNIFIED_SCHEMATIC.pdf",
+      "role": "Master PDF",
+      "exists": true,
+      "size": 203690,
+      "sha256": "adc97c828c397ede695035fd0fe6de87dffddb99be355a725a127fad6ff09873"
+    },
+    {
+      "id": "master_svg",
+      "path": "smart-plug-reference-driven-schematic/01_MASTER_ENGINEERING_DRAWING/SMART_PLUG_MASTER_UNIFIED_SCHEMATIC.svg",
+      "role": "Master SVG",
+      "exists": true,
+      "size": 398447,
+      "sha256": "00ee9fdb8fb703afd7513faa7a2431cb9f5d2db3ee7efd3d66fc4342eb5d2833"
+    },
+    {
+      "id": "master_png",
+      "path": "smart-plug-reference-driven-schematic/01_MASTER_ENGINEERING_DRAWING/SMART_PLUG_MASTER_UNIFIED_SCHEMATIC.png",
+      "role": "Master PNG",
+      "exists": true,
+      "size": 3657051,
+      "sha256": "e5f3943fe88bc35bd9d89338025127371aa9f2cc573c5a356b0801a41e1c77b0"
+    },
+    {
+      "id": "native_project",
+      "path": "smart-plug-reference-driven-schematic/02_NATIVE_EASYEDA/SMART_PLUG_REFERENCE_DRIVEN_UNIFIED_SCHEMATIC/SMART_PLUG_REFERENCE_DRIVEN_UNIFIED_SCHEMATIC.eprj3",
+      "role": "Native project index",
+      "exists": true,
+      "size": 2547,
+      "sha256": "13301b983175539254e20734b37a637c21b0091432cbd943e9774167c76e1f2a"
+    },
+    {
+      "id": "native_sheet",
+      "path": "smart-plug-reference-driven-schematic/02_NATIVE_EASYEDA/SMART_PLUG_REFERENCE_DRIVEN_UNIFIED_SCHEMATIC/sch/UNIFIED_OPT/SHEET_1.esch2",
+      "role": "Native sheet",
+      "exists": true,
+      "size": 1297737,
+      "sha256": "a079633444434230660a25b76f58cc0f9ca9670489661423af2e88a4332780b7"
+    },
+    {
+      "id": "canonical",
+      "path": "smart-plug-reference-driven-schematic/06_CONNECTIVITY_DATA/CANONICAL_CONNECTIVITY.json",
+      "role": "Canonical connectivity",
+      "exists": true,
+      "size": 112686,
+      "sha256": "c747bc0974f97e97a34f58a62d186632653f5ba2210d0a6e479c5744dbdceafe"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+design_revision: REV_D_CORE_ONLY / FAB_RULES_2026-11-28
+date: 2026-11-28
+toolchain: KiCad 10.0.8
+kicad_cli: tools/kicad/bin/kicad-cli.exe
+
+carrier_source: hardware/kicad/smartplug.kicad_pcb
+carrier_sha256: BAEEF30F1BF0FF1BB7DDFB49A8C64D37312BE24931F3F63243361BBC8676BEFE
+carrier_project: hardware/kicad/smartplug.kicad_pro
+carrier_project_sha256: 0ABEE55B7724E4AB75F9B767CEAD8E9907AEA98D4DA5E0B6305256A841DE435E
+carrier_size_mm: 100.0 x 70.0
+carrier_layers: 2
+carrier_copper: 1 oz both sides
+
+old_backup: hardware/manufacturing/provisional/source_backup_2026-11-28/smartplug_pre_fab_rules.kicad_pcb
+old_backup_sha256: 572F8A7DC8EB41B5B965E4AA2573E4A78EF78F3560FDB1D9AFC741BE0BE547F2
+
+rules:
+  min_clearance_mm: 0.5
+  min_track_width_mm: 0.3
+  actual_track_widths_mm: 0.4 signal, 0.6 power
+  min_drill_mm: 0.8
+  via_diameter_mm: 1.1
+  via_drill_mm: 0.8
+  via_annular_mm: 0.15
+  hole_clearance_mm: 0.5
+  hole_to_hole_mm: 0.5
+  copper_edge_clearance_mm: 0.5
+
+results:
+  drc: 0 violations, 0 unconnected
+  erc: 0 violations
+  gerber_layers: 7
+  drill_pth: 88
+  drill_npth: 4
+  verification_overall: WARN (0 FAIL)
+
+notes:
+- The carrier was rerouted from the same placement/netlist. Footprint positions,
+  pad nets, and text labels are unchanged except JP1 pad width and TP drills.
+- The PSU board is not changed by this revision.
+- Finish and revision in the .gbrjob are still metadata placeholders; the PO
+  must set them.
+
+carrier_gerber_zip: zips/SMARTPLUG_CARRIER_FAB_RULES_2026-11-28.zip
+carrier_gerber_zip_sha256: db9ac0a4b02e68ed2222adef0477d2917f99373da20b3c43b991b99127394de7
+

@@ -1,0 +1,33 @@
+id,feature,x,y,z,diameter_mm,depth_mm,type,fastener,source,status,note,axis
+LID-01,Lid screw / M3 insert,10,10,60.0,4.2,5.5,heat-set insert,M3x16,parameters.yaml lid_screw_positions,DESIGN_DEFINED,Counterbore 6.5 x 1.8 from top; clearance 3.2,Z
+LID-02,Lid screw / M3 insert,210,10,60.0,4.2,5.5,heat-set insert,M3x16,parameters.yaml lid_screw_positions,DESIGN_DEFINED,Counterbore 6.5 x 1.8 from top; clearance 3.2,Z
+LID-03,Lid screw / M3 insert,10,110,60.0,4.2,5.5,heat-set insert,M3x16,parameters.yaml lid_screw_positions,DESIGN_DEFINED,Counterbore 6.5 x 1.8 from top; clearance 3.2,Z
+LID-04,Lid screw / M3 insert,210,110,60.0,4.2,5.5,heat-set insert,M3x16,parameters.yaml lid_screw_positions,DESIGN_DEFINED,Counterbore 6.5 x 1.8 from top; clearance 3.2,Z
+CAR-01,Carrier PCB standoff / M3 insert,8.5,28.5,2.5,4.2,5.5,heat-set insert,M3x8 + 1 mm spacer,parameters.yaml pcb_hole_positions_board_mm + pcb_origin_mm,DESIGN_DEFINED,PCB hole 3.2; standoff OD 8.0,Z
+CAR-02,Carrier PCB standoff / M3 insert,101.5,28.5,2.5,4.2,5.5,heat-set insert,M3x8 + 1 mm spacer,parameters.yaml pcb_hole_positions_board_mm + pcb_origin_mm,DESIGN_DEFINED,PCB hole 3.2; standoff OD 8.0,Z
+CAR-03,Carrier PCB standoff / M3 insert,8.5,91.5,2.5,4.2,5.5,heat-set insert,M3x8 + 1 mm spacer,parameters.yaml pcb_hole_positions_board_mm + pcb_origin_mm,DESIGN_DEFINED,PCB hole 3.2; standoff OD 8.0,Z
+CAR-04,Carrier PCB standoff / M3 insert,101.5,91.5,2.5,4.2,5.5,heat-set insert,M3x8 + 1 mm spacer,parameters.yaml pcb_hole_positions_board_mm + pcb_origin_mm,DESIGN_DEFINED,PCB hole 3.2; standoff OD 8.0,Z
+PZEM-01,PZEM bracket pilot,118.5,27.5,2.5,2.5,5.5,self-tap pilot,M3x8,parameters.yaml module_bosses.pzem,DESIGN_DEFINED,Boss OD 6.0,Z
+PZEM-02,PZEM bracket pilot,141.5,27.5,2.5,2.5,5.5,self-tap pilot,M3x8,parameters.yaml module_bosses.pzem,DESIGN_DEFINED,Boss OD 6.0,Z
+PZEM-03,PZEM bracket pilot,118.5,92.5,2.5,2.5,5.5,self-tap pilot,M3x8,parameters.yaml module_bosses.pzem,DESIGN_DEFINED,Boss OD 6.0,Z
+PZEM-04,PZEM bracket pilot,141.5,92.5,2.5,2.5,5.5,self-tap pilot,M3x8,parameters.yaml module_bosses.pzem,DESIGN_DEFINED,Boss OD 6.0,Z
+PSU-01,PSU bracket pilot,157,8,2.5,2.5,5.5,self-tap pilot,M3x8,parameters.yaml module_bosses.psu_board,DESIGN_DEFINED,Boss OD 6.0,Z
+PSU-02,PSU bracket pilot,201,8,2.5,2.5,5.5,self-tap pilot,M3x8,parameters.yaml module_bosses.psu_board,DESIGN_DEFINED,Boss OD 6.0,Z
+PSU-03,PSU bracket pilot,170,47,2.5,2.5,5.5,self-tap pilot,M3x8,parameters.yaml module_bosses.psu_board,DESIGN_DEFINED,Boss OD 6.0,Z
+SOCK-01,Socket M4 fixing,177.25,75.5,35.0,3.3,12.0,M4 pilot + 4.5 clearance,M4x16,parameters.yaml socket_fixing_mm,ESTIMATED,Fixing 38x38; flange 50x50; boss OD 10,X
+SOCK-02,Socket M4 fixing,215.25,75.5,35.0,3.3,12.0,M4 pilot + 4.5 clearance,M4x16,parameters.yaml socket_fixing_mm,ESTIMATED,Fixing 38x38; flange 50x50; boss OD 10,X
+SOCK-03,Socket M4 fixing,177.25,113.5,35.0,3.3,12.0,M4 pilot + 4.5 clearance,M4x16,parameters.yaml socket_fixing_mm,ESTIMATED,Fixing 38x38; flange 50x50; boss OD 10,X
+SOCK-04,Socket M4 fixing,215.25,113.5,35.0,3.3,12.0,M4 pilot + 4.5 clearance,M4x16,parameters.yaml socket_fixing_mm,ESTIMATED,Fixing 38x38; flange 50x50; boss OD 10,X
+PE-01,PE stud through-floor M4,155,110,0,4.3,10,through hole,M4x12 + nut/washer/ring,parameters.yaml pe_stud_*,DESIGN_DEFINED,Counterbore 9.0 x 2.5 from below; boss 12 OD x 6 high,Z
+GLAND-01,M16 cable gland thread,130,120,18,16.3,12,threaded hole,M16 gland,parameters.yaml cable_gland_*,DESIGN_DEFINED,Boss 22 x 4; cable range 5-10 mm,Y
+USB-01,USB cover M3 insert,52,0,30,4.2,5.5,heat-set insert,M3x8,parameters.yaml usb_cover_screw_x_offsets,DESIGN_DEFINED,Boss 8 x 8; axis Y,Y
+USB-02,USB cover M3 insert,84,0,30,4.2,5.5,heat-set insert,M3x8,parameters.yaml usb_cover_screw_x_offsets,DESIGN_DEFINED,Boss 8 x 8; axis Y,Y
+RELAY-01,Relay shelf pilot,180,2.5,44,2.5,5.5,self-tap pilot,M3x8,parameters.yaml relay_shelf_bosses,DESIGN_DEFINED,Boss 8 x 8; axis -Y,Y
+RELAY-02,Relay shelf pilot,200,2.5,44,2.5,5.5,self-tap pilot,M3x8,parameters.yaml relay_shelf_bosses,DESIGN_DEFINED,Boss 8 x 8; axis -Y,Y
+KEY-01,DevKit key pilot,2.5,31.5,30,2.5,5.5,self-tap pilot,M3x8,parameters.yaml devkit_key_bosses,DESIGN_DEFINED,Boss 8 x 9; axis +X,X
+KEY-02,DevKit key pilot,2.5,88.5,30,2.5,5.5,self-tap pilot,M3x8,parameters.yaml devkit_key_bosses,DESIGN_DEFINED,Boss 8 x 9; axis +X,X
+BUTTON-01,Button lid hole,48,88,60,12.0,2.5,clearance hole,printed plunger,parameters.yaml button_*,DESIGN_DEFINED,Guide boss 16/6.4; plunger 56.9,Z
+RGB-01,RGB light-pipe port,48.6,40.8,60,6.0,10,clearance hole,5.8 mm light pipe,parameters.yaml rgb_*,DESIGN_DEFINED,8.2 x 2 mm recess,Z
+SOCKET-CUT,Socket can cutout,196.25,94.5,35,46.0,20.5,round cutout,DV DSMS-2P-16A,parameters.yaml socket_cutout_mm,ESTIMATED,45.6 nominal + 0.2 radial FDM clearance; measure socket,X
+GASKET-GRV,Gasket groove 218/212 x 3.2 x 0.6,110,60,59.4,0,0.6,groove,1.0 mm silicone,parameters.yaml gasket_*,DESIGN_DEFINED,3.0 mm gasket in 3.2 mm groove; compression 0.4 mm target,Z
+LABEL-REC,Label recess 76 x 0.8 x 18,130,0.4,45,0,0.8,recess,label,parameters.yaml label_recess_*,DESIGN_DEFINED,Front wall; label content BLOCKED,Z

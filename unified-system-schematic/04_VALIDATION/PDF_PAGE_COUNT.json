@@ -1,0 +1,39 @@
+{
+  "path": "unified-system-schematic/01_MASTER_DRAWING/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.pdf",
+  "sha256": "ec07886093f3d18973a7e2bb6798a9282dba1b1351425fb9ef4e8eaa7b969949",
+  "page_count": 1,
+  "page_size_pt": [
+    3373.2,
+    2386.55
+  ],
+  "page_size_mm": [
+    1189.99,
+    841.92
+  ],
+  "text_chars": 10164,
+  "embedded_images": 0,
+  "vector_drawings": 1679,
+  "fonts": [
+    "Arial",
+    "Arial-Bold",
+    "Arial-BoldOblique",
+    "Arial-Oblique",
+    "ArialMT",
+    "Courier",
+    "Courier-Bold",
+    "Courier-BoldOblique",
+    "Courier-Oblique",
+    "Helvetica",
+    "Helvetica-Bold",
+    "Helvetica-BoldOblique",
+    "Helvetica-Oblique",
+    "SimSun",
+    "Symbol",
+    "Times-Bold",
+    "Times-BoldItalic",
+    "Times-Italic",
+    "Times-Roman",
+    "ZapfDingbats"
+  ],
+  "searchable_text": true
+}

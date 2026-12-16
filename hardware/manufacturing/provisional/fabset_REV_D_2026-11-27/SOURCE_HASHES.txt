@@ -1,0 +1,28 @@
+design_revision: REV_D_CORE_ONLY
+export_date: 2026-11-27
+export_timezone: Asia/Jakarta
+toolchain: KiCad 10.0.8
+kicad_cli: tools/kicad/bin/kicad-cli.exe
+
+carrier_source: hardware/kicad/smartplug.kicad_pcb
+carrier_sha256: 572F8A7DC8EB41B5B965E4AA2573E4A78EF78F3560FDB1D9AFC741BE0BE547F2
+carrier_size_mm: 100.0 x 70.0
+carrier_layers: 2
+carrier_copper: 1 oz both sides
+
+psu_source: hardware/kicad/psu_rev_d.kicad_pcb
+psu_sha256: B02657FEEB968879C1F470FD06BE188E7B6BB1A174D19F154D1C0BADC5F91F4E
+psu_size_mm: 50.0 x 65.0
+psu_layers: 2
+psu_copper: 2 oz target both sides
+
+snapshot_consistency: YES (live hashes equal snapshot hashes before and after copy)
+drc_carrier: 0 violations, 0 unconnected
+drc_psu: 0 violations, 0 unconnected
+verification_overall: WARN (0 FAIL)
+
+notes:
+- Gerber job files are KiCad metadata; the PO and FAB_ORDER_SPEC.md govern
+  finish, revision, copper weight, and stackup.
+- The PSU board changed during the session; only the B02657FE... snapshot was
+  used for this final package.

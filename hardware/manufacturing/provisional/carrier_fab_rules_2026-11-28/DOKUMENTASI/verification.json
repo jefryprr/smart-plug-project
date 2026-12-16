@@ -1,0 +1,247 @@
+{
+  "title": "SMART-PLUG-V2 fabset verification",
+  "overall": "WARN",
+  "boards": [
+    {
+      "title": "FABSET carrier (smartplug.kicad_pcb)",
+      "status": "WARN",
+      "checks": [
+        {
+          "name": "drc",
+          "status": "PASS",
+          "detail": "carrier: 0 violations, 0 unconnected; ignored checks=['missing_courtyard', 'track_not_centered_on_via', 'tuning_profile_track_geometries', 'footprint_filters_mismatch', 'footprint_type_mismatch']",
+          "data": {}
+        },
+        {
+          "name": "board_size",
+          "status": "PASS",
+          "detail": "carrier: 100.10x70.10 mm (including 0.1 mm outline stroke)",
+          "data": {}
+        },
+        {
+          "name": "board_thickness",
+          "status": "PASS",
+          "detail": "carrier: 1.6 mm",
+          "data": {}
+        },
+        {
+          "name": "copper_layers",
+          "status": "PASS",
+          "detail": "carrier: 2 copper layers",
+          "data": {}
+        },
+        {
+          "name": "via_types",
+          "status": "PASS",
+          "detail": "carrier: all 14 vias are through-hole",
+          "data": {}
+        },
+        {
+          "name": "board_stats",
+          "status": "INFO",
+          "detail": "carrier: 29 footprints, 104 pads, 14 vias",
+          "data": {
+            "footprints": 29,
+            "pads": 104,
+            "vias": 14
+          }
+        },
+        {
+          "name": "job_size",
+          "status": "PASS",
+          "detail": "carrier: job size 100.1x70.1 mm matches board + stroke",
+          "data": {}
+        },
+        {
+          "name": "job_layers",
+          "status": "PASS",
+          "detail": "carrier: LayerNumber=2",
+          "data": {}
+        },
+        {
+          "name": "job_thickness",
+          "status": "PASS",
+          "detail": "carrier: BoardThickness=1.6",
+          "data": {}
+        },
+        {
+          "name": "job_functions",
+          "status": "PASS",
+          "detail": "carrier: all 7 fabrication functions present",
+          "data": {}
+        },
+        {
+          "name": "job_file_refs",
+          "status": "PASS",
+          "detail": "carrier: every job-file reference exists",
+          "data": {}
+        },
+        {
+          "name": "job_finish",
+          "status": "WARN",
+          "detail": "carrier: job Finish='None'; set finish in the PO",
+          "data": {}
+        },
+        {
+          "name": "job_revision",
+          "status": "WARN",
+          "detail": "carrier: job Revision='rev?'; set revision in the PO",
+          "data": {}
+        },
+        {
+          "name": "gerber_functions",
+          "status": "PASS",
+          "detail": "carrier: 7 expected layers present",
+          "data": {}
+        },
+        {
+          "name": "empty_layer",
+          "status": "INFO",
+          "detail": "carrier/smartplug-B_Silkscreen.gbo: empty layer (no drawn content)",
+          "data": {}
+        },
+        {
+          "name": "edge_closure",
+          "status": "PASS",
+          "detail": "carrier: closed outline, one component, 4 segments",
+          "data": {}
+        },
+        {
+          "name": "edge_extents",
+          "status": "PASS",
+          "detail": "carrier: Edge_Cuts extents match board bbox",
+          "data": {}
+        },
+        {
+          "name": "extent_silk",
+          "status": "WARN",
+          "detail": "carrier/smartplug-F_Silkscreen.gto: 1.22 mm outside board (fab CAM should clip)",
+          "data": {}
+        },
+        {
+          "name": "extent_copper_mask",
+          "status": "PASS",
+          "detail": "carrier: copper and mask are inside the board outline",
+          "data": {}
+        },
+        {
+          "name": "drill_count",
+          "status": "PASS",
+          "detail": "carrier/PTH: 88 hits",
+          "data": {}
+        },
+        {
+          "name": "drill_alignment",
+          "status": "PASS",
+          "detail": "carrier/PTH: max nearest-target distance 0.0005 mm",
+          "data": {}
+        },
+        {
+          "name": "drill_tools",
+          "status": "PASS",
+          "detail": "carrier/PTH: tools [0.8, 0.95, 1.0]",
+          "data": {}
+        },
+        {
+          "name": "drill_count",
+          "status": "PASS",
+          "detail": "carrier/NPTH: 4 hits",
+          "data": {}
+        },
+        {
+          "name": "drill_alignment",
+          "status": "PASS",
+          "detail": "carrier/NPTH: max nearest-target distance 0.0000 mm",
+          "data": {}
+        },
+        {
+          "name": "drill_tools",
+          "status": "PASS",
+          "detail": "carrier/NPTH: tools [3.2]",
+          "data": {}
+        },
+        {
+          "name": "mask_openings",
+          "status": "PASS",
+          "detail": "carrier: every pad has a mask opening on its copper side",
+          "data": {}
+        },
+        {
+          "name": "via_tenting",
+          "status": "WARN",
+          "detail": "carrier: 7 via-in-pad exposed; vias are tented but not plugged/filled",
+          "data": {
+            "in_pad": [
+              [
+                [
+                  "F"
+                ],
+                56.95,
+                42.0,
+                0.0,
+                "via-in-pad"
+              ],
+              [
+                [
+                  "F"
+                ],
+                88.95,
+                30.0,
+                0.0,
+                "via-in-pad"
+              ],
+              [
+                [
+                  "F"
+                ],
+                84.91,
+                50.0,
+                0.0,
+                "via-in-pad"
+              ],
+              [
+                [
+                  "F"
+                ],
+                84.06,
+                34.95,
+                0.0,
+                "via-in-pad"
+              ],
+              [
+                [
+                  "F"
+                ],
+                66.8,
+                56.0,
+                0.0,
+                "via-in-pad"
+              ],
+              [
+                [
+                  "F"
+                ],
+                80.95,
+                31.0,
+                0.0,
+                "via-in-pad"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "silk_mask_overlap",
+          "status": "PASS",
+          "detail": "carrier/F.Silkscreen: 0 px overlap (0.000%)",
+          "data": {}
+        },
+        {
+          "name": "silk_mask_overlap",
+          "status": "INFO",
+          "detail": "carrier/B.Silkscreen: empty layer",
+          "data": {}
+        }
+      ]
+    }
+  ]
+}

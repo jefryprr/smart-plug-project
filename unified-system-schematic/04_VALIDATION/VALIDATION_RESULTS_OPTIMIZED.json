@@ -1,0 +1,168 @@
+{
+  "generated_utc": "2026-12-06T04:55:24.828325+00:00",
+  "revision": "REV_D_CORE_ONLY / DOC-A / OPTIMIZED",
+  "easyeda": {
+    "version": "EasyEDA Pro 4.1.105.0339a6cd",
+    "api": "eda 0.3.78",
+    "schematic_documents": 1,
+    "schematic_sheets": 1,
+    "canvas_units": [
+      4676,
+      1900
+    ],
+    "page_size_field": "CUSTOM"
+  },
+  "coverage": {
+    "components": 46,
+    "symbol_pins": 225,
+    "mapped_pins": 134,
+    "nc_pins": 91,
+    "nets": 23,
+    "connectors": 17,
+    "cables": 16,
+    "native_stub_wires": 134,
+    "native_direct_links": 7,
+    "native_net_labels": 134
+  },
+  "netlist": {
+    "mismatch_count": 0,
+    "result": "PASS",
+    "equivalence": {
+      "before_project": "Previous 18-page native project (46 components / 225 pins / 134 mapped / 23 nets)",
+      "optimized_project": "SMART-PLUG-UNIFIED-OPTIMIZED (46 components / 225 pins / 134 mapped / 23 nets)",
+      "pre_reopen_pins": 225,
+      "post_reopen_pins": 225,
+      "old_pins": 225,
+      "pre_reopen_identical_post": true,
+      "optimized_identical_old": true,
+      "pre_post_diff": 0,
+      "optimized_old_diff": 0,
+      "result": "PASS"
+    }
+  },
+  "drc": {
+    "errors": 0,
+    "warnings": 5,
+    "total": 5
+  },
+  "pdf": {
+    "path": "unified-system-schematic/01_MASTER_DRAWING_OPTIMIZED/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC_OPTIMIZED.pdf",
+    "sha256": "adc97c828c397ede695035fd0fe6de87dffddb99be355a725a127fad6ff09873",
+    "page_count": 1,
+    "page_size_pt": [
+      3373.2,
+      1375.67
+    ],
+    "page_size_mm": [
+      1189.99,
+      485.31
+    ],
+    "embedded_images": 0,
+    "vector_drawings": 1535,
+    "text_chars": 7621,
+    "searchable_text": true
+  },
+  "svg": {
+    "valid_xml": true,
+    "viewBox": "-10.5 -1910.5 4697 1921",
+    "embedded_image_tags": 1,
+    "external_http_assets": 0,
+    "sha256": "00ee9fdb8fb703afd7513faa7a2431cb9f5d2db3ee7efd3d66fc4342eb5d2833"
+  },
+  "png": {
+    "width": 14055,
+    "height": 5732,
+    "mode": "RGB",
+    "dpi": 300,
+    "sha256": "e5f3943fe88bc35bd9d89338025127371aa9f2cc573c5a356b0801a41e1c77b0"
+  },
+  "layout": {
+    "before": {
+      "canvas_units": [
+        4676,
+        3304
+      ],
+      "canvas_area_units2": 15449504,
+      "pdf": {
+        "page_pt": [
+          3373.199951171875,
+          2386.550048828125
+        ],
+        "page_mm": [
+          1189.99,
+          841.92
+        ],
+        "refs_found": 46,
+        "ref_bbox_pt": [
+          107.38603591918945,
+          177.24565887451172,
+          3203.3861083984375,
+          1764.8456420898438
+        ],
+        "ref_bbox_ratio": 0.610561500467666,
+        "width_util": 0.9178228736199509,
+        "height_util": 0.6652280282137373,
+        "avg_nn_pt": 167.16253768168576,
+        "min_nn_pt": 32.85661666097037,
+        "min_font_pt": 4.418181896209717,
+        "text_spans": 721
+      },
+      "stub_length_units": 80,
+      "stub_wires": 134,
+      "total_stub_length": 10720,
+      "direct_links": 7,
+      "components": 46,
+      "mapped_pins": 134,
+      "nets": 23
+    },
+    "after": {
+      "canvas_units": [
+        4676,
+        1900
+      ],
+      "canvas_area_units2": 8884400,
+      "pdf": {
+        "page_pt": [
+          3373.199951171875,
+          1375.6700439453125
+        ],
+        "page_mm": [
+          1189.99,
+          485.31
+        ],
+        "refs_found": 46,
+        "ref_bbox_pt": [
+          108.98312759399414,
+          69.96562957763672,
+          3156.4393310546875,
+          861.9656372070312
+        ],
+        "ref_bbox_ratio": 0.5201232803441782,
+        "width_util": 0.9034318295901742,
+        "height_util": 0.5757194547596612,
+        "avg_nn_pt": 164.2030408389388,
+        "min_nn_pt": 72.0,
+        "min_font_pt": 4.418181896209717,
+        "text_spans": 705
+      },
+      "stub_length_units": 55,
+      "stub_wires": 134,
+      "total_stub_length": 7370,
+      "direct_links": 7,
+      "components": 46,
+      "mapped_pins": 134,
+      "nets": 23
+    },
+    "change": {
+      "canvas_area_reduction_pct": 42.5,
+      "component_density_increase_pct": 73.9,
+      "stub_length_reduction_pct": 31.2,
+      "avg_nn_change": -3.0,
+      "min_nn_change": 39.1,
+      "width_util_change_pp": -1.4,
+      "height_util_change_pp": -9.0,
+      "ref_bbox_ratio_change_pp": -9.0
+    }
+  },
+  "status": "OPTIMIZED LAYOUT GENERATED - ENGINEERING HOLD (mains safety, PZEM/relay/TypeF/CT holds unchanged)"
+}

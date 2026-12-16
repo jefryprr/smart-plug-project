@@ -1,0 +1,50 @@
+🎚 **Pin Header Female Male 1x40 2.54mm | Strip Konektor Single Row Warna untuk Arduino, PCB & Proyek Elektronika DIY**
+11 variants | Varian
+
+1. **Male Biru**
+   💰 Rp1.000
+   ❌ Out of stock | 🆔 model_id: `198678443193`
+
+2. **Male Round Head**
+   💰 Rp6.500
+   ❌ Out of stock | 🆔 model_id: `198678443197`
+
+3. **Male Putih**
+   💰 Rp1.000
+   ❌ Out of stock | 🆔 model_id: `198678443196`
+
+4. **Male Long 10mm**
+   💰 Rp2.000
+   ❌ Out of stock | 🆔 model_id: `198678443191`
+
+5. **Male Kuning**
+   💰 Rp1.000
+   ✅ In stock | 🆔 model_id: `198678443194`
+
+6. **Male Hitam**
+   💰 Rp1.000
+   ❌ Out of stock | 🆔 model_id: `198678443188`
+
+7. **Male Right L Shape**
+   💰 Rp1.300
+   ❌ Out of stock | 🆔 model_id: `198678443189`
+
+8. **Male Merah**
+   💰 Rp1.000
+   ✅ In stock | 🆔 model_id: `198678443192`
+
+9. **Female Hitam**
+   💰 Rp1.400
+   ✅ In stock | 🆔 model_id: `198678443187`
+
+10. **Male Hijau**
+   💰 Rp1.000
+   ✅ In stock | 🆔 model_id: `198678443195`
+
+11. **Female Round IC**
+   💰 Rp5.500
+   ✅ In stock | 🆔 model_id: `198678443190`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/62956347/6609642950

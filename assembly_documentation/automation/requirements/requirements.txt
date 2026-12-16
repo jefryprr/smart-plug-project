@@ -1,0 +1,8 @@
+reportlab==5.1.0
+svglib==1.5.1
+pymupdf==2.2.0
+ezdxf==1.4.5
+Pillow==13.0.0
+lxml>=5.0
+pygerber==2.4.3
+numpy>=1.26

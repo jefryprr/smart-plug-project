@@ -1,0 +1,30 @@
+🎚 **Ring Skun Tipis Socket Terminal M3 M4 M5 M6 M8 M10 For Small Cable**
+6 variants | Ukuran
+
+1. **M5**
+   💰 Rp700
+   ✅ In stock | 🆔 model_id: `275666947688`
+
+2. **M6**
+   💰 Rp899
+   ✅ In stock | 🆔 model_id: `275666947689`
+
+3. **M8**
+   💰 Rp1.000
+   ✅ In stock | 🆔 model_id: `275666947690`
+
+4. **M10**
+   💰 Rp1.100
+   ✅ In stock | 🆔 model_id: `275666947691`
+
+5. **M3**
+   💰 Rp600
+   ❌ Out of stock | 🆔 model_id: `275666947686`
+
+6. **M4**
+   💰 Rp650
+   ✅ In stock | 🆔 model_id: `275666947687`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/71510012/42257876677

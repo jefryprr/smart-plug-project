@@ -1,0 +1,14 @@
+🎚 **ESP32-S3 inti papan pengembangan wifi Bluetooth DevKitC-1 WROOM-1 Lexin  N16R8**
+2 variants | Varian
+
+1. **Port Eksternal**
+   💰 Rp170.000
+   ✅ In stock | 🆔 model_id: `395357171160`
+
+2. **Tanpa Port Eksternal**
+   💰 Rp133.900
+   ✅ In stock | 🆔 model_id: `395357171161`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/62956347/27618155952

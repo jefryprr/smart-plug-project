@@ -1,0 +1,180 @@
+[
+  {
+    "cable_id": "WL",
+    "source_file": "main_harness.yaml",
+    "gauge": "1.5 mm2",
+    "length_m": "0.20 m",
+    "wirecount": 1,
+    "color": "BN",
+    "colors": null,
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "WN",
+    "source_file": "main_harness.yaml",
+    "gauge": "1.5 mm2",
+    "length_m": "0.20 m",
+    "wirecount": 1,
+    "color": "BU",
+    "colors": null,
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "WPE_IN",
+    "source_file": "main_harness.yaml",
+    "gauge": "1.5 mm2",
+    "length_m": "0.20 m",
+    "wirecount": 1,
+    "color": "GNYE",
+    "colors": null,
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "WPE_OUT",
+    "source_file": "main_harness.yaml",
+    "gauge": "1.5 mm2",
+    "length_m": "0.15 m",
+    "wirecount": 1,
+    "color": "GNYE",
+    "colors": null,
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "WL_OUT",
+    "source_file": "main_harness.yaml",
+    "gauge": "1.5 mm2",
+    "length_m": "0.15 m",
+    "wirecount": 1,
+    "color": "BN",
+    "colors": null,
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "WN_OUT",
+    "source_file": "main_harness.yaml",
+    "gauge": "1.5 mm2",
+    "length_m": "0.15 m",
+    "wirecount": 1,
+    "color": "BU",
+    "colors": null,
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "WOUT_L",
+    "source_file": "main_harness.yaml",
+    "gauge": "1.5 mm2",
+    "length_m": "0.10 m",
+    "wirecount": 1,
+    "color": "BN",
+    "colors": null,
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "WOUT_N",
+    "source_file": "main_harness.yaml",
+    "gauge": "1.5 mm2",
+    "length_m": "0.10 m",
+    "wirecount": 1,
+    "color": "BU",
+    "colors": null,
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "W5V_CARRIER",
+    "source_file": "main_harness.yaml",
+    "gauge": "0.5 mm2",
+    "length_m": "0.20 m",
+    "wirecount": 2,
+    "color": "GY",
+    "colors": [
+      "RD",
+      "BK"
+    ],
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "W5V_RELAY",
+    "source_file": "main_harness.yaml",
+    "gauge": "0.5 mm2",
+    "length_m": "0.20 m",
+    "wirecount": 2,
+    "color": "GY",
+    "colors": [
+      "RD",
+      "BK"
+    ],
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "WRELAY",
+    "source_file": "main_harness.yaml",
+    "gauge": "0.25 mm2",
+    "length_m": "0.15 m",
+    "wirecount": 2,
+    "color": "GY",
+    "colors": [
+      "WH",
+      "GN"
+    ],
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "W_CT",
+    "source_file": "metering_harness.yaml",
+    "gauge": "0.25 mm2",
+    "length_m": "0.20 m",
+    "wirecount": 2,
+    "color": "GY",
+    "colors": [
+      "WH",
+      "BK"
+    ],
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "W_PZEM_5V",
+    "source_file": "metering_harness.yaml",
+    "gauge": "0.25 mm2",
+    "length_m": "0.20 m",
+    "wirecount": 2,
+    "color": "GY",
+    "colors": [
+      "RD",
+      "BK"
+    ],
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "W_TTL",
+    "source_file": "metering_harness.yaml",
+    "gauge": "0.25 mm2",
+    "length_m": "0.20 m",
+    "wirecount": 2,
+    "color": "GY",
+    "colors": [
+      "WH",
+      "GN"
+    ],
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "W_PZEM_L",
+    "source_file": "metering_harness.yaml",
+    "gauge": "0.5 mm2",
+    "length_m": "0.20 m",
+    "wirecount": 1,
+    "color": "BN",
+    "colors": null,
+    "status": "DOCUMENTED-EXTERNAL"
+  },
+  {
+    "cable_id": "W_PZEM_N",
+    "source_file": "metering_harness.yaml",
+    "gauge": "0.5 mm2",
+    "length_m": "0.20 m",
+    "wirecount": 1,
+    "color": "BU",
+    "colors": null,
+    "status": "DOCUMENTED-EXTERNAL"
+  }
+]

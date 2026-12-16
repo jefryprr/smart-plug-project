@@ -1,0 +1,50 @@
+{
+  "status": "PARTIAL / HOLD",
+  "pdf": {
+    "path": "smart-plug-reference-driven-schematic\\01_MASTER_ENGINEERING_DRAWING\\SMART_PLUG_MASTER_UNIFIED_SCHEMATIC.pdf",
+    "sha256": "adc97c828c397ede695035fd0fe6de87dffddb99be355a725a127fad6ff09873",
+    "page_count": 1,
+    "page_size_pt": [
+      3373.2,
+      1375.67
+    ],
+    "page_size_mm": [
+      1189.99,
+      485.31
+    ],
+    "embedded_images": 0,
+    "vector_drawings": 1535
+  },
+  "components": 46,
+  "symbol_pins": 225,
+  "mapped_pins": 134,
+  "nets": 23,
+  "netlist_mismatch": 0,
+  "direct_nets": 7,
+  "direct_endpoints": 19,
+  "direct_endpoint_pct": 14.2,
+  "external_cables": 16,
+  "external_direct_pct": 0.0,
+  "native_documents": 1,
+  "native_sheets": 1,
+  "reopen": "PASS",
+  "pdf_pages": 1,
+  "svg_sha256": "00ee9fdb8fb703afd7513faa7a2431cb9f5d2db3ee7efd3d66fc4342eb5d2833",
+  "png_sha256": "e5f3943fe88bc35bd9d89338025127371aa9f2cc573c5a356b0801a41e1c77b0",
+  "png_size": [
+    14055,
+    5732
+  ],
+  "drc": {
+    "errors": 0,
+    "warnings": 5
+  },
+  "scorecard": {
+    "reference_study": "PASS",
+    "direct_wire_poc": "PASS",
+    "functional_poc": "FAIL",
+    "subsystem_poc": "FAIL",
+    "visual_acceptance": "FAIL",
+    "safety": "HOLD"
+  }
+}

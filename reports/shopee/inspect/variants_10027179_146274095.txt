@@ -1,0 +1,26 @@
+🎚 **Elco 100uf 10v 16v 25v 35v Electrolytic Capacitor**
+5 variants | Elco 100uf
+
+1. **BIAYA PENGEMASAN**
+   💰 Rp1.500
+   ✅ In stock | 🆔 model_id: `291133338842`
+
+2. **100uf 35v**
+   💰 Rp260
+   ✅ In stock | 🆔 model_id: `161991766666`
+
+3. **100uf 10v**
+   💰 Rp250
+   ✅ In stock | 🆔 model_id: `161991766667`
+
+4. **100uf 16v**
+   💰 Rp250
+   ✅ In stock | 🆔 model_id: `161991766668`
+
+5. **100uf 25v**
+   💰 Rp250
+   ✅ In stock | 🆔 model_id: `161991766669`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/10027179/146274095

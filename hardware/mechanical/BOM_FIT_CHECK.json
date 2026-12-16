@@ -1,8 +1,12 @@
 {
   "artifact": "hardware/mechanical/BOM_FIT_CHECK.json",
+  "mechanical_revision": "MECH_R2_2026-11-27",
   "status": "PASS",
   "issues": [],
+  "blockers": [],
   "socket": {
+    "nominal_cutout_mm": 45.6,
+    "printed_cutout_mm": 46.0,
     "flange_mm": [
       50.0,
       50.0
@@ -11,17 +15,25 @@
       38.0,
       38.0
     ],
-    "cutout_mm": [
-      45.6,
-      45.6
-    ],
-    "cutout_shape": "round 45.6 (square would remove 38x38 fixing bosses)",
-    "note": "round cutout used because a square 45.6 would remove the 38x38 fixing bosses",
+    "can_diameter_envelope_mm": 45.4,
+    "cutout_shape": "round 46.0 (45.6 nominal + 0.2 mm radial clearance; a square 45.6 would remove the 38x38 fixing bosses)",
     "boss_depth_mm": 12.0,
     "boss_diameter_mm": 10.0,
     "screw_pilot_mm": 3.3
   },
-  "gland_pe_overlap_mm3": 0.0,
+  "clearance_checks_mm3": {
+    "body_socket_can_mm3": 0.0,
+    "body_relay_shelf_mm3": 0.0,
+    "body_usb_cover_mm3": 0.0,
+    "body_devkit_key_mm3": 0.0,
+    "top_button_plunger_mm3": 0.0,
+    "top_rgb_light_pipe_mm3": 0.0,
+    "body_gasket_mm3": 0.2,
+    "body_psu_envelope_mm3": 0.0,
+    "body_pzem_envelope_mm3": 0.0
+  },
+  "lid_gasket_compression_mm3": 789.3,
+  "f1_socket_collision_mm3": 0.0,
   "mesh": {
     "body_bottom_recommended.stl": {
       "watertight": true,
@@ -57,13 +69,13 @@
       "watertight": true,
       "bounds_mm": [
         [
-          -108.0,
-          -58.0,
+          -109.0,
+          -59.0,
           0.0
         ],
         [
-          108.0,
-          58.0,
+          109.0,
+          59.0,
           1.0
         ]
       ]
@@ -72,13 +84,13 @@
       "watertight": true,
       "bounds_mm": [
         [
-          -60.0,
-          -64.0,
+          -62.0,
+          -63.0,
           17.0
         ],
         [
-          -24.0,
-          -57.0,
+          -22.0,
+          -55.0,
           43.0
         ]
       ]
@@ -87,14 +99,59 @@
       "watertight": true,
       "bounds_mm": [
         [
-          -103.0,
-          -35.5,
-          9.0
+          -98.5,
+          -31.5,
+          19.5
         ],
         [
-          -95.0,
-          35.5,
-          22.0
+          -94.5,
+          31.5,
+          38.0
+        ]
+      ]
+    },
+    "button_plunger.stl": {
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -7.0,
+          -7.0,
+          0.0
+        ],
+        [
+          7.0,
+          7.0,
+          56.9
+        ]
+      ]
+    },
+    "rgb_light_pipe.stl": {
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -4.0,
+          -4.0,
+          0.0
+        ],
+        [
+          4.0,
+          4.0,
+          49.0
+        ]
+      ]
+    },
+    "m3_spacer.stl": {
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -3.5,
+          -3.5,
+          0.0
+        ],
+        [
+          3.5,
+          3.5,
+          1.0
         ]
       ]
     },
@@ -132,23 +189,34 @@
       "watertight": true,
       "bounds_mm": [
         [
-          52.0,
-          -17.0,
-          40.0
+          50.0,
+          -49.5,
+          34.0
         ],
         [
-          107.0,
+          106.0,
           11.0,
-          43.0
+          50.0
         ]
       ]
     }
   },
+  "fixed_interfaces": [
+    "Relay shelf re-mounted to the front wall; screw heads accessible; plate at z=34; cable-tie module retention; rear-right lid-boss relief.",
+    "USB cover lip/boss axis corrected to Y; 24x14 opening; 2x M3x8 into M3x5 inserts at x=-58/-26.",
+    "Gasket re-sized to 218x118/212x112, 3.0 mm wide, in a 3.2x0.6 mm groove on a 5 mm body land.",
+    "PE stud converted to a through-floor M4 metal path with a 9x2.5 mm recessed head and M4 nut/ring terminal inside.",
+    "DevKit key moved to left-wall bosses; arm above the antenna end; screws accessible; carrier inserts no longer used.",
+    "Socket modeled as a round 45.4 mm can in a 46.0 mm cutout; bosses trimmed after the bore; socket y=34.5 to clear the back wall.",
+    "Button gap closed with a printed 56.9 mm plunger and lid guide boss.",
+    "Onboard RGB moved from the wrong left-wall window to a lid light-pipe port at the mapped LED position."
+  ],
   "limitations": [
-    "BOM text and parameter consistency only; not a measured fit.",
-    "Socket/PZEM/relay dimensions must be measured on received parts.",
-    "Socket body cross-section/passage through the round 45.6 cutout is not checked.",
-    "No thermal, IP, hipot, PE, or mechanical strength test.",
+    "BOM text and parameter consistency plus selected solid intersections; not a measured fit.",
+    "Socket can diameter/depth, fuse-holder height, PZEM, relay, and gland dimensions must be measured on received parts.",
+    "No tolerance stack, cable bend, thermal expansion, or drop test is modeled.",
+    "No thermal, IP, hipot, PE continuity, creepage, or flammability test.",
+    "The PSU F1 body/socket-can clearance is a coarse box check (~3.55 mm); verify the actual BLX-A body and socket can on samples.",
     "Not for mains use."
   ]
 }

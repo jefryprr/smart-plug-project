@@ -1,0 +1,185 @@
+{
+  "book_pages": 25,
+  "easyeda_pages": 18,
+  "old_book_pages": 30,
+  "easyeda_pages_inserted": 18,
+  "easyeda_pages_match_source": true,
+  "book_page_sizes": [
+    [
+      595.3,
+      841.9
+    ],
+    [
+      595.3,
+      841.9
+    ],
+    [
+      1198.1,
+      850.1
+    ],
+    [
+      1198.1,
+      850.1
+    ],
+    [
+      1198.1,
+      850.1
+    ],
+    [
+      848.9,
+      601.7
+    ],
+    [
+      848.9,
+      601.7
+    ],
+    [
+      1198.1,
+      850.1
+    ],
+    [
+      1198.1,
+      850.1
+    ],
+    [
+      848.9,
+      601.7
+    ],
+    [
+      1198.1,
+      850.1
+    ],
+    [
+      848.9,
+      601.7
+    ],
+    [
+      848.9,
+      601.7
+    ],
+    [
+      848.9,
+      601.7
+    ],
+    [
+      1198.1,
+      850.1
+    ],
+    [
+      1198.1,
+      850.1
+    ],
+    [
+      1198.1,
+      850.1
+    ],
+    [
+      848.9,
+      601.7
+    ],
+    [
+      848.9,
+      601.7
+    ],
+    [
+      848.9,
+      601.7
+    ],
+    [
+      1683.8,
+      1190.6
+    ],
+    [
+      595.3,
+      841.9
+    ],
+    [
+      595.3,
+      841.9
+    ],
+    [
+      595.3,
+      841.9
+    ],
+    [
+      595.3,
+      841.9
+    ]
+  ],
+  "mapping": [
+    {
+      "book_page": 3,
+      "easyeda_page": 1
+    },
+    {
+      "book_page": 4,
+      "easyeda_page": 2
+    },
+    {
+      "book_page": 5,
+      "easyeda_page": 3
+    },
+    {
+      "book_page": 6,
+      "easyeda_page": 4
+    },
+    {
+      "book_page": 7,
+      "easyeda_page": 5
+    },
+    {
+      "book_page": 8,
+      "easyeda_page": 6
+    },
+    {
+      "book_page": 9,
+      "easyeda_page": 7
+    },
+    {
+      "book_page": 10,
+      "easyeda_page": 8
+    },
+    {
+      "book_page": 11,
+      "easyeda_page": 9
+    },
+    {
+      "book_page": 12,
+      "easyeda_page": 10
+    },
+    {
+      "book_page": 13,
+      "easyeda_page": 11
+    },
+    {
+      "book_page": 14,
+      "easyeda_page": 12
+    },
+    {
+      "book_page": 15,
+      "easyeda_page": 13
+    },
+    {
+      "book_page": 16,
+      "easyeda_page": 14
+    },
+    {
+      "book_page": 17,
+      "easyeda_page": 15
+    },
+    {
+      "book_page": 18,
+      "easyeda_page": 16
+    },
+    {
+      "book_page": 19,
+      "easyeda_page": 17
+    },
+    {
+      "book_page": 20,
+      "easyeda_page": 18
+    }
+  ],
+  "old_book_untouched_size": 122630,
+  "new_book_size": 252045
+}

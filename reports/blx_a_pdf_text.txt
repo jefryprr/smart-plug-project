@@ -1,0 +1,20 @@
+--- page 1 ---
+型 號
+BLX-A 型
+保 險 絲 規 格
+Φ 5.2 X 20 mm
+额 定 电 流
+6.3A 250V AC
+绝 緣 電 阻
+50MΩ
+耐 電 壓
+AC 500V 60S
+材 料 组 成
+尼龙 PA/端子黄铜镀锡
+工 作 温 度
+120 度以下
+--- page 2 ---
+保险丝座 型号：BLX-A 型
+拟制：黄少铃 审核：朱飞
+wrote D:\opencode-tools\shopee-mcp\blx_p2_0.png 6924
+wrote D:\opencode-tools\shopee-mcp\blx_p2_1.png 9118

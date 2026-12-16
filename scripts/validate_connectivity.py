@@ -150,9 +150,13 @@ def main() -> int:
 
     pe_net = net_containing(nets, "P1:PE")
     checks["pe_path"] = {
-        "status": "PASS" if "X1:PE" in pe_net and not any(node.startswith(("F1:", "K1:", "TF1:")) for node in pe_net) else "FAIL",
+        "status": "PASS" if (
+            "PE1:PE" in pe_net
+            and "X1:PE" in pe_net
+            and not any(node.startswith(("F1:", "K1:", "TF1:")) for node in pe_net)
+        ) else "FAIL",
         "members": pe_net,
-        "rule": "PE must connect input to output without relay/fuse/thermal cutoff."
+        "rule": "PE must go plug PE -> chassis stud (PE1) -> socket PE, without relay/fuse/thermal cutoff."
     }
     checks["relay_contacts_separate"] = {
         "status": "PASS" if "K1:NO1" not in net_containing(nets, "K1:COM1") and "K1:NO2" not in net_containing(nets, "K1:COM2") else "FAIL",
@@ -168,10 +172,16 @@ def main() -> int:
     for members in nets.values():
         if any(node in pzem_mains for node in members) and any(node in pzem_ttl for node in members):
             isolation_failures.append(members)
+    pzem_l_net = net_containing(nets, "U2:L")
+    pzem_n_net = net_containing(nets, "U2:N")
+    pzem_mains_ok = "PS2:L" in pzem_l_net and "PS2:N" in pzem_n_net
     checks["pzem_isolation"] = {
-        "status": "PASS" if not isolation_failures else "FAIL",
+        "status": "PASS" if not isolation_failures and pzem_mains_ok else "FAIL",
         "failures": isolation_failures,
-        "note": "No net may short PZEM mains terminals to its TTL side. PZEM internal optocouplers are the barrier."
+        "mains_sense_connected": pzem_mains_ok,
+        "l_net": pzem_l_net,
+        "n_net": pzem_n_net,
+        "note": "No net may short PZEM mains terminals to its TTL side; PZEM L/N must connect to PSU TB2 L/N. PZEM internal optocouplers are the barrier."
     }
     mains_nodes = {"P1:L", "P1:N", "PS1:L", "PS1:N", "PS2:L", "PS2:N", "K1:COM1", "K1:NO1", "K1:COM2", "K1:NO2", "X1:L", "X1:N", "U2:L", "U2:N"}
     selv_nodes = {"J8:+5V", "J8:GND", "J3:+5V", "J3:GND", "J3:RELAY_IN1", "J3:RELAY_IN2", "PSU_J5:+5V", "PSU_J5:GND", "PSU_J6:+5V", "PSU_J6:GND", "PSU_J7:+5V", "PSU_J7:GND", "K1:IN1", "K1:IN2", "K1:VCC", "K1:GND", "U9:VCC", "U9:GND", "U9:1A", "U9:1Y"}

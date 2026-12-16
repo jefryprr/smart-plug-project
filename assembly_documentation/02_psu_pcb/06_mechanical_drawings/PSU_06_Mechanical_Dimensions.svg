@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.0 297.0">
+<rect x="0" y="0" width="420.0" height="297.0" fill="#ffffff" />
+<rect x="8.0000" y="8.0000" width="404.0000" height="281.0000" stroke="#000000" stroke-width="0.4" fill="none" />
+<line x1="12.0000" y1="8.0000" x2="12.0000" y2="289.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<line x1="8.0000" y1="285.0000" x2="412.0000" y2="285.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<text x="15.0000" y="20.0000" font-family="Helvetica, Arial, sans-serif" font-size="4.0" fill="#000000" text-anchor="start" font-weight="bold">SMART-PLUG-V2  |  PSU REV D — MECHANICAL DIMENSION DRAWING</text>
+<text x="15.0000" y="26.0000" font-family="Helvetica, Arial, sans-serif" font-size="2.4" fill="#000000" text-anchor="start">Dimensions from Edge.Cuts and pad centres; no fabrication tolerance added.</text>
+<text x="15.0000" y="292.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#000000" text-anchor="start" font-weight="bold">PROVISIONAL — MAINS HAZARD  |  NOT FOR FABRICATION WITHOUT ENGINEERING REVIEW</text>
+<polygon points="124.5000,190.0000 130.5000,190.0000 130.5000,55.0000 217.5000,55.0000 217.5000,250.0000 67.5000,250.0000 67.5000,55.0000 124.5000,55.0000" stroke="#000000" stroke-width="0.35" fill="none" />
+<circle cx="76.5000" cy="64.0000" r="4.8000" stroke="#000000" stroke-width="0.3" fill="none" />
+<line x1="73.5000" y1="64.0000" x2="79.5000" y2="64.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<line x1="76.5000" y1="61.0000" x2="76.5000" y2="67.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<circle cx="208.5000" cy="64.0000" r="4.8000" stroke="#000000" stroke-width="0.3" fill="none" />
+<line x1="205.5000" y1="64.0000" x2="211.5000" y2="64.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<line x1="208.5000" y1="61.0000" x2="208.5000" y2="67.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<circle cx="115.5000" cy="181.0000" r="4.8000" stroke="#000000" stroke-width="0.3" fill="none" />
+<line x1="112.5000" y1="181.0000" x2="118.5000" y2="181.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<line x1="115.5000" y1="178.0000" x2="115.5000" y2="184.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<line x1="67.5000" y1="256.3000" x2="67.5000" y2="266.8000" stroke="#000000" stroke-width="0.12" fill="none" />
+<line x1="217.8000" y1="256.3000" x2="217.8000" y2="266.8000" stroke="#000000" stroke-width="0.12" fill="none" />
+<line x1="67.5000" y1="265.3000" x2="217.8000" y2="265.3000" stroke="#000000" stroke-width="0.15" fill="none" />
+<polygon points="67.5000,265.3000 68.7000,265.9000 68.7000,264.7000" stroke="#000000" stroke-width="0.1" fill="#000000" />
+<polygon points="217.8000,265.3000 219.0000,265.9000 219.0000,264.7000" stroke="#000000" stroke-width="0.1" fill="#000000" />
+<text x="142.6500" y="263.9000" font-family="Helvetica, Arial, sans-serif" font-size="2.0" fill="#000000" text-anchor="middle">50.0 mm</text>
+<line x1="61.5000" y1="55.0000" x2="51.0000" y2="55.0000" stroke="#000000" stroke-width="0.12" fill="none" />
+<line x1="61.5000" y1="250.3000" x2="51.0000" y2="250.3000" stroke="#000000" stroke-width="0.12" fill="none" />
+<line x1="52.5000" y1="55.0000" x2="52.5000" y2="250.3000" stroke="#000000" stroke-width="0.15" fill="none" />
+<polygon points="52.5000,55.0000 53.1000,56.2000 51.9000,56.2000" stroke="#000000" stroke-width="0.1" fill="#000000" />
+<polygon points="52.5000,250.3000 53.1000,251.5000 51.9000,251.5000" stroke="#000000" stroke-width="0.1" fill="#000000" />
+<text x="51.5000" y="152.6500" font-family="Helvetica, Arial, sans-serif" font-size="2.0" fill="#000000" text-anchor="middle">65.0 mm</text>
+<circle cx="67.5000" cy="55.0000" r="1.0000" stroke="#000000" stroke-width="0.2" fill="#000000" />
+<text x="65.5000" y="59.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.7" fill="#000000" text-anchor="start">DATUM 0,0</text>
+<line x1="124.5000" y1="195.0000" x2="124.5000" y2="203.5000" stroke="#000000" stroke-width="0.12" fill="none" />
+<line x1="130.5000" y1="195.0000" x2="130.5000" y2="203.5000" stroke="#000000" stroke-width="0.12" fill="none" />
+<line x1="124.5000" y1="202.0000" x2="130.5000" y2="202.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<polygon points="124.5000,202.0000 125.7000,202.6000 125.7000,201.4000" stroke="#000000" stroke-width="0.1" fill="#000000" />
+<polygon points="130.5000,202.0000 131.7000,202.6000 131.7000,201.4000" stroke="#000000" stroke-width="0.1" fill="#000000" />
+<text x="127.5000" y="200.6000" font-family="Helvetica, Arial, sans-serif" font-size="2.0" fill="#000000" text-anchor="middle">2.0 mm slot</text>
+<line x1="119.5000" y1="55.0000" x2="111.0000" y2="55.0000" stroke="#000000" stroke-width="0.12" fill="none" />
+<line x1="119.5000" y1="190.0000" x2="111.0000" y2="190.0000" stroke="#000000" stroke-width="0.12" fill="none" />
+<line x1="112.5000" y1="55.0000" x2="112.5000" y2="190.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<polygon points="112.5000,55.0000 113.1000,56.2000 111.9000,56.2000" stroke="#000000" stroke-width="0.1" fill="#000000" />
+<polygon points="112.5000,190.0000 113.1000,191.2000 111.9000,191.2000" stroke="#000000" stroke-width="0.1" fill="#000000" />
+<text x="111.5000" y="122.5000" font-family="Helvetica, Arial, sans-serif" font-size="2.0" fill="#000000" text-anchor="middle">45.0 mm</text>
+<text x="116.5000" y="208.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.7" fill="#000000" text-anchor="start" font-weight="bold">NON-PLATED ROUTED SLOT</text>
+<rect x="280.0000" y="55.0000" width="125.0000" height="6.5000" stroke="#000000" stroke-width="0.2" fill="#e8e8e8" />
+<text x="281.0000" y="59.3550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start" font-weight="bold">HOLE</text>
+<line x1="298.0000" y1="55.0000" x2="298.0000" y2="61.5000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="299.0000" y="59.3550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start" font-weight="bold">X mm</text>
+<line x1="318.0000" y1="55.0000" x2="318.0000" y2="61.5000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="319.0000" y="59.3550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start" font-weight="bold">Y mm</text>
+<line x1="338.0000" y1="55.0000" x2="338.0000" y2="61.5000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="339.0000" y="59.3550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start" font-weight="bold">DIA mm</text>
+<line x1="360.0000" y1="55.0000" x2="360.0000" y2="61.5000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="361.0000" y="59.3550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start" font-weight="bold">TYPE</text>
+<rect x="280.0000" y="61.5000" width="125.0000" height="6.5000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="281.0000" y="65.8550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">H1</text>
+<line x1="298.0000" y1="61.5000" x2="298.0000" y2="68.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="299.0000" y="65.8550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">3.0</text>
+<line x1="318.0000" y1="61.5000" x2="318.0000" y2="68.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="319.0000" y="65.8550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">3.0</text>
+<line x1="338.0000" y1="61.5000" x2="338.0000" y2="68.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="339.0000" y="65.8550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">3.2</text>
+<line x1="360.0000" y1="61.5000" x2="360.0000" y2="68.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="361.0000" y="65.8550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">NPTH</text>
+<rect x="280.0000" y="68.0000" width="125.0000" height="6.5000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="281.0000" y="72.3550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">H3</text>
+<line x1="298.0000" y1="68.0000" x2="298.0000" y2="74.5000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="299.0000" y="72.3550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">47.0</text>
+<line x1="318.0000" y1="68.0000" x2="318.0000" y2="74.5000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="319.0000" y="72.3550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">3.0</text>
+<line x1="338.0000" y1="68.0000" x2="338.0000" y2="74.5000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="339.0000" y="72.3550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">3.2</text>
+<line x1="360.0000" y1="68.0000" x2="360.0000" y2="74.5000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="361.0000" y="72.3550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">NPTH</text>
+<rect x="280.0000" y="74.5000" width="125.0000" height="6.5000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="281.0000" y="78.8550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">H4</text>
+<line x1="298.0000" y1="74.5000" x2="298.0000" y2="81.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="299.0000" y="78.8550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">16.0</text>
+<line x1="318.0000" y1="74.5000" x2="318.0000" y2="81.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="319.0000" y="78.8550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">42.0</text>
+<line x1="338.0000" y1="74.5000" x2="338.0000" y2="81.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="339.0000" y="78.8550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">3.2</text>
+<line x1="360.0000" y1="74.5000" x2="360.0000" y2="81.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="361.0000" y="78.8550" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">NPTH</text>
+<rect x="280.0000" y="260.0000" width="125.0000" height="27.0000" stroke="#000000" stroke-width="0.35" fill="none" />
+<line x1="300.0000" y1="260.0000" x2="300.0000" y2="263.8571" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="260.0000" x2="355.0000" y2="263.8571" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="262.5071" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">PROJECT</text>
+<text x="301.2500" y="262.5071" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">SMART-PLUG-V2</text>
+<text x="356.2500" y="262.5071" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">BOARD</text>
+<text x="373.7500" y="262.5071" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">SMART-PLUG-V2 PSU 50x65</text>
+<line x1="280.0000" y1="263.8571" x2="405.0000" y2="263.8571" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="263.8571" x2="300.0000" y2="267.7143" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="263.8571" x2="355.0000" y2="267.7143" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="266.3643" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">DRAWING</text>
+<text x="301.2500" y="266.3643" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">MECHANICAL DIMENSIONS</text>
+<text x="356.2500" y="266.3643" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">DWG NO.</text>
+<text x="373.7500" y="266.3643" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">PSU-06</text>
+<line x1="280.0000" y1="267.7143" x2="405.0000" y2="267.7143" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="267.7143" x2="300.0000" y2="271.5714" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="267.7143" x2="355.0000" y2="271.5714" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="270.2214" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">PCB REV</text>
+<text x="301.2500" y="270.2214" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">REV_D_CORE_ONLY</text>
+<text x="356.2500" y="270.2214" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">DOC REV</text>
+<text x="373.7500" y="270.2214" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">A</text>
+<line x1="280.0000" y1="271.5714" x2="405.0000" y2="271.5714" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="271.5714" x2="300.0000" y2="275.4286" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="271.5714" x2="355.0000" y2="275.4286" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="274.0786" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">DATE</text>
+<text x="301.2500" y="274.0786" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">2026-12-04</text>
+<text x="356.2500" y="274.0786" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SCALE</text>
+<text x="373.7500" y="274.0786" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">3.00:1</text>
+<line x1="280.0000" y1="275.4286" x2="405.0000" y2="275.4286" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="275.4286" x2="300.0000" y2="279.2857" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="275.4286" x2="355.0000" y2="279.2857" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="277.9357" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SHEET</text>
+<text x="301.2500" y="277.9357" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">1 / 1</text>
+<text x="356.2500" y="277.9357" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SIZE</text>
+<text x="373.7500" y="277.9357" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">A3</text>
+<line x1="280.0000" y1="279.2857" x2="405.0000" y2="279.2857" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="279.2857" x2="300.0000" y2="283.1429" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="279.2857" x2="355.0000" y2="283.1429" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="281.7929" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SOURCE</text>
+<text x="301.2500" y="281.7929" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">hardware/kicad/psu_rev_d.kicad_pcb</text>
+<text x="356.2500" y="281.7929" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SHA-256</text>
+<text x="373.7500" y="281.7929" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">b02657feeb968879…</text>
+<line x1="280.0000" y1="283.1429" x2="405.0000" y2="283.1429" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="283.1429" x2="300.0000" y2="287.0000" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="283.1429" x2="355.0000" y2="287.0000" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="285.6500" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">STATUS</text>
+<text x="301.2500" y="285.6500" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">PROVISIONAL — MAINS HAZARD</text>
+<text x="356.2500" y="285.6500" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">UNIT</text>
+<text x="373.7500" y="285.6500" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">mm</text>
+<text x="15.0000" y="287.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.7" fill="#000000" text-anchor="start">Datum at board lower-left. Mounting holes are NPTH; do not plate. PSU slot must remain non-plated.</text>
+</svg>

@@ -1,0 +1,2889 @@
+{
+  "generated": "2026-12-04",
+  "pdfs": 99,
+  "pages": 360,
+  "blank_pages": [],
+  "low_ink_pages": [],
+  "results": [
+    {
+      "file": "01_carrier_pcb\\01_assembly_drawings\\CARRIER_01_Back_Assembly_A3.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.07217,
+      "text_chars": 2497
+    },
+    {
+      "file": "01_carrier_pcb\\01_assembly_drawings\\CARRIER_01_Exploded_Stack.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06982,
+      "text_chars": 1805
+    },
+    {
+      "file": "01_carrier_pcb\\01_assembly_drawings\\CARRIER_01_Front_Assembly_A3.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.08296,
+      "text_chars": 2560
+    },
+    {
+      "file": "01_carrier_pcb\\02_component_placement\\CARRIER_02_Component_Placement_A3.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06566,
+      "text_chars": 1139
+    },
+    {
+      "file": "01_carrier_pcb\\02_component_placement\\CARRIER_02_Placement_Table_A3.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.07543,
+      "text_chars": 2106
+    },
+    {
+      "file": "01_carrier_pcb\\03_silkscreen\\CARRIER_03_Back_Silkscreen_Sheet.pdf",
+      "page": 1,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.03989,
+      "text_chars": 595
+    },
+    {
+      "file": "01_carrier_pcb\\03_silkscreen\\CARRIER_03_Front_Silkscreen_Sheet.pdf",
+      "page": 1,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.046,
+      "text_chars": 597
+    },
+    {
+      "file": "01_carrier_pcb\\04_solder_pad_maps\\CARRIER_04_back_tht.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04978,
+      "text_chars": 1251
+    },
+    {
+      "file": "01_carrier_pcb\\04_solder_pad_maps\\CARRIER_04_Front_Pad_Map_1to1.pdf",
+      "page": 1,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.05113,
+      "text_chars": 807
+    },
+    {
+      "file": "01_carrier_pcb\\04_solder_pad_maps\\CARRIER_04_front_smd.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05606,
+      "text_chars": 1173
+    },
+    {
+      "file": "01_carrier_pcb\\04_solder_pad_maps\\CARRIER_04_front_tht.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05899,
+      "text_chars": 1413
+    },
+    {
+      "file": "01_carrier_pcb\\04_solder_pad_maps\\CARRIER_04_jumper_tp.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05331,
+      "text_chars": 1122
+    },
+    {
+      "file": "01_carrier_pcb\\05_orientation_and_polarity\\CARRIER_05_Orientation_Polarity.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06251,
+      "text_chars": 1418
+    },
+    {
+      "file": "01_carrier_pcb\\06_mechanical_drawings\\CARRIER_06_Mechanical_Dimensions.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03963,
+      "text_chars": 772
+    },
+    {
+      "file": "01_carrier_pcb\\07_component_details\\CARRIER_07_Component_Catalog.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05457,
+      "text_chars": 1379
+    },
+    {
+      "file": "01_carrier_pcb\\07_component_details\\CARRIER_07_Component_Catalog.pdf",
+      "page": 2,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05566,
+      "text_chars": 928
+    },
+    {
+      "file": "01_carrier_pcb\\07_component_details\\CARRIER_07_Component_Catalog.pdf",
+      "page": 3,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06087,
+      "text_chars": 1018
+    },
+    {
+      "file": "01_carrier_pcb\\07_component_details\\CARRIER_07_Component_Catalog.pdf",
+      "page": 4,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05526,
+      "text_chars": 930
+    },
+    {
+      "file": "01_carrier_pcb\\07_component_details\\CARRIER_07_Component_Catalog_Table.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05457,
+      "text_chars": 1379
+    },
+    {
+      "file": "01_carrier_pcb\\07_component_details\\CARRIER_07_Component_Details_p1.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05566,
+      "text_chars": 928
+    },
+    {
+      "file": "01_carrier_pcb\\07_component_details\\CARRIER_07_Component_Details_p2.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06087,
+      "text_chars": 1018
+    },
+    {
+      "file": "01_carrier_pcb\\07_component_details\\CARRIER_07_Component_Details_p3.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05526,
+      "text_chars": 930
+    },
+    {
+      "file": "01_carrier_pcb\\08_step_by_step_assembly\\CARRIER_08_Stage_00_BARE_PCB_IDENTIFICATION.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05453,
+      "text_chars": 1258
+    },
+    {
+      "file": "01_carrier_pcb\\08_step_by_step_assembly\\CARRIER_08_Stage_01_SMD_PASSIVES.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06488,
+      "text_chars": 1589
+    },
+    {
+      "file": "01_carrier_pcb\\08_step_by_step_assembly\\CARRIER_08_Stage_02_SMD_SEMICONDUCTORS.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05803,
+      "text_chars": 1219
+    },
+    {
+      "file": "01_carrier_pcb\\08_step_by_step_assembly\\CARRIER_08_Stage_03_THT_SOCKETS___IC___TEST_POINTS___JUMPER.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.08746,
+      "text_chars": 1761
+    },
+    {
+      "file": "01_carrier_pcb\\08_step_by_step_assembly\\CARRIER_08_Stage_04_CONNECTORS.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.09057,
+      "text_chars": 1405
+    },
+    {
+      "file": "01_carrier_pcb\\08_step_by_step_assembly\\CARRIER_08_Stage_05_MODULES___MECHANICAL.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.09249,
+      "text_chars": 1559
+    },
+    {
+      "file": "01_carrier_pcb\\08_step_by_step_assembly\\CARRIER_08_Stage_06_INSPECTION.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.08728,
+      "text_chars": 1280
+    },
+    {
+      "file": "01_carrier_pcb\\09_3d_assembly\\CARRIER_3D_Bare_Isometric.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.21806,
+      "text_chars": 684
+    },
+    {
+      "file": "01_carrier_pcb\\10_connector_drawings\\CARRIER_10_Connector_J1A.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06121,
+      "text_chars": 1317
+    },
+    {
+      "file": "01_carrier_pcb\\10_connector_drawings\\CARRIER_10_Connector_J1B.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06134,
+      "text_chars": 1315
+    },
+    {
+      "file": "01_carrier_pcb\\10_connector_drawings\\CARRIER_10_Connector_J2.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04022,
+      "text_chars": 738
+    },
+    {
+      "file": "01_carrier_pcb\\10_connector_drawings\\CARRIER_10_Connector_J3.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04023,
+      "text_chars": 745
+    },
+    {
+      "file": "01_carrier_pcb\\10_connector_drawings\\CARRIER_10_Connector_J6.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03663,
+      "text_chars": 675
+    },
+    {
+      "file": "01_carrier_pcb\\10_connector_drawings\\CARRIER_10_Connector_J8.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03662,
+      "text_chars": 683
+    },
+    {
+      "file": "01_carrier_pcb\\11_bom\\CARRIER_PURCHASING_BOM.pdf",
+      "page": 1,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.11845,
+      "text_chars": 2467
+    },
+    {
+      "file": "01_carrier_pcb\\12_inspection\\CARRIER_12_Assembly_Inspection_Checklist.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03258,
+      "text_chars": 1502
+    },
+    {
+      "file": "02_psu_pcb\\01_assembly_drawings\\PSU_01_Back_Assembly_A3.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06283,
+      "text_chars": 2137
+    },
+    {
+      "file": "02_psu_pcb\\01_assembly_drawings\\PSU_01_Exploded_Stack.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0723,
+      "text_chars": 1765
+    },
+    {
+      "file": "02_psu_pcb\\01_assembly_drawings\\PSU_01_Front_Assembly_A3.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.07128,
+      "text_chars": 1824
+    },
+    {
+      "file": "02_psu_pcb\\02_component_placement\\PSU_02_Component_Placement_A3.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0565,
+      "text_chars": 910
+    },
+    {
+      "file": "02_psu_pcb\\02_component_placement\\PSU_02_Placement_Table_A3.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06146,
+      "text_chars": 1599
+    },
+    {
+      "file": "02_psu_pcb\\03_silkscreen\\PSU_03_Back_Silkscreen_Sheet.pdf",
+      "page": 1,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.04,
+      "text_chars": 551
+    },
+    {
+      "file": "02_psu_pcb\\03_silkscreen\\PSU_03_Front_Silkscreen_Sheet.pdf",
+      "page": 1,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.03823,
+      "text_chars": 553
+    },
+    {
+      "file": "02_psu_pcb\\04_solder_pad_maps\\PSU_04_back_tht.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04916,
+      "text_chars": 1229
+    },
+    {
+      "file": "02_psu_pcb\\04_solder_pad_maps\\PSU_04_Front_Pad_Map_1to1.pdf",
+      "page": 1,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.04119,
+      "text_chars": 602
+    },
+    {
+      "file": "02_psu_pcb\\04_solder_pad_maps\\PSU_04_front_smd.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04246,
+      "text_chars": 734
+    },
+    {
+      "file": "02_psu_pcb\\04_solder_pad_maps\\PSU_04_front_tht.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04854,
+      "text_chars": 1040
+    },
+    {
+      "file": "02_psu_pcb\\04_solder_pad_maps\\PSU_04_jumper_tp.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04037,
+      "text_chars": 634
+    },
+    {
+      "file": "02_psu_pcb\\05_orientation_and_polarity\\PSU_05_Orientation_Polarity.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.07022,
+      "text_chars": 1502
+    },
+    {
+      "file": "02_psu_pcb\\06_mechanical_drawings\\PSU_06_Mechanical_Dimensions.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03998,
+      "text_chars": 759
+    },
+    {
+      "file": "02_psu_pcb\\07_component_details\\PSU_07_Component_Catalog.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.052,
+      "text_chars": 1255
+    },
+    {
+      "file": "02_psu_pcb\\07_component_details\\PSU_07_Component_Catalog.pdf",
+      "page": 2,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06251,
+      "text_chars": 832
+    },
+    {
+      "file": "02_psu_pcb\\07_component_details\\PSU_07_Component_Catalog.pdf",
+      "page": 3,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05029,
+      "text_chars": 897
+    },
+    {
+      "file": "02_psu_pcb\\07_component_details\\PSU_07_Component_Catalog.pdf",
+      "page": 4,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04618,
+      "text_chars": 851
+    },
+    {
+      "file": "02_psu_pcb\\07_component_details\\PSU_07_Component_Catalog_Table.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.052,
+      "text_chars": 1255
+    },
+    {
+      "file": "02_psu_pcb\\07_component_details\\PSU_07_Component_Details_p1.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06251,
+      "text_chars": 832
+    },
+    {
+      "file": "02_psu_pcb\\07_component_details\\PSU_07_Component_Details_p2.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05029,
+      "text_chars": 897
+    },
+    {
+      "file": "02_psu_pcb\\07_component_details\\PSU_07_Component_Details_p3.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04618,
+      "text_chars": 851
+    },
+    {
+      "file": "02_psu_pcb\\08_step_by_step_assembly\\PSU_08_Stage_00_BARE_PCB_IDENTIFICATION.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.046,
+      "text_chars": 1054
+    },
+    {
+      "file": "02_psu_pcb\\08_step_by_step_assembly\\PSU_08_Stage_01_SMD_COMPONENTS.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04968,
+      "text_chars": 1107
+    },
+    {
+      "file": "02_psu_pcb\\08_step_by_step_assembly\\PSU_08_Stage_02_THT_COMPONENTS.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.09509,
+      "text_chars": 1296
+    },
+    {
+      "file": "02_psu_pcb\\08_step_by_step_assembly\\PSU_08_Stage_03_CONNECTORS.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.10184,
+      "text_chars": 1142
+    },
+    {
+      "file": "02_psu_pcb\\08_step_by_step_assembly\\PSU_08_Stage_04_POWER_MODULE.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.15578,
+      "text_chars": 1022
+    },
+    {
+      "file": "02_psu_pcb\\08_step_by_step_assembly\\PSU_08_Stage_05_FUSE___MECHANICAL.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.15726,
+      "text_chars": 1163
+    },
+    {
+      "file": "02_psu_pcb\\08_step_by_step_assembly\\PSU_08_Stage_06_INSPECTION.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.156,
+      "text_chars": 1076
+    },
+    {
+      "file": "02_psu_pcb\\09_3d_assembly\\PSU_3D_Bare_Isometric.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.21987,
+      "text_chars": 651
+    },
+    {
+      "file": "02_psu_pcb\\10_connector_drawings\\PSU_10_Connector_J5.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03627,
+      "text_chars": 642
+    },
+    {
+      "file": "02_psu_pcb\\10_connector_drawings\\PSU_10_Connector_J6.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03623,
+      "text_chars": 640
+    },
+    {
+      "file": "02_psu_pcb\\10_connector_drawings\\PSU_10_Connector_J7.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03621,
+      "text_chars": 639
+    },
+    {
+      "file": "02_psu_pcb\\10_connector_drawings\\PSU_10_Connector_TB1.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0363,
+      "text_chars": 658
+    },
+    {
+      "file": "02_psu_pcb\\10_connector_drawings\\PSU_10_Connector_TB2.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03642,
+      "text_chars": 665
+    },
+    {
+      "file": "02_psu_pcb\\11_bom\\PSU_PURCHASING_BOM.pdf",
+      "page": 1,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.10055,
+      "text_chars": 2045
+    },
+    {
+      "file": "02_psu_pcb\\12_inspection\\PSU_12_Assembly_Inspection_Checklist.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03219,
+      "text_chars": 1468
+    },
+    {
+      "file": "03_combined_documentation\\combined_purchasing_bom.pdf",
+      "page": 1,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.14139,
+      "text_chars": 3349
+    },
+    {
+      "file": "03_combined_documentation\\combined_purchasing_bom.pdf",
+      "page": 2,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.13839,
+      "text_chars": 3151
+    },
+    {
+      "file": "03_combined_documentation\\component_identification_catalog.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05457,
+      "text_chars": 1379
+    },
+    {
+      "file": "03_combined_documentation\\component_identification_catalog.pdf",
+      "page": 2,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05566,
+      "text_chars": 928
+    },
+    {
+      "file": "03_combined_documentation\\component_identification_catalog.pdf",
+      "page": 3,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06087,
+      "text_chars": 1018
+    },
+    {
+      "file": "03_combined_documentation\\component_identification_catalog.pdf",
+      "page": 4,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05526,
+      "text_chars": 930
+    },
+    {
+      "file": "03_combined_documentation\\component_identification_catalog.pdf",
+      "page": 5,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.052,
+      "text_chars": 1255
+    },
+    {
+      "file": "03_combined_documentation\\component_identification_catalog.pdf",
+      "page": 6,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06251,
+      "text_chars": 832
+    },
+    {
+      "file": "03_combined_documentation\\component_identification_catalog.pdf",
+      "page": 7,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05029,
+      "text_chars": 897
+    },
+    {
+      "file": "03_combined_documentation\\component_identification_catalog.pdf",
+      "page": 8,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04618,
+      "text_chars": 851
+    },
+    {
+      "file": "03_combined_documentation\\connector_reference_all.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06121,
+      "text_chars": 1317
+    },
+    {
+      "file": "03_combined_documentation\\connector_reference_all.pdf",
+      "page": 2,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06134,
+      "text_chars": 1315
+    },
+    {
+      "file": "03_combined_documentation\\connector_reference_all.pdf",
+      "page": 3,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04022,
+      "text_chars": 738
+    },
+    {
+      "file": "03_combined_documentation\\connector_reference_all.pdf",
+      "page": 4,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04023,
+      "text_chars": 745
+    },
+    {
+      "file": "03_combined_documentation\\connector_reference_all.pdf",
+      "page": 5,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03663,
+      "text_chars": 675
+    },
+    {
+      "file": "03_combined_documentation\\connector_reference_all.pdf",
+      "page": 6,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03662,
+      "text_chars": 683
+    },
+    {
+      "file": "03_combined_documentation\\connector_reference_all.pdf",
+      "page": 7,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03627,
+      "text_chars": 642
+    },
+    {
+      "file": "03_combined_documentation\\connector_reference_all.pdf",
+      "page": 8,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03623,
+      "text_chars": 640
+    },
+    {
+      "file": "03_combined_documentation\\connector_reference_all.pdf",
+      "page": 9,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03621,
+      "text_chars": 639
+    },
+    {
+      "file": "03_combined_documentation\\connector_reference_all.pdf",
+      "page": 10,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0363,
+      "text_chars": 658
+    },
+    {
+      "file": "03_combined_documentation\\connector_reference_all.pdf",
+      "page": 11,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03642,
+      "text_chars": 665
+    },
+    {
+      "file": "03_combined_documentation\\electrical_safety_review.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06376,
+      "text_chars": 2033
+    },
+    {
+      "file": "03_combined_documentation\\final_assembly_checklist.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03258,
+      "text_chars": 1502
+    },
+    {
+      "file": "03_combined_documentation\\final_assembly_checklist.pdf",
+      "page": 2,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03219,
+      "text_chars": 1468
+    },
+    {
+      "file": "03_combined_documentation\\final_assembly_checklist.pdf",
+      "page": 3,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06376,
+      "text_chars": 2033
+    },
+    {
+      "file": "03_combined_documentation\\interboard_connection_reference.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03795,
+      "text_chars": 691
+    },
+    {
+      "file": "03_combined_documentation\\interboard_connection_reference.pdf",
+      "page": 2,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06984,
+      "text_chars": 1391
+    },
+    {
+      "file": "03_combined_documentation\\interboard_connection_reference_p1.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03795,
+      "text_chars": 691
+    },
+    {
+      "file": "03_combined_documentation\\interboard_connection_reference_p2.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06984,
+      "text_chars": 1391
+    },
+    {
+      "file": "03_combined_documentation\\outstanding_discrepancies.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.02377,
+      "text_chars": 1163
+    },
+    {
+      "file": "03_combined_documentation\\references.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.02215,
+      "text_chars": 867
+    },
+    {
+      "file": "_manual\\00_Cover.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04282,
+      "text_chars": 792
+    },
+    {
+      "file": "_manual\\01_Document_Identification.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.02387,
+      "text_chars": 1130
+    },
+    {
+      "file": "_manual\\02_Revision_History.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.01942,
+      "text_chars": 736
+    },
+    {
+      "file": "_manual\\03_Project_Overview.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.02162,
+      "text_chars": 916
+    },
+    {
+      "file": "_manual\\03_TOC.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.10026,
+      "text_chars": 2001
+    },
+    {
+      "file": "_manual\\04_PCB_Identification.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.01882,
+      "text_chars": 715
+    },
+    {
+      "file": "_manual\\05_Required_Tools.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0204,
+      "text_chars": 831
+    },
+    {
+      "file": "_manual\\06_Safety_Notice.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0216,
+      "text_chars": 940
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04283,
+      "text_chars": 794
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 2,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.02389,
+      "text_chars": 1132
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 3,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.01944,
+      "text_chars": 738
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 4,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.10028,
+      "text_chars": 2003
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 5,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.02162,
+      "text_chars": 942
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 6,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.02165,
+      "text_chars": 918
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 7,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.01884,
+      "text_chars": 717
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 8,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.02042,
+      "text_chars": 833
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 9,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.14143,
+      "text_chars": 3351
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 10,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.13845,
+      "text_chars": 3154
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 11,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05458,
+      "text_chars": 1382
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 12,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05568,
+      "text_chars": 931
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 13,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06089,
+      "text_chars": 1021
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 14,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05528,
+      "text_chars": 933
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 15,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05203,
+      "text_chars": 1258
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 16,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06255,
+      "text_chars": 835
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 17,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05031,
+      "text_chars": 900
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 18,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04621,
+      "text_chars": 854
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 19,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.08299,
+      "text_chars": 2563
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 20,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.07222,
+      "text_chars": 2500
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 21,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0657,
+      "text_chars": 1142
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 22,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.07548,
+      "text_chars": 2109
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 23,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.04608,
+      "text_chars": 600
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 24,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.03996,
+      "text_chars": 598
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 25,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0561,
+      "text_chars": 1176
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 26,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05903,
+      "text_chars": 1416
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 27,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04981,
+      "text_chars": 1254
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 28,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05335,
+      "text_chars": 1125
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 29,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.05121,
+      "text_chars": 810
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 30,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06255,
+      "text_chars": 1421
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 31,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06985,
+      "text_chars": 1808
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 32,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03967,
+      "text_chars": 775
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 33,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.2181,
+      "text_chars": 687
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 34,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05457,
+      "text_chars": 1261
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 35,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06492,
+      "text_chars": 1592
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 36,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05807,
+      "text_chars": 1222
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 37,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.08749,
+      "text_chars": 1764
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 38,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.09061,
+      "text_chars": 1408
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 39,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.09254,
+      "text_chars": 1562
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 40,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.08732,
+      "text_chars": 1283
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 41,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.07131,
+      "text_chars": 1827
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 42,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06287,
+      "text_chars": 2140
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 43,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05654,
+      "text_chars": 913
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 44,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0615,
+      "text_chars": 1602
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 45,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.0383,
+      "text_chars": 556
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 46,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.04009,
+      "text_chars": 554
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 47,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04249,
+      "text_chars": 737
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 48,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04858,
+      "text_chars": 1043
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 49,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0492,
+      "text_chars": 1232
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 50,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04041,
+      "text_chars": 637
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 51,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.04126,
+      "text_chars": 605
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 52,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.07027,
+      "text_chars": 1505
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 53,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.07234,
+      "text_chars": 1768
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 54,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04002,
+      "text_chars": 762
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 55,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.21991,
+      "text_chars": 654
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 56,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04604,
+      "text_chars": 1057
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 57,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04971,
+      "text_chars": 1110
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 58,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.09514,
+      "text_chars": 1299
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 59,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.10188,
+      "text_chars": 1145
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 60,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.15583,
+      "text_chars": 1025
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 61,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.1573,
+      "text_chars": 1166
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 62,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.15605,
+      "text_chars": 1079
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 63,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06126,
+      "text_chars": 1320
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 64,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06138,
+      "text_chars": 1318
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 65,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04027,
+      "text_chars": 741
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 66,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04028,
+      "text_chars": 748
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 67,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03667,
+      "text_chars": 678
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 68,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03666,
+      "text_chars": 686
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 69,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03632,
+      "text_chars": 645
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 70,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03626,
+      "text_chars": 643
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 71,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03623,
+      "text_chars": 642
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 72,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03633,
+      "text_chars": 661
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 73,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03645,
+      "text_chars": 668
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 74,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03798,
+      "text_chars": 694
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 75,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06987,
+      "text_chars": 1394
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 76,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03262,
+      "text_chars": 1505
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 77,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03222,
+      "text_chars": 1471
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 78,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0638,
+      "text_chars": 2036
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 79,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.02381,
+      "text_chars": 1166
+    },
+    {
+      "file": "COMPLETE_ASSEMBLY_MANUAL.pdf",
+      "page": 80,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0222,
+      "text_chars": 870
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 1,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04283,
+      "text_chars": 794
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 2,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.02162,
+      "text_chars": 942
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 3,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.02164,
+      "text_chars": 918
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 4,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.14143,
+      "text_chars": 3351
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 5,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.13844,
+      "text_chars": 3153
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 6,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06569,
+      "text_chars": 1141
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 7,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06253,
+      "text_chars": 1420
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 8,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05456,
+      "text_chars": 1260
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 9,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0649,
+      "text_chars": 1591
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 10,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05806,
+      "text_chars": 1222
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 11,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.08748,
+      "text_chars": 1764
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 12,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.09059,
+      "text_chars": 1408
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 13,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.09252,
+      "text_chars": 1562
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 14,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.05653,
+      "text_chars": 913
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 15,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.07025,
+      "text_chars": 1505
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 16,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.04603,
+      "text_chars": 1057
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 17,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.0497,
+      "text_chars": 1110
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 18,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.09512,
+      "text_chars": 1299
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 19,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.10187,
+      "text_chars": 1145
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 20,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.15582,
+      "text_chars": 1025
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 21,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03262,
+      "text_chars": 1505
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 22,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.03224,
+      "text_chars": 1471
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 23,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.06381,
+      "text_chars": 2036
+    },
+    {
+      "file": "QUICK_START_ASSEMBLY.pdf",
+      "page": 24,
+      "width": 1190.6,
+      "height": 841.9,
+      "ink_ratio": 0.02381,
+      "text_chars": 1166
+    },
+    {
+      "file": "references\\datasheets\\blx-a_A-2584.pdf",
+      "page": 1,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.02285,
+      "text_chars": 119
+    },
+    {
+      "file": "references\\datasheets\\blx-a_A-2584.pdf",
+      "page": 2,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.17448,
+      "text_chars": 28
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 1,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.08658,
+      "text_chars": 371
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 2,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.07743,
+      "text_chars": 1833
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 3,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.19515,
+      "text_chars": 2943
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 4,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.06935,
+      "text_chars": 1864
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 5,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.05091,
+      "text_chars": 1262
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 6,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.04989,
+      "text_chars": 1014
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 7,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.05566,
+      "text_chars": 1596
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 8,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.0291,
+      "text_chars": 730
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 9,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.05957,
+      "text_chars": 760
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 10,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.0514,
+      "text_chars": 996
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 11,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.13584,
+      "text_chars": 2078
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 12,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.06957,
+      "text_chars": 1095
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 13,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.09079,
+      "text_chars": 2112
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 14,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.07771,
+      "text_chars": 1378
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 15,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.09223,
+      "text_chars": 1910
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 16,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.08588,
+      "text_chars": 1256
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 17,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.07437,
+      "text_chars": 1932
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 18,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.06433,
+      "text_chars": 1683
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 19,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.07708,
+      "text_chars": 2078
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 20,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.07175,
+      "text_chars": 2014
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 21,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.0524,
+      "text_chars": 1399
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 22,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.06894,
+      "text_chars": 1905
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 23,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.06769,
+      "text_chars": 1803
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 24,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.07592,
+      "text_chars": 1975
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 25,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.08272,
+      "text_chars": 2201
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 26,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.04113,
+      "text_chars": 1031
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 27,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.12674,
+      "text_chars": 1714
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 28,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.10106,
+      "text_chars": 1528
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 29,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.13981,
+      "text_chars": 2277
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 30,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.12059,
+      "text_chars": 1990
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 31,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.025,
+      "text_chars": 309
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 32,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.12244,
+      "text_chars": 1560
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 33,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.11796,
+      "text_chars": 1466
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 34,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.12155,
+      "text_chars": 965
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 35,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.13702,
+      "text_chars": 1632
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 36,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.14033,
+      "text_chars": 1609
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 37,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.13918,
+      "text_chars": 1597
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 38,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.04708,
+      "text_chars": 547
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 39,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.08998,
+      "text_chars": 2803
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 40,
+      "width": 841.9,
+      "height": 595.3,
+      "ink_ratio": 0.08282,
+      "text_chars": 2438
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 41,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.09366,
+      "text_chars": 2174
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 42,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.08095,
+      "text_chars": 806
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 43,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.06394,
+      "text_chars": 517
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 44,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.03762,
+      "text_chars": 992
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 45,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.0771,
+      "text_chars": 1060
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 46,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.06429,
+      "text_chars": 733
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 47,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.05848,
+      "text_chars": 1063
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 48,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.01901,
+      "text_chars": 451
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 49,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.09172,
+      "text_chars": 1368
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 50,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.10462,
+      "text_chars": 2583
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 51,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.09849,
+      "text_chars": 1880
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 52,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.07501,
+      "text_chars": 1301
+    },
+    {
+      "file": "references\\datasheets\\esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "page": 53,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.03418,
+      "text_chars": 1082
+    },
+    {
+      "file": "references\\datasheets\\handsontec_2ch_relay.pdf",
+      "page": 1,
+      "width": 595.4,
+      "height": 841.9,
+      "ink_ratio": 0.22275,
+      "text_chars": 1168
+    },
+    {
+      "file": "references\\datasheets\\handsontec_2ch_relay.pdf",
+      "page": 2,
+      "width": 595.4,
+      "height": 841.9,
+      "ink_ratio": 0.10217,
+      "text_chars": 1387
+    },
+    {
+      "file": "references\\datasheets\\handsontec_2ch_relay.pdf",
+      "page": 3,
+      "width": 595.4,
+      "height": 841.9,
+      "ink_ratio": 0.11191,
+      "text_chars": 1294
+    },
+    {
+      "file": "references\\datasheets\\handsontec_2ch_relay.pdf",
+      "page": 4,
+      "width": 595.4,
+      "height": 841.9,
+      "ink_ratio": 0.22129,
+      "text_chars": 1205
+    },
+    {
+      "file": "references\\datasheets\\handsontec_2ch_relay.pdf",
+      "page": 5,
+      "width": 595.4,
+      "height": 841.9,
+      "ink_ratio": 0.21919,
+      "text_chars": 730
+    },
+    {
+      "file": "references\\datasheets\\handsontec_2ch_relay.pdf",
+      "page": 6,
+      "width": 595.4,
+      "height": 841.9,
+      "ink_ratio": 0.06208,
+      "text_chars": 2301
+    },
+    {
+      "file": "references\\datasheets\\handsontec_2ch_relay.pdf",
+      "page": 7,
+      "width": 595.4,
+      "height": 841.9,
+      "ink_ratio": 0.01489,
+      "text_chars": 162
+    },
+    {
+      "file": "references\\datasheets\\handsontec_2ch_relay.pdf",
+      "page": 8,
+      "width": 595.4,
+      "height": 841.9,
+      "ink_ratio": 0.09625,
+      "text_chars": 509
+    },
+    {
+      "file": "references\\datasheets\\handsontec_2ch_relay.pdf",
+      "page": 9,
+      "width": 595.4,
+      "height": 841.9,
+      "ink_ratio": 0.1977,
+      "text_chars": 796
+    },
+    {
+      "file": "references\\datasheets\\hlk-5m05_distributor.pdf",
+      "page": 1,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.10625,
+      "text_chars": 944
+    },
+    {
+      "file": "references\\datasheets\\hlk-5m05_distributor.pdf",
+      "page": 2,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.10475,
+      "text_chars": 1296
+    },
+    {
+      "file": "references\\datasheets\\hlk-5m05_distributor.pdf",
+      "page": 3,
+      "width": 595.3,
+      "height": 841.9,
+      "ink_ratio": 0.06878,
+      "text_chars": 901
+    },
+    {
+      "file": "references\\datasheets\\jst_xh.pdf",
+      "page": 1,
+      "width": 595.0,
+      "height": 842.0,
+      "ink_ratio": 0.26809,
+      "text_chars": 2561
+    },
+    {
+      "file": "references\\datasheets\\jst_xh.pdf",
+      "page": 2,
+      "width": 595.0,
+      "height": 842.0,
+      "ink_ratio": 0.15228,
+      "text_chars": 2835
+    },
+    {
+      "file": "references\\datasheets\\jst_xh.pdf",
+      "page": 3,
+      "width": 595.0,
+      "height": 842.0,
+      "ink_ratio": 0.16348,
+      "text_chars": 2577
+    },
+    {
+      "file": "references\\datasheets\\jst_xh.pdf",
+      "page": 4,
+      "width": 595.0,
+      "height": 842.0,
+      "ink_ratio": 0.12624,
+      "text_chars": 1453
+    },
+    {
+      "file": "references\\datasheets\\jst_xh.pdf",
+      "page": 5,
+      "width": 595.0,
+      "height": 842.0,
+      "ink_ratio": 0.10282,
+      "text_chars": 1642
+    },
+    {
+      "file": "references\\datasheets\\jst_xh.pdf",
+      "page": 6,
+      "width": 595.0,
+      "height": 842.0,
+      "ink_ratio": 0.13849,
+      "text_chars": 1610
+    },
+    {
+      "file": "references\\datasheets\\jst_xh.pdf",
+      "page": 7,
+      "width": 595.0,
+      "height": 842.0,
+      "ink_ratio": 0.10775,
+      "text_chars": 1870
+    },
+    {
+      "file": "references\\datasheets\\jst_xh.pdf",
+      "page": 8,
+      "width": 595.0,
+      "height": 842.0,
+      "ink_ratio": 0.14482,
+      "text_chars": 2016
+    },
+    {
+      "file": "references\\datasheets\\jst_xh.pdf",
+      "page": 9,
+      "width": 595.0,
+      "height": 842.0,
+      "ink_ratio": 0.08242,
+      "text_chars": 944
+    },
+    {
+      "file": "references\\datasheets\\meanwell_irm-05.pdf",
+      "page": 1,
+      "width": 595.2,
+      "height": 842.0,
+      "ink_ratio": 0.12927,
+      "text_chars": 1887
+    },
+    {
+      "file": "references\\datasheets\\meanwell_irm-05.pdf",
+      "page": 2,
+      "width": 595.2,
+      "height": 842.0,
+      "ink_ratio": 0.4222,
+      "text_chars": 4094
+    },
+    {
+      "file": "references\\datasheets\\meanwell_irm-05.pdf",
+      "page": 3,
+      "width": 595.2,
+      "height": 842.0,
+      "ink_ratio": 0.06293,
+      "text_chars": 760
+    },
+    {
+      "file": "references\\datasheets\\omron_b3f.pdf",
+      "page": 1,
+      "width": 595.2,
+      "height": 842.0,
+      "ink_ratio": 0.11452,
+      "text_chars": 1636
+    },
+    {
+      "file": "references\\datasheets\\omron_b3f.pdf",
+      "page": 2,
+      "width": 595.2,
+      "height": 842.0,
+      "ink_ratio": 0.14674,
+      "text_chars": 2698
+    },
+    {
+      "file": "references\\datasheets\\omron_b3f.pdf",
+      "page": 3,
+      "width": 595.2,
+      "height": 842.0,
+      "ink_ratio": 0.10986,
+      "text_chars": 2164
+    },
+    {
+      "file": "references\\datasheets\\omron_b3f.pdf",
+      "page": 4,
+      "width": 595.2,
+      "height": 842.0,
+      "ink_ratio": 0.09986,
+      "text_chars": 2288
+    },
+    {
+      "file": "references\\datasheets\\omron_b3f.pdf",
+      "page": 5,
+      "width": 595.2,
+      "height": 842.0,
+      "ink_ratio": 0.12292,
+      "text_chars": 2374
+    },
+    {
+      "file": "references\\datasheets\\omron_b3f.pdf",
+      "page": 6,
+      "width": 595.2,
+      "height": 842.0,
+      "ink_ratio": 0.10171,
+      "text_chars": 2016
+    },
+    {
+      "file": "references\\datasheets\\omron_b3f.pdf",
+      "page": 7,
+      "width": 595.2,
+      "height": 842.0,
+      "ink_ratio": 0.10355,
+      "text_chars": 1932
+    },
+    {
+      "file": "references\\datasheets\\omron_b3f.pdf",
+      "page": 8,
+      "width": 595.2,
+      "height": 842.0,
+      "ink_ratio": 0.09577,
+      "text_chars": 1528
+    },
+    {
+      "file": "references\\datasheets\\omron_b3f.pdf",
+      "page": 9,
+      "width": 595.2,
+      "height": 842.0,
+      "ink_ratio": 0.03747,
+      "text_chars": 1171
+    },
+    {
+      "file": "references\\datasheets\\sefuse_sf_e.pdf",
+      "page": 1,
+      "width": 596.2,
+      "height": 843.0,
+      "ink_ratio": 0.30121,
+      "text_chars": 1698
+    },
+    {
+      "file": "references\\datasheets\\sefuse_sf_e.pdf",
+      "page": 2,
+      "width": 596.2,
+      "height": 843.0,
+      "ink_ratio": 0.19748,
+      "text_chars": 2442
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 1,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.02429,
+      "text_chars": 319
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 2,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.10265,
+      "text_chars": 1049
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 3,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.27236,
+      "text_chars": 1926
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 4,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.23743,
+      "text_chars": 1374
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 5,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.27904,
+      "text_chars": 1910
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 6,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.24139,
+      "text_chars": 1413
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 7,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.28223,
+      "text_chars": 2015
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 8,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.24034,
+      "text_chars": 1431
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 9,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.28752,
+      "text_chars": 2025
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 10,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.24043,
+      "text_chars": 1422
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 11,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.26208,
+      "text_chars": 1730
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 12,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.22268,
+      "text_chars": 1228
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 13,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.17933,
+      "text_chars": 1083
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 14,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.21404,
+      "text_chars": 1482
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 15,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.28456,
+      "text_chars": 1933
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 16,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.28217,
+      "text_chars": 1939
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 17,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.24918,
+      "text_chars": 1694
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 18,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.28132,
+      "text_chars": 1687
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 19,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.14118,
+      "text_chars": 1639
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 20,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.11544,
+      "text_chars": 1302
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 21,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.13001,
+      "text_chars": 1599
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 22,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.08847,
+      "text_chars": 853
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 23,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.17324,
+      "text_chars": 346
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 24,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.17323,
+      "text_chars": 346
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 25,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.18457,
+      "text_chars": 346
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 26,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.18908,
+      "text_chars": 346
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 27,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.18617,
+      "text_chars": 346
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 28,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.2216,
+      "text_chars": 336
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 29,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.22779,
+      "text_chars": 336
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 30,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.21912,
+      "text_chars": 336
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 31,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.2224,
+      "text_chars": 337
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 32,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.21951,
+      "text_chars": 339
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 33,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.2198,
+      "text_chars": 336
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 34,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.22557,
+      "text_chars": 339
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 35,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.13297,
+      "text_chars": 318
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 36,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.23803,
+      "text_chars": 812
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 37,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.11046,
+      "text_chars": 454
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 38,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.11478,
+      "text_chars": 1095
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 39,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.11602,
+      "text_chars": 982
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 40,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.11093,
+      "text_chars": 865
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 41,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.08445,
+      "text_chars": 453
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 42,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.05886,
+      "text_chars": 326
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 43,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.14441,
+      "text_chars": 2037
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 44,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.11453,
+      "text_chars": 1447
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 45,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.10489,
+      "text_chars": 1218
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 46,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.23568,
+      "text_chars": 3759
+    },
+    {
+      "file": "references\\datasheets\\tdk_siov_standard.pdf",
+      "page": 47,
+      "width": 420.0,
+      "height": 595.0,
+      "ink_ratio": 0.06948,
+      "text_chars": 564
+    },
+    {
+      "file": "references\\datasheets\\vishay_1n4007.pdf",
+      "page": 1,
+      "width": 595.2,
+      "height": 792.0,
+      "ink_ratio": 0.15154,
+      "text_chars": 2358
+    },
+    {
+      "file": "references\\datasheets\\vishay_1n4007.pdf",
+      "page": 2,
+      "width": 595.2,
+      "height": 792.0,
+      "ink_ratio": 0.15975,
+      "text_chars": 1802
+    },
+    {
+      "file": "references\\datasheets\\vishay_1n4007.pdf",
+      "page": 3,
+      "width": 595.2,
+      "height": 792.0,
+      "ink_ratio": 0.1454,
+      "text_chars": 1328
+    },
+    {
+      "file": "references\\datasheets\\vishay_1n4007.pdf",
+      "page": 4,
+      "width": 595.2,
+      "height": 792.0,
+      "ink_ratio": 0.04238,
+      "text_chars": 704
+    },
+    {
+      "file": "references\\datasheets\\vishay_1n4007.pdf",
+      "page": 5,
+      "width": 612.0,
+      "height": 792.0,
+      "ink_ratio": 0.1268,
+      "text_chars": 3560
+    }
+  ]
+}

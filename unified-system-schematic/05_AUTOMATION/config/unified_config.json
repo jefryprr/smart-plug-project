@@ -1,0 +1,38 @@
+{
+  "project_name": "SMART-PLUG-UNIFIED-SINGLE-SHEET",
+  "drawing_title": "UNIFIED SMART PLUG SYSTEM ELECTRICAL SCHEMATIC",
+  "revision": "REV_D_CORE_ONLY / DOC-A",
+  "source_revision": "REV_D_CORE_ONLY",
+  "page_size": "A0",
+  "orientation": "landscape",
+  "canvas_units": [4676, 3304],
+  "units": "10 mil",
+  "expected": {
+    "components": 46,
+    "symbol_pins": 225,
+    "mapped_pins": 134,
+    "nc_pins": 91,
+    "nets": 23,
+    "connectors": 17,
+    "cables": 16,
+    "schematic_documents": 1,
+    "schematic_sheets": 1,
+    "pdf_pages": 1
+  },
+  "paths": {
+    "system_library_uuid": "0819f05c4eef4c71ace90d822a990e87",
+    "project_index": "02_EASYEDA_NATIVE/PROJECT/SMART_PLUG_UNIFIED_SINGLE_SHEET/SMART-PLUG-UNIFIED-SINGLE-SHEET.eprj3",
+    "schematic_sheet": "02_EASYEDA_NATIVE/PROJECT/SMART_PLUG_UNIFIED_SINGLE_SHEET/sch/UNIFIED/SHEET_1.esch2",
+    "master_pdf": "01_MASTER_DRAWING/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.pdf",
+    "master_svg": "01_MASTER_DRAWING/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.svg",
+    "master_png": "01_MASTER_DRAWING/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.png",
+    "netlist": "03_CONNECTIVITY_DATA/easyeda_unified_netlist_reopened.json",
+    "validation": "04_VALIDATION/VALIDATION_RESULTS.json"
+  },
+  "export": {
+    "pdf_theme": "Black on White",
+    "png_dpi": 300,
+    "monochrome": true
+  },
+  "safety_status": "UNIFIED DOCUMENTATION GENERATED — ENGINEERING HOLD"
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "dir": "01_NATIVE_EASYEDA_PROJECTS\\A01_ESP32_SENSOR_FAULT_ALERT",
+    "commit": "bf53f9834c6bb7ff4fc0eec08806d439ee5f0423",
+    "branch": "main",
+    "license": ""
+  },
+  {
+    "dir": "01_NATIVE_EASYEDA_PROJECTS\\A02_ESP32S3_USB_DEVBOARD",
+    "commit": "9b6cda28db622729026245b0ae54e2d63ee63d5d",
+    "branch": "main",
+    "license": "LICENSE"
+  },
+  {
+    "dir": "01_NATIVE_EASYEDA_PROJECTS\\A03_SKYRIZZ_E32",
+    "commit": "86dca1830bf4f8db142571ff5587514a96e0f912",
+    "branch": "main",
+    "license": "LICENSE"
+  },
+  {
+    "dir": "02_GENERATOR_SOURCE_CODE\\B01_SUPER_EASY_EDA",
+    "commit": "a98af21ff56896f91a53240a0ec3ff9b16a4dbff",
+    "branch": "main",
+    "license": ""
+  },
+  {
+    "dir": "03_OFFICIAL_DOCUMENTATION\\C01_FILE_FORMAT_V2",
+    "commit": "63f38c2758cbe2456e8b5c7e76469369430d94af",
+    "branch": "main",
+    "license": ""
+  },
+  {
+    "dir": "03_OFFICIAL_DOCUMENTATION\\C02_FORMAT_SKILL",
+    "commit": "fd1cfea3aa6c2bfcb98f13f3ea04a6ee94602704",
+    "branch": "main",
+    "license": "LICENSE"
+  },
+  {
+    "dir": "03_OFFICIAL_DOCUMENTATION\\C03_API_SKILL",
+    "commit": "36158848849402b99e5dca41e9e951bb163654f2",
+    "branch": "main",
+    "license": ""
+  },
+  {
+    "dir": "03_OFFICIAL_DOCUMENTATION\\C04_CLIENT_CLI",
+    "commit": "5452c638fca802ea29e27277479a56d869feb10a",
+    "branch": "main",
+    "license": ""
+  },
+  {
+    "dir": "03_OFFICIAL_DOCUMENTATION\\C05_VIEWER",
+    "commit": "6277485e405449557185f5112fc6ba69defc21f0",
+    "branch": "main",
+    "license": "LICENSE"
+  },
+  {
+    "dir": "03_OFFICIAL_DOCUMENTATION\\D01_ENHANCED_SCHEMATIC_SKILL",
+    "commit": "0c4b9a0ad94d532923dee5c828a6efa7444f4506",
+    "branch": "main",
+    "license": ""
+  },
+  {
+    "dir": "04_MCP_REPOSITORIES\\E01_VLAB_EASYEDA_MCP",
+    "commit": "bf8a1e7303933dde83819645aa87090431e763ee",
+    "branch": "master",
+    "license": "LICENSE"
+  },
+  {
+    "dir": "04_MCP_REPOSITORIES\\E02_SRIJAN_EASYEDA_MCP",
+    "commit": "ace37eeea92e74f3aa9acd26b7b52cea04d65e31",
+    "branch": "main",
+    "license": "LICENSE"
+  },
+  {
+    "dir": "04_MCP_REPOSITORIES\\E03_OASLANANKA_EASYEDA_MCP_PRO",
+    "commit": "a002199335f17348bf3fe26582e28819c38049e2",
+    "branch": "main",
+    "license": "LICENSE"
+  },
+  {
+    "dir": "04_MCP_REPOSITORIES\\E04_HYNDEX_EASYEDA_MCP",
+    "commit": "6ca20e753fbffc70138456d830044de46a85d269",
+    "branch": "main",
+    "license": "LICENSE"
+  }
+]

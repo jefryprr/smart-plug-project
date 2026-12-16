@@ -1,0 +1,30 @@
+PCB FABRICATION ORDER — SMART-PLUG-V2 PSU
+Revision/date: REV_D_CORE_ONLY, 2026-11-27
+Toolchain: KiCad 10.0.8
+
+Size: 50 x 65 mm
+Layers: 2 (double-sided, through-hole vias only)
+Material: FR4, UL94 V-0; provide laminate CTI/UL datasheet
+Thickness: 1.6 mm +/- 10%
+Copper: 2 oz both sides (confirm capability)
+Surface finish: LF-HASL (or ENIG — confirm)
+Solder mask: both sides, green
+Silkscreen: both sides, white
+Min trace/space: 1.00 / 0.20 mm
+Vias: tented both sides, not plugged/filled
+Mounting holes: 3 x 3.2 mm NPTH
+Fiducials: 3 x 1 mm top, 2 mm mask opening
+Special: 2 mm non-plated routed slot at x=19..21, y=0..45;
+         no copper/plating across the slot; 4 mm L/N traces
+Electrical test: 100% flying probe / e-test
+Impedance control: not required
+Edge plating / castellation: none
+Paste/stencil: not included (bare board)
+
+Quantity: [fill in] pcs
+Panelization: [single / panel with rails — fill in]
+Shipping: [address]
+
+STATUS: PROVISIONAL / ENGINEERING_REVIEW_REQUIRED / NOT_FOR_FABRICATION
+Mains board: creepage/clearance, hipot, thermal, and load tests are BLOCKED.
+Do not energize mains without competent engineer review and lab testing.

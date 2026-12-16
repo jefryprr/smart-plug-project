@@ -1,0 +1,31 @@
+📦 **Modul Relay 2 Channel 5V HW-383 Optocoupler 10A 250VAC Arduino ESP32 Raspberry Pi Low Level Trigger**
+💰 **Price:** Rp18.000
+📊 **Stats:**
+  ⭐ Rating: 4.88 (206 reviews)
+  ✅ Sold: 657
+📋 **Details:**
+  🆕 Condition: New
+  🗂 Category: Elektronik › Kelistrikan › Kelistrikan Lainnya
+  📍 Location: KOTA BANDUNG
+  🆔 Item ID: `6712855562` | Shop ID: `65450634`
+
+🧾 **Specs:**
+  • Asal Produk: Indonesia
+  • Masa Garansi: Tidak Garansi
+  • Jenis Garansi: Tidak Garansi
+  • Produk Custom: Tidak
+
+🚚 **Shipping:**
+  📍 Ships from: KOTA BANDUNG
+  💸 Shipping fee: Rp5.000 – Rp8.000
+  🕒 Reguler: Garansi tiba 29 November
+  🕒 Hemat Kargo: Garansi tiba 29 - 30 November
+
+🏪 **Seller:**
+  🏪 EasyWare Electronics [Star+, Verified] — Shop ID `65450634`
+  ⭐ 4.9 | 💬 100% response | 👥 18.289 followers
+
+📝 **Description:**
+Modul relay 2 channel 5V dengan optocoupler di tiap input. Dua relay 10A bisa menyalakan dan mematikan lampu, pompa, kipas atau beban DC dari Arduino, ESP32 atau Raspberry Pi. Ada LED indikator tiap channel dan jumper RY-VCC untuk memilih catu coil relay bersama atau terpisah. CARA KERJA: Relay seperti saklar yang ditekan oleh Arduino: sinyal kecil 5V menggerakkan kontak yang mampu mengalirkan aru…
+
+🔗 https://shopee.co.id/product/65450634/6712855562

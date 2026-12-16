@@ -1,0 +1,19 @@
+item,description,qty,status_note
+ENC1,"3D printed body 220 x 120 x 60 mm, ABS/PC FR target",1,PROTOTYPE; material BLOCKED
+LID1,3D printed lid 220 x 120 x 10 mm,1,PROTOTYPE
+GSK1,Silicone gasket 218 x 118 x 1.0 mm,1,cut sheet; leak UNVERIFIED
+USBC1,USB service cover 40 x 26 x 3 mm + lip,1,PROTOTYPE
+KEY1,DevKit reverse-insertion key,1,PROTOTYPE
+PLG1,Button plunger 56.9 mm,1,PROTOTYPE
+RGBP1,RGB light pipe 5.8 x 47 mm,1,optional; optical UNVERIFIED
+SHELF1,Relay L-shelf 56 x 60.5 x 3 mm,1,PROTOTYPE
+BRK-PZEM,PZEM mounting bracket 37 x 80 x 2 mm,1,PROTOTYPE
+BRK-PSU,PSU mounting plate 50 x 65 x 2 mm,1,PROTOTYPE
+SP1-4,M3 x 1.0 mm carrier spacer,4,PROTOTYPE
+FST-01,M3x16 button-head lid screw,4,PROVISIONAL
+FST-02,M3x8 module screw,17,PROVISIONAL
+FST-03,M3x5 heat-set insert OD 4.2,10,CONFLICT: BOM says 4
+FST-04,M4x16 socket screw,4,PROVISIONAL
+FST-05,M4x12 PE screw + nut + washers + ring,1,BLOCKED
+FST-07,M16 cable gland 5-10 mm,1,PROVISIONAL
+FST-08,2.5 x 100 mm cable tie,4,PROVISIONAL

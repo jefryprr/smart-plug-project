@@ -1,0 +1,60 @@
+metadata:
+  title: PZEM Metering Harness (REV_D_CORE_ONLY, internal isolation)
+  description: 'PZEM 5 V/GND from PSU OUT3 (J7). PZEM L/N voltage sense from PSU TB2 L/N, after fuse/MOV/TCO and before the relay; CT on L. PZEM TX/RX go to carrier J2; the divider and 74HCT125 are on the carrier. PZEM internal optocouplers are the only UART barrier (ADR-016). OUT3 is conditional on batch inspection and hipot/leakage.'
+  author: OpenCode
+  date: '2026-11-16'
+  rev: REV_D_CORE_ONLY
+options:
+  bgcolor: WH
+connectors:
+  CT1:
+    type: CT, 100 A, closed or split
+    pinlabels: [CT_P, CT_N]
+  U2:
+    type: PZEM-004T V4 (internal optocoupler isolation)
+    pinlabels: [L, N, CT_P, CT_N, +5V, GND, TX, RX]
+  PSU_J7:
+    type: PSU 5 V OUT3 (PZEM, conditional)
+    pinlabels: [+5V, GND]
+  PS2:
+    type: PSU TB2 L/N output (mains voltage sense, after fuse/MOV/TCO)
+    pinlabels: [L, N]
+  J2:
+    type: Carrier PZEM TTL connector (JST-XH 4)
+    pinlabels: [NC, PZEM_RX_5V, PZEM_TX_5V, GND]
+cables:
+  W_CT:
+    gauge: 0.25 mm2
+    length: 0.20 m
+    wirecount: 2
+    color: GY
+    colors: [WH, BK]
+  W_PZEM_5V:
+    gauge: 0.25 mm2
+    length: 0.20 m
+    wirecount: 2
+    color: GY
+    colors: [RD, BK]
+  W_TTL:
+    gauge: 0.25 mm2
+    length: 0.20 m
+    wirecount: 2
+    color: GY
+    colors: [WH, GN]
+  W_PZEM_L:
+    gauge: 0.5 mm2
+    length: 0.20 m
+    wirecount: 1
+    color: BN
+  W_PZEM_N:
+    gauge: 0.5 mm2
+    length: 0.20 m
+    wirecount: 1
+    color: BU
+connections:
+  - [CT1: [CT_P, CT_N], W_CT: [1, 2], U2: [CT_P, CT_N]]
+  - [PSU_J7: [+5V, GND], W_PZEM_5V: [1, 2], U2: [+5V, GND]]
+  - [PS2: L, W_PZEM_L: [1], U2: L]
+  - [PS2: N, W_PZEM_N: [1], U2: N]
+  - [U2: TX, W_TTL: [1], J2: PZEM_TX_5V]
+  - [U2: RX, W_TTL: [2], J2: PZEM_RX_5V]

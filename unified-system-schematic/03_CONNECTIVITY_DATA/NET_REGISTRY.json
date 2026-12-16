@@ -1,0 +1,473 @@
+{
+  "L_IN": {
+    "net": "L_IN",
+    "scope": "PSU",
+    "domain": "MAINS",
+    "nominal_voltage": "230 VAC",
+    "description": "AC line input",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "P1.1",
+      "TB1.2",
+      "F1_PSU.1"
+    ],
+    "pcb_pad_count": 2,
+    "pcb_pads": [
+      "F1.1",
+      "TB1.2"
+    ]
+  },
+  "N_MAINS": {
+    "net": "N_MAINS",
+    "scope": "PSU/SYSTEM",
+    "domain": "MAINS",
+    "nominal_voltage": "230 VAC",
+    "description": "AC neutral",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "P1.2",
+      "TB1.1",
+      "MOV1_PSU.2",
+      "TB2.1",
+      "PS1.2",
+      "U2.2",
+      "K1.7"
+    ],
+    "pcb_pad_count": 4,
+    "pcb_pads": [
+      "MOV1.2",
+      "PS1.2",
+      "TB1.1",
+      "TB2.1"
+    ]
+  },
+  "PE": {
+    "net": "PE",
+    "scope": "OFFBOARD",
+    "domain": "PROTECTIVE_EARTH",
+    "nominal_voltage": "0 V (PE)",
+    "description": "Protective earth",
+    "evidence": "DOCUMENTED-EXTERNAL",
+    "endpoints": [
+      "P1.3",
+      "PE1.1",
+      "X1.3"
+    ]
+  },
+  "L_FUSED": {
+    "net": "L_FUSED",
+    "scope": "PSU",
+    "domain": "MAINS",
+    "nominal_voltage": "230 VAC",
+    "description": "Fused AC line",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "F1_PSU.2",
+      "MOV1_PSU.1",
+      "TF1_PSU.1"
+    ],
+    "pcb_pad_count": 3,
+    "pcb_pads": [
+      "F1.2",
+      "MOV1.1",
+      "TF1.1"
+    ]
+  },
+  "L_LOAD": {
+    "net": "L_LOAD",
+    "scope": "PSU/SYSTEM",
+    "domain": "MAINS",
+    "nominal_voltage": "230 VAC",
+    "description": "Protected AC line to relay/PZEM",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "TF1_PSU.2",
+      "TB2.2",
+      "PS1.1",
+      "U2.1",
+      "K1.5"
+    ],
+    "pcb_pad_count": 3,
+    "pcb_pads": [
+      "PS1.1",
+      "TB2.2",
+      "TF1.2"
+    ]
+  },
+  "LOAD_L": {
+    "net": "LOAD_L",
+    "scope": "OFFBOARD",
+    "domain": "MAINS",
+    "nominal_voltage": "230 VAC",
+    "description": "Switched load line",
+    "evidence": "DOCUMENTED-EXTERNAL",
+    "endpoints": [
+      "X1.1",
+      "K1.6"
+    ]
+  },
+  "LOAD_N": {
+    "net": "LOAD_N",
+    "scope": "OFFBOARD",
+    "domain": "MAINS",
+    "nominal_voltage": "230 VAC",
+    "description": "Switched load neutral",
+    "evidence": "DOCUMENTED-EXTERNAL",
+    "endpoints": [
+      "X1.2",
+      "K1.8"
+    ]
+  },
+  "GND": {
+    "net": "GND",
+    "scope": "SYSTEM",
+    "domain": "SELV_0V",
+    "nominal_voltage": "0 V",
+    "description": "Common SELV return",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "PS1.3",
+      "D1_PSU.2",
+      "C1_PSU.2",
+      "C2_PSU.2",
+      "J5_PSU.2",
+      "J6_PSU.2",
+      "J7_PSU.2",
+      "C1.2",
+      "C2.2",
+      "J8.2",
+      "J1A.22",
+      "U1.22",
+      "U1.23",
+      "U1.24",
+      "U1.44",
+      "J1B.1",
+      "J1B.21",
+      "J1B.22",
+      "U2.6",
+      "J2.4",
+      "R5.2",
+      "U9.1",
+      "U9.4",
+      "U9.5",
+      "U9.7",
+      "U9.9",
+      "U9.10",
+      "U9.12",
+      "U9.13",
+      "C3.2",
+      "R2.2",
+      "C4.2",
+      "Q1.2",
+      "J3.2",
+      "K1.2",
+      "J6.2",
+      "SW1.2",
+      "U10.1",
+      "TP2.1"
+    ],
+    "pcb_pad_count": 7,
+    "pcb_pads": [
+      "C1.2",
+      "C2.2",
+      "D1.2",
+      "J5.2",
+      "J6.2",
+      "J7.2",
+      "PS1.3"
+    ]
+  },
+  "+5V_PRE": {
+    "net": "+5V_PRE",
+    "scope": "PSU",
+    "domain": "SELV_5V",
+    "nominal_voltage": "5 VDC",
+    "description": "Pre-PTC 5 V rail",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "PS1.4",
+      "F2_PSU.2"
+    ],
+    "pcb_pad_count": 2,
+    "pcb_pads": [
+      "F2.2",
+      "PS1.4"
+    ]
+  },
+  "+5V": {
+    "net": "+5V",
+    "scope": "SYSTEM",
+    "domain": "SELV_5V",
+    "nominal_voltage": "5 VDC",
+    "description": "Protected 5 V rail",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "F2_PSU.1",
+      "D1_PSU.1",
+      "C1_PSU.1",
+      "C2_PSU.1",
+      "J5_PSU.1",
+      "J6_PSU.1",
+      "J7_PSU.1",
+      "C1.1",
+      "C2.1",
+      "JP1.2",
+      "J1A.21",
+      "U1.21",
+      "U2.5",
+      "U9.14",
+      "C3.1",
+      "K1.1",
+      "W5V_CARRIER.1",
+      "TP1.1"
+    ],
+    "pcb_pad_count": 7,
+    "pcb_pads": [
+      "C1.1",
+      "C2.1",
+      "D1.1",
+      "F2.1",
+      "J5.1",
+      "J6.1",
+      "J7.1"
+    ]
+  },
+  "+5V_IN": {
+    "net": "+5V_IN",
+    "scope": "CARRIER",
+    "domain": "SELV_5V",
+    "nominal_voltage": "5 VDC",
+    "description": "Carrier 5 V input before JP1",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "J8.1",
+      "JP1.1",
+      "W5V_CARRIER.2"
+    ],
+    "pcb_pad_count": 2,
+    "pcb_pads": [
+      "J8.1",
+      "JP1.1"
+    ]
+  },
+  "+3V3": {
+    "net": "+3V3",
+    "scope": "CARRIER/SYSTEM",
+    "domain": "SELV_3V3",
+    "nominal_voltage": "3.3 VDC",
+    "description": "3.3 V logic rail",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "J1A.1",
+      "J1A.2",
+      "U1.1",
+      "U1.2",
+      "R8.1",
+      "U10.3",
+      "R9.1"
+    ],
+    "pcb_pad_count": 3,
+    "pcb_pads": [
+      "J1A.1",
+      "J1A.2",
+      "R8.1"
+    ]
+  },
+  "RELAY_CTRL": {
+    "net": "RELAY_CTRL",
+    "scope": "CARRIER",
+    "domain": "SELV_SIGNAL",
+    "nominal_voltage": "3.3 V logic",
+    "description": "GPIO4 relay control",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "J1A.4",
+      "U1.4",
+      "R1.1"
+    ],
+    "pcb_pad_count": 2,
+    "pcb_pads": [
+      "J1A.4",
+      "R1.1"
+    ]
+  },
+  "BUTTON": {
+    "net": "BUTTON",
+    "scope": "CARRIER",
+    "domain": "SELV_SIGNAL",
+    "nominal_voltage": "3.3 V logic",
+    "description": "Button input",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "J1A.5",
+      "U1.5",
+      "R8.2",
+      "J6.1",
+      "SW1.1",
+      "TP5.1"
+    ],
+    "pcb_pad_count": 4,
+    "pcb_pads": [
+      "J1A.5",
+      "J6.1",
+      "R8.2",
+      "TP5.1"
+    ]
+  },
+  "PZEM_TX_3V3": {
+    "net": "PZEM_TX_3V3",
+    "scope": "CARRIER",
+    "domain": "SELV_UART",
+    "nominal_voltage": "3.3 V",
+    "description": "ESP32 TX to 74HCT125",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "J1A.10",
+      "U1.10",
+      "U9.2"
+    ],
+    "pcb_pad_count": 2,
+    "pcb_pads": [
+      "J1A.10",
+      "U9.2"
+    ]
+  },
+  "PZEM_RX_3V3": {
+    "net": "PZEM_RX_3V3",
+    "scope": "CARRIER",
+    "domain": "SELV_UART",
+    "nominal_voltage": "3.3 V",
+    "description": "Divider output to ESP32 RX",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "J1A.11",
+      "U1.11",
+      "R4.2",
+      "R5.1"
+    ],
+    "pcb_pad_count": 3,
+    "pcb_pads": [
+      "J1A.11",
+      "R4.2",
+      "R5.1"
+    ]
+  },
+  "DS18B20_DQ": {
+    "net": "DS18B20_DQ",
+    "scope": "CARRIER/OFFBOARD",
+    "domain": "SELV_1WIRE",
+    "nominal_voltage": "3.3 V",
+    "description": "1-Wire data",
+    "evidence": "FIRMWARE-VERIFIED",
+    "endpoints": [
+      "J1A.17",
+      "U1.17",
+      "U10.2",
+      "R9.2"
+    ]
+  },
+  "CT_P": {
+    "net": "CT_P",
+    "scope": "OFFBOARD",
+    "domain": "ISOLATED_SENSOR",
+    "nominal_voltage": "CT secondary",
+    "description": "CT positive",
+    "evidence": "DOCUMENTED-EXTERNAL",
+    "endpoints": [
+      "U2.3",
+      "CT1.1"
+    ]
+  },
+  "CT_N": {
+    "net": "CT_N",
+    "scope": "OFFBOARD",
+    "domain": "ISOLATED_SENSOR",
+    "nominal_voltage": "CT secondary",
+    "description": "CT negative",
+    "evidence": "DOCUMENTED-EXTERNAL",
+    "endpoints": [
+      "U2.4",
+      "CT1.2"
+    ]
+  },
+  "PZEM_TX_5V": {
+    "net": "PZEM_TX_5V",
+    "scope": "CARRIER",
+    "domain": "SELV_UART",
+    "nominal_voltage": "5 V",
+    "description": "PZEM TX / divider input",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "U2.7",
+      "J2.3",
+      "R4.1"
+    ],
+    "pcb_pad_count": 2,
+    "pcb_pads": [
+      "J2.3",
+      "R4.1"
+    ]
+  },
+  "PZEM_RX_5V": {
+    "net": "PZEM_RX_5V",
+    "scope": "CARRIER",
+    "domain": "SELV_UART",
+    "nominal_voltage": "5 V",
+    "description": "74HCT125 output to PZEM RX",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "U2.8",
+      "J2.2",
+      "U9.3"
+    ],
+    "pcb_pad_count": 2,
+    "pcb_pads": [
+      "J2.2",
+      "U9.3"
+    ]
+  },
+  "RELAY_GATE": {
+    "net": "RELAY_GATE",
+    "scope": "CARRIER",
+    "domain": "SELV_SIGNAL",
+    "nominal_voltage": "0-3.3 V",
+    "description": "MOSFET gate",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "R1.2",
+      "R2.1",
+      "C4.1",
+      "Q1.1",
+      "TP4.1"
+    ],
+    "pcb_pad_count": 5,
+    "pcb_pads": [
+      "C4.1",
+      "Q1.1",
+      "R1.2",
+      "R2.1",
+      "TP4.1"
+    ]
+  },
+  "RELAY_IN": {
+    "net": "RELAY_IN",
+    "scope": "CARRIER",
+    "domain": "SELV_SIGNAL",
+    "nominal_voltage": "0/5 V",
+    "description": "Relay module active-LOW input",
+    "evidence": "PCB-VERIFIED",
+    "endpoints": [
+      "Q1.3",
+      "J3.3",
+      "J3.4",
+      "K1.3",
+      "K1.4"
+    ],
+    "pcb_pad_count": 3,
+    "pcb_pads": [
+      "J3.3",
+      "J3.4",
+      "Q1.3"
+    ]
+  }
+}

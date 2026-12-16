@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-06",
+  "drawings_expected": 24,
+  "drawings_found": 24,
+  "missing": [],
+  "all_pdf_ok": true,
+  "all_svg_ok": true,
+  "results": [
+    {
+      "drawing": "E01",
+      "file": "E01_COMPLETE_SYSTEM_ELECTRICAL_SCHEMATIC.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0466,
+      "text_chars": 1654,
+      "svg_ok": true,
+      "svg_text_nodes": 98,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E03",
+      "file": "E03_PSU_BOARD_SCHEMATIC.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0348,
+      "text_chars": 1406,
+      "svg_ok": true,
+      "svg_text_nodes": 109,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E04",
+      "file": "E04_CARRIER_BOARD_SCHEMATIC.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0397,
+      "text_chars": 2148,
+      "svg_ok": true,
+      "svg_text_nodes": 222,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E05",
+      "file": "E05_AC_POWER_PATH_DIAGRAM.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0323,
+      "text_chars": 1007,
+      "svg_ok": true,
+      "svg_text_nodes": 68,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E06",
+      "file": "E06_DC_POWER_DISTRIBUTION_DIAGRAM.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0455,
+      "text_chars": 1155,
+      "svg_ok": true,
+      "svg_text_nodes": 94,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E07",
+      "file": "E07_ESP32_S3_FULL_PIN_MAPPING.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0591,
+      "text_chars": 1788,
+      "svg_ok": true,
+      "svg_text_nodes": 232,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E08",
+      "file": "E08_PZEM_MEASUREMENT_SYSTEM.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0326,
+      "text_chars": 1163,
+      "svg_ok": true,
+      "svg_text_nodes": 55,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E09",
+      "file": "E09_UART_LEVEL_INTERFACE.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0283,
+      "text_chars": 962,
+      "svg_ok": true,
+      "svg_text_nodes": 49,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E10",
+      "file": "E10_RELAY_DRIVER_CIRCUIT.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0288,
+      "text_chars": 950,
+      "svg_ok": true,
+      "svg_text_nodes": 54,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E11",
+      "file": "E11_RELAY_MODULE_AND_OUTPUT_INTERFACE.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0303,
+      "text_chars": 1062,
+      "svg_ok": true,
+      "svg_text_nodes": 49,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E12",
+      "file": "E12_INPUT_BUTTON_AND_INDICATORS.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0261,
+      "text_chars": 763,
+      "svg_ok": true,
+      "svg_text_nodes": 45,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E18",
+      "file": "E18_SIGNAL_FLOW_ENGINEERING_DIAGRAM.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0345,
+      "text_chars": 989,
+      "svg_ok": true,
+      "svg_text_nodes": 61,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E19",
+      "file": "E19_GROUND_AND_ISOLATION_DOMAIN_DIAGRAM.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0286,
+      "text_chars": 1009,
+      "svg_ok": true,
+      "svg_text_nodes": 43,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E20",
+      "file": "E20_TEST_POINT_REFERENCE_DRAWING.pdf",
+      "pages": 1,
+      "ink_ratio": 0.038,
+      "text_chars": 811,
+      "svg_ok": true,
+      "svg_text_nodes": 64,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E21",
+      "file": "E21_COMPONENT_AND_CONNECTOR_REFERENCE_INDEX.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0875,
+      "text_chars": 3170,
+      "svg_ok": true,
+      "svg_text_nodes": 309,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E22",
+      "file": "E22_ELECTRICAL_INTEGRATION_OVERVIEW.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0334,
+      "text_chars": 1003,
+      "svg_ok": true,
+      "svg_text_nodes": 56,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E23",
+      "file": "E23_UNRESOLVED_CONNECTION_REGISTER.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0466,
+      "text_chars": 1415,
+      "svg_ok": true,
+      "svg_text_nodes": 90,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E24",
+      "file": "E24_PROPOSED_MODIFICATION_DRAWING.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0422,
+      "text_chars": 1052,
+      "svg_ok": true,
+      "svg_text_nodes": 58,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E02",
+      "file": "E02_FULL_SYSTEM_POINT_TO_POINT_WIRING_DIAGRAM.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0401,
+      "text_chars": 1441,
+      "svg_ok": true,
+      "svg_text_nodes": 73,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E13",
+      "file": "E13_INTER_BOARD_CONNECTION_DIAGRAM.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0514,
+      "text_chars": 1205,
+      "svg_ok": true,
+      "svg_text_nodes": 104,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E15",
+      "file": "E15_INDIVIDUAL_CABLE_ASSEMBLY_DRAWINGS.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0339,
+      "text_chars": 1535,
+      "svg_ok": true,
+      "svg_text_nodes": 74,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E16",
+      "file": "E16_WIRE_TERMINATION_REFERENCE.pdf",
+      "pages": 1,
+      "ink_ratio": 0.048,
+      "text_chars": 1453,
+      "svg_ok": true,
+      "svg_text_nodes": 92,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E17",
+      "file": "E17_PHYSICAL_WIRING_OVERVIEW.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0356,
+      "text_chars": 1072,
+      "svg_ok": true,
+      "svg_text_nodes": 59,
+      "png_size": [
+        7016,
+        4961
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    },
+    {
+      "drawing": "E14",
+      "file": "E14_COMPLETE_CONNECTOR_PINOUT_BOOK.pdf",
+      "pages": 1,
+      "ink_ratio": 0.0659,
+      "text_chars": 2513,
+      "svg_ok": true,
+      "svg_text_nodes": 399,
+      "png_size": [
+        9934,
+        7016
+      ],
+      "png_dpi_estimate": 300.0,
+      "pdf_ok": true
+    }
+  ]
+}

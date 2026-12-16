@@ -1,0 +1,22 @@
+parameter,value,unit,source,status,note
+enclosure_length_mm,220.0,mm,parameters.yaml,DESIGN_DEFINED,User-confirmed 220 x 120 x 70 target.
+width_mm,120.0,mm,parameters.yaml,DESIGN_DEFINED,User-confirmed.
+height_mm,70.0,mm,parameters.yaml,DESIGN_DEFINED,60 body + 10 lid.
+wall_thickness_mm,2.5,mm,parameters.yaml,DESIGN_DEFINED,FDM prototype.
+pcb_outline,100 x 70 x 1.6,mm,parameters.yaml + PCB design,DESIGN_DEFINED,Carrier PCB.
+pcb_bottom_z_mm,8.0,mm,parameters.yaml,DESIGN_DEFINED,Standoff height.
+socket_body_diameter_mm,45.4,mm,COMPONENT_DIMENSION_RESEARCH.md 2.1,ESTIMATED,Round can from photo/weight; measure sample.
+socket_body_depth_mm,45.0,mm,COMPONENT_DIMENSION_RESEARCH.md 2.1,ESTIMATED,40-45 mm estimate; measure sample.
+socket_flange_mm,50 x 50,mm,User-confirmed + datasheet photo,DESIGN_DEFINED,Fixing 38 x 38.
+socket_cutout_mm,46.0 round,mm,parameters.yaml,ESTIMATED,45.6 nominal + 0.2 radial clearance.
+relay_module_size_mm,50 x 41 x 18.5,mm,COMPONENT_DIMENSION_RESEARCH.md 2.2,ESTIMATED,HW-383 class; measure sample.
+pzem_size_mm,31 x 74 x 18,mm,COMPONENT_DIMENSION_RESEARCH.md 2.3,ESTIMATED,Hole spacing ~65 x 23; measure sample.
+hlk_5m05_size_mm,38 x 23 x 18,mm,Hi-Link datasheet,DATASHEET,PSU envelope is 30 mm lumped.
+esp32_board_mm,62.7 x 25.4,mm,Espressif DXF v1.1,DATASHEET,Board outline and 22.86 mm row spacing.
+button_plunger_length_mm,56.9,mm,parameters.yaml,ENGINEERING_CALCULATION,Actuator height estimated; measure switch.
+gasket_compression_mm,0.4,mm,parameters.yaml,UNVERIFIED,Leak/IP test required.
+material,ABS/PC FR UL94 V-0 target,-,parameters.yaml,BLOCKED,Material/flame rating not selected/verified.
+insert_qty,10,pcs,parameters.yaml + BOM_FIT_VERIFICATION.md,PROVISIONAL,BOM_MECHANICAL.csv lists 4; conflict documented.
+socket_clearance_to_back_wall,0.3,mm,computed AABB,MARGINAL,Socket can y=71.8..117.2; internal rear wall y=117.5.
+relay_shelf_to_socket,0.8,mm,computed AABB,MARGINAL,Shelf y max 71.0; socket can y min 71.8.
+psu_envelope_to_relay_shelf,overlap,mm,components.py AABB,UNVERIFIED,30 mm lumped PSU envelope intersects shelf z=34..37; actual tall components not individually modelled.

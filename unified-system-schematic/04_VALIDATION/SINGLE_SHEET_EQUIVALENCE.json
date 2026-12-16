@@ -1,0 +1,25 @@
+{
+  "dataset_a": {
+    "name": "Previous 18-page native EasyEDA project (SMARTPLUG-V2-SYSTEM-EE-R5)",
+    "path": "system-electrical-documentation/06_SYSTEM_DATA/easyeda_netlist.json",
+    "components": 46,
+    "pins": 225,
+    "mapped_pins": 134,
+    "nets": 23
+  },
+  "dataset_b": {
+    "name": "Unified single-sheet native EasyEDA project (reopened copy)",
+    "path": "unified-system-schematic/03_CONNECTIVITY_DATA/easyeda_unified_netlist_reopened.json",
+    "components": 46,
+    "pins": 225,
+    "mapped_pins": 134,
+    "nets": 23
+  },
+  "endpoint_map_identical": true,
+  "net_endpoint_sets_identical": true,
+  "endpoint_diff_count": 0,
+  "endpoint_diff_sample": {},
+  "nets_only_in_previous": {},
+  "nets_only_in_unified": {},
+  "result": "PASS"
+}

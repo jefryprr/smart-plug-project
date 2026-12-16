@@ -1,0 +1,5 @@
+reportlab==5.1.0
+PyMuPDF==2.2
+lxml
+Pillow==13.0.0
+PyYAML

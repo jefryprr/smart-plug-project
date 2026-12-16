@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.0 297.0">
+<rect x="0" y="0" width="420.0" height="297.0" fill="#ffffff" />
+<rect x="8.0000" y="8.0000" width="404.0000" height="281.0000" stroke="#000000" stroke-width="0.4" fill="none" />
+<line x1="12.0000" y1="8.0000" x2="12.0000" y2="289.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<line x1="8.0000" y1="285.0000" x2="412.0000" y2="285.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<text x="15.0000" y="20.0000" font-family="Helvetica, Arial, sans-serif" font-size="4.0" fill="#000000" text-anchor="start" font-weight="bold">SMART-PLUG-V2  |  PSU REV D — ORIENTATION &amp; POLARITY</text>
+<text x="15.0000" y="26.0000" font-family="Helvetica, Arial, sans-serif" font-size="2.4" fill="#000000" text-anchor="start">Close-up views are generated from the actual footprint/pad geometry.</text>
+<text x="15.0000" y="292.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#000000" text-anchor="start" font-weight="bold">PROVISIONAL — MAINS HAZARD  |  NOT FOR FABRICATION WITHOUT ENGINEERING REVIEW</text>
+<rect x="12.0000" y="45.0000" width="94.5000" height="78.0000" stroke="#000000" stroke-width="0.25" fill="none" />
+<text x="14.0000" y="50.0000" font-family="Helvetica, Arial, sans-serif" font-size="2.4" fill="#000000" text-anchor="start" font-weight="bold">C1 — 100uF</text>
+<rect x="15.0000" y="54.0000" width="88.5000" height="58.0000" stroke="#cccccc" stroke-width="0.1" fill="#fafafa" />
+<polygon points="47.1541,79.6441 47.2702,79.0603 47.6009,78.5654 48.0958,78.2348 48.6795,78.1186 55.3914,78.1186 55.9752,78.2348 56.4701,78.5654 56.8007,79.0603 56.9168,79.6441 56.9168,86.3559 56.8007,86.9397 56.4701,87.4346 55.9752,87.7652 55.3914,87.8814 48.6795,87.8814 48.0958,87.7652 47.6009,87.4346 47.2702,86.9397 47.1541,86.3559" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="52.0355" y="81.9000" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="52.0355" cy="83.0000" r="2.4407" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polygon points="72.1476,82.5215 71.9609,81.5830 71.5947,80.6989 71.0631,79.9033 70.3864,79.2267 69.5908,78.6950 68.7067,78.3288 67.7682,78.1421 66.8113,78.1421 65.8727,78.3288 64.9887,78.6950 64.1930,79.2267 63.5164,79.9033 62.9847,80.6989 62.6186,81.5830 62.4319,82.5215 62.4319,83.4785 62.6186,84.4170 62.9847,85.3011 63.5164,86.0967 64.1930,86.7733 64.9887,87.3050 65.8727,87.6712 66.8113,87.8579 67.7682,87.8579 68.7067,87.6712 69.5908,87.3050 70.3864,86.7733 71.0631,86.0967 71.5947,85.3011 71.9609,84.4170 72.1476,83.4785 72.1476,82.5215" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="67.2897" y="81.9000" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="67.2897" cy="83.0000" r="2.4407" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polyline points="38.3052,71.7790 42.1493,71.7790" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="40.2272,69.8569 40.2272,73.7010" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="43.2248,74.6193 47.0689,74.6193" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="45.1468,72.6973 45.1468,76.5414" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="59.6626,63.2915 59.6626,102.7085" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="59.9067,63.2915 59.9067,102.7085" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="60.1507,63.2976 60.1507,102.7024" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="60.3948,63.3037 60.3948,102.6963" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="60.6389,63.3159 60.6389,102.6841" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="60.8829,63.3281 60.8829,102.6719" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="61.1270,63.3464 61.1270,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="61.1270,89.3458 61.1270,102.6536" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="61.3711,63.3647 61.3711,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="61.3711,89.3458 61.3711,102.6353" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="61.6151,63.3892 61.6151,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="61.6151,89.3458 61.6151,102.6108" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="61.8592,63.4136 61.8592,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="61.8592,89.3458 61.8592,102.5864" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="62.1033,63.4441 62.1033,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="62.1033,89.3458 62.1033,102.5559" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="62.3473,63.4746 62.3473,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="62.3473,89.3458 62.3473,102.5254" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="62.5914,63.5051 62.5914,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="62.5914,89.3458 62.5914,102.4949" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="62.8355,63.5478 62.8355,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="62.8355,89.3458 62.8355,102.4522" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="63.0795,63.5844 63.0795,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="63.0795,89.3458 63.0795,102.4156" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="63.3236,63.6332 63.3236,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="63.3236,89.3458 63.3236,102.3668" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="63.5677,63.6759 63.5677,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="63.5677,89.3458 63.5677,102.3241" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="63.8118,63.7247 63.8118,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="63.8118,89.3458 63.8118,102.2753" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="64.0558,63.7797 64.0558,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="64.0558,89.3458 64.0558,102.2203" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="64.2999,63.8407 64.2999,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="64.2999,89.3458 64.2999,102.1593" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="64.5440,63.8956 64.5440,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="64.5440,89.3458 64.5440,102.1044" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="64.7880,63.9627 64.7880,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="64.7880,89.3458 64.7880,102.0373" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="65.0321,64.0298 65.0321,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="65.0321,89.3458 65.0321,101.9702" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="65.2762,64.0969 65.2762,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="65.2762,89.3458 65.2762,101.9031" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="65.5202,64.1702 65.5202,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="65.5202,89.3458 65.5202,101.8298" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="65.7643,64.2495 65.7643,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="65.7643,89.3458 65.7643,101.7505" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="66.0084,64.3288 66.0084,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="66.0084,89.3458 66.0084,101.6712" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="66.2524,64.4081 66.2524,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="66.2524,89.3458 66.2524,101.5919" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="66.4965,64.4997 66.4965,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="66.4965,89.3458 66.4965,101.5003" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="66.7406,64.5912 66.7406,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="66.7406,89.3458 66.7406,101.4088" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="66.9846,64.6827 66.9846,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="66.9846,89.3458 66.9846,101.3173" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="67.2287,64.7803 67.2287,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="67.2287,89.3458 67.2287,101.2197" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="67.4728,64.8841 67.4728,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="67.4728,89.3458 67.4728,101.1159" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="67.7168,64.9878 67.7168,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="67.7168,89.3458 67.7168,101.0122" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="67.9609,65.0976 67.9609,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="67.9609,89.3458 67.9609,100.9024" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="68.2050,65.2136 68.2050,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="68.2050,89.3458 68.2050,100.7864" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="68.4490,65.3295 68.4490,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="68.4490,89.3458 68.4490,100.6705" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="68.6931,65.4515 68.6931,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="68.6931,89.3458 68.6931,100.5485" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="68.9372,65.5797 68.9372,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="68.9372,89.3458 68.9372,100.4203" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="69.1812,65.7078 69.1812,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="69.1812,89.3458 69.1812,100.2922" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="69.4253,65.8420 69.4253,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="69.4253,89.3458 69.4253,100.1580" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="69.6694,65.9824 69.6694,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="69.6694,89.3458 69.6694,100.0176" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="69.9134,66.1288 69.9134,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="69.9134,89.3458 69.9134,99.8712" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="70.1575,66.2753 70.1575,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="70.1575,89.3458 70.1575,99.7247" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="70.4016,66.4278 70.4016,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="70.4016,89.3458 70.4016,99.5722" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="70.6457,66.5864 70.6457,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="70.6457,89.3458 70.6457,99.4136" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="70.8897,66.7512 70.8897,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="70.8897,89.3458 70.8897,99.2488" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="71.1338,66.9159 71.1338,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="71.1338,89.3458 71.1338,99.0841" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="71.3779,67.0929 71.3779,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="71.3779,89.3458 71.3779,98.9071" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="71.6219,67.2759 71.6219,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="71.6219,89.3458 71.6219,98.7241" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="71.8660,67.4590 71.8660,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="71.8660,89.3458 71.8660,98.5410" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="72.1101,67.6481 72.1101,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="72.1101,89.3458 72.1101,98.3519" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="72.3541,67.8495 72.3541,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="72.3541,89.3458 72.3541,98.1505" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="72.5982,68.0508 72.5982,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="72.5982,89.3458 72.5982,97.9492" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="72.8423,68.2644 72.8423,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="72.8423,89.3458 72.8423,97.7356" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="73.0863,68.4841 73.0863,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="73.0863,89.3458 73.0863,97.5159" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="73.3304,68.7098 73.3304,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="73.3304,89.3458 73.3304,97.2902" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="73.5745,68.9417 73.5745,76.6542" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="73.5745,89.3458 73.5745,97.0583" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="73.8185,69.1858 73.8185,96.8142" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="74.0626,69.4359 74.0626,96.5641" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="74.3067,69.6922 74.3067,96.3078" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="74.5507,69.9607 74.5507,96.0393" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="74.7948,70.2414 74.7948,95.7586" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="75.0389,70.5281 75.0389,95.4719" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="75.2829,70.8271 75.2829,95.1729" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="75.5270,71.1444 75.5270,94.8556" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="75.7711,71.4678 75.7711,94.5322" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="76.0151,71.8095 76.0151,94.1905" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="76.2592,72.1695 76.2592,93.8305" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="76.5033,72.5417 76.5033,93.4583" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="76.7473,72.9383 76.7473,93.0617" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="76.9914,73.3532 76.9914,92.6468" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="77.2355,73.7925 77.2355,92.2075" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="77.4795,74.2624 77.4795,91.7376" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="77.7236,74.7627 77.7236,91.2373" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="77.9677,75.3058 77.9677,90.6942" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="78.2118,75.8915 78.2118,90.1085" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="78.4558,76.5444 78.4558,89.4556" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="78.6999,77.2705 78.6999,88.7295" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="78.9440,78.1125 78.9440,87.8875" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="79.1880,79.1376 79.1880,86.8624" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="79.4321,80.5471 79.4321,85.4529" stroke="#333333" stroke-width="0.15" fill="none" />
+<polygon points="78.8829,83.0000 78.5136,86.7497 77.4199,90.3553 75.6437,93.6782 73.2534,96.5908 70.3408,98.9811 67.0179,100.7573 63.4123,101.8510 59.6626,102.2203 55.9129,101.8510 52.3073,100.7573 48.9844,98.9811 46.0718,96.5908 43.6815,93.6782 41.9053,90.3553 40.8116,86.7497 40.4423,83.0000 40.8116,79.2503 41.9053,75.6447 43.6815,72.3218 46.0718,69.4092 48.9844,67.0189 52.3073,65.2427 55.9129,64.1490 59.6626,63.7797 63.4123,64.1490 67.0179,65.2427 70.3408,67.0189 73.2534,69.4092 75.6437,72.3218 77.4199,75.6447 78.5136,79.2503" stroke="#333333" stroke-width="0.15" fill="none" />
+<polygon points="79.6151,83.0000 79.2318,86.8925 78.0963,90.6355 76.2525,94.0850 73.7712,97.1086 70.7476,99.5899 67.2981,101.4337 63.5551,102.5692 59.6626,102.9525 55.7701,102.5692 52.0271,101.4337 48.5776,99.5899 45.5540,97.1086 43.0727,94.0850 41.2289,90.6355 40.0934,86.8925 39.7101,83.0000 40.0934,79.1075 41.2289,75.3645 43.0727,71.9150 45.5540,68.8914 48.5776,66.4101 52.0271,64.5663 55.7701,63.4308 59.6626,63.0475 63.5551,63.4308 67.2981,64.5663 70.7476,66.4101 73.7712,68.8914 76.2525,71.9150 78.0963,75.3645 79.2318,79.1075" stroke="#333333" stroke-width="0.15" fill="none" />
+<circle cx="52.0355" cy="83.0000" r="1.0000" stroke="#000000" stroke-width="0.2" fill="#000000" />
+<text x="53.2355" y="81.8000" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000000" text-anchor="start" font-weight="bold">PIN 1</text>
+<text x="14.0000" y="117.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.5" fill="#000000" text-anchor="start">Electrolytic: positive pad is the +5V pad. Verify body stripe against pad 1 before soldering.</text>
+<rect x="112.5000" y="45.0000" width="94.5000" height="78.0000" stroke="#000000" stroke-width="0.25" fill="none" />
+<text x="114.5000" y="50.0000" font-family="Helvetica, Arial, sans-serif" font-size="2.4" fill="#000000" text-anchor="start" font-weight="bold">D1 — SMBJ5.0A</text>
+<rect x="115.5000" y="54.0000" width="88.5000" height="58.0000" stroke="#cccccc" stroke-width="0.1" fill="#fafafa" />
+<polygon points="131.9050,75.5802 132.0619,74.7914 132.5086,74.1228 133.1773,73.6760 133.9660,73.5191 150.4546,73.5191 151.2433,73.6760 151.9120,74.1228 152.3588,74.7914 152.5156,75.5802 152.5156,90.4198 152.3588,91.2086 151.9120,91.8772 151.2433,92.3240 150.4546,92.4809 133.9660,92.4809 133.1773,92.3240 132.5086,91.8772 132.0619,91.2086 131.9050,90.4198" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="142.2103" y="81.9000" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<polygon points="167.3553,75.5802 167.5122,74.7914 167.9590,74.1228 168.6277,73.6760 169.4164,73.5191 185.9050,73.5191 186.6937,73.6760 187.3624,74.1228 187.8091,74.7914 187.9660,75.5802 187.9660,90.4198 187.8091,91.2086 187.3624,91.8772 186.6937,92.3240 185.9050,92.4809 169.4164,92.4809 168.6277,92.3240 167.9590,91.8772 167.5122,91.2086 167.3553,90.4198" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="177.6607" y="81.9000" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<polyline points="129.7615,65.2748 129.7615,100.7252" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="129.7615,65.2748 177.6607,65.2748" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="129.7615,100.7252 177.6607,100.7252" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="140.9737,99.4885 140.9737,66.5115" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="154.5813,76.4122 154.5813,89.6047" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="154.5813,83.0084 147.1475,83.0084" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="154.5813,83.0084 164.0674,76.4122" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="154.5813,83.0084 164.0674,89.1858" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="164.0674,83.0084 172.2970,83.0084" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="164.0674,89.1858 164.0674,76.4122" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="178.8973,66.5115 140.9737,66.5115" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="178.8973,66.5115 178.8973,99.4885" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="178.8973,99.4885 140.9737,99.4885" stroke="#333333" stroke-width="0.15" fill="none" />
+<circle cx="142.2103" cy="83.0000" r="1.0000" stroke="#000000" stroke-width="0.2" fill="#000000" />
+<text x="143.4103" y="81.8000" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000000" text-anchor="start" font-weight="bold">PIN 1</text>
+<text x="114.5000" y="117.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.5" fill="#000000" text-anchor="start">HOLD: SMBJ5.0A TVS. Pad 1 is +5V (cathode); verify marking and schematic before soldering.</text>
+<rect x="213.0000" y="45.0000" width="94.5000" height="78.0000" stroke="#000000" stroke-width="0.25" fill="none" />
+<text x="215.0000" y="50.0000" font-family="Helvetica, Arial, sans-serif" font-size="2.4" fill="#000000" text-anchor="start" font-weight="bold">F1 — BLX-A 5x20 6.3A</text>
+<rect x="216.0000" y="54.0000" width="88.5000" height="58.0000" stroke="#cccccc" stroke-width="0.1" fill="#fafafa" />
+<polygon points="262.9314,105.0304 262.8653,104.6135 262.7349,104.2121 262.5433,103.8360 262.2952,103.4946 261.9968,103.1961 261.6553,102.9481 261.2793,102.7565 260.8779,102.6260 260.4610,102.5600 260.0390,102.5600 259.6221,102.6260 259.2207,102.7565 258.8447,102.9481 258.5032,103.1961 258.2048,103.4946 257.9567,103.8360 257.7651,104.2121 257.6347,104.6135 257.5686,105.0304 257.5686,105.4524 257.6347,105.8693 257.7651,106.2707 257.9567,106.6467 258.2048,106.9882 258.5032,107.2866 258.8447,107.5347 259.2207,107.7263 259.6221,107.8567 260.0390,107.9227 260.4610,107.9227 260.8779,107.8567 261.2793,107.7263 261.6553,107.5347 261.9968,107.2866 262.2952,106.9882 262.5433,106.6467 262.7349,106.2707 262.8653,105.8693 262.9314,105.4524 262.9314,105.0304" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="260.2500" y="104.1414" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="260.2500" cy="105.2414" r="1.6552" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polygon points="262.9314,60.5476 262.8653,60.1307 262.7349,59.7293 262.5433,59.3533 262.2952,59.0118 261.9968,58.7134 261.6553,58.4653 261.2793,58.2737 260.8779,58.1433 260.4610,58.0773 260.0390,58.0773 259.6221,58.1433 259.2207,58.2737 258.8447,58.4653 258.5032,58.7134 258.2048,59.0118 257.9567,59.3533 257.7651,59.7293 257.6347,60.1307 257.5686,60.5476 257.5686,60.9696 257.6347,61.3865 257.7651,61.7879 257.9567,62.1640 258.2048,62.5054 258.5032,62.8039 258.8447,63.0519 259.2207,63.2435 259.6221,63.3740 260.0390,63.4400 260.4610,63.4400 260.8779,63.3740 261.2793,63.2435 261.6553,63.0519 261.9968,62.8039 262.2952,62.5054 262.5433,62.1640 262.7349,61.7879 262.8653,61.3865 262.9314,60.9696 262.9314,60.5476" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="260.2500" y="59.6586" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="260.2500" cy="60.7586" r="1.6552" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polyline points="250.4224,60.2414 270.0776,60.2414" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="250.4224,60.2414 270.0776,60.2414" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="250.4224,105.7586 250.4224,60.2414" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="250.4224,105.7586 250.4224,60.2414" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="270.0776,60.2414 270.0776,105.7586" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="270.0776,60.2414 270.0776,105.7586" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="270.0776,105.7586 250.4224,105.7586" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="270.0776,105.7586 250.4224,105.7586" stroke="#333333" stroke-width="0.15" fill="none" />
+<circle cx="260.2500" cy="105.2414" r="1.0000" stroke="#000000" stroke-width="0.2" fill="#000000" />
+<text x="261.4500" y="104.0414" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000000" text-anchor="start" font-weight="bold">PIN 1</text>
+<text x="215.0000" y="117.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.5" fill="#000000" text-anchor="start">BLX-A fuse holder: orientation is mechanical; fuse is a separate part. Verify holder pin spacing.</text>
+<rect x="313.5000" y="45.0000" width="94.5000" height="78.0000" stroke="#000000" stroke-width="0.25" fill="none" />
+<text x="315.5000" y="50.0000" font-family="Helvetica, Arial, sans-serif" font-size="2.4" fill="#000000" text-anchor="start" font-weight="bold">MOV1 — 10D271K</text>
+<rect x="316.5000" y="54.0000" width="88.5000" height="58.0000" stroke="#cccccc" stroke-width="0.1" fill="#fafafa" />
+<polygon points="344.1733,76.0994 343.9734,75.0944 343.5813,74.1478 343.0120,73.2958 342.2875,72.5713 341.4355,72.0021 340.4889,71.6099 339.4840,71.4100 338.4593,71.4100 337.4544,71.6099 336.5078,72.0021 335.6558,72.5713 334.9313,73.2958 334.3620,74.1478 333.9699,75.0944 333.7700,76.0994 333.7700,77.1240 333.9699,78.1289 334.3620,79.0756 334.9313,79.9275 335.6558,80.6521 336.5078,81.2213 337.4544,81.6134 338.4593,81.8133 339.4840,81.8133 340.4889,81.6134 341.4355,81.2213 342.2875,80.6521 343.0120,79.9275 343.5813,79.0756 343.9734,78.1289 344.1733,77.1240 344.1733,76.0994" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="338.9716" y="75.5117" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="338.9716" cy="76.6117" r="2.3230" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polygon points="387.7300,88.8760 387.5301,87.8711 387.1380,86.9244 386.5687,86.0725 385.8442,85.3479 384.9922,84.7787 384.0456,84.3866 383.0407,84.1867 382.0160,84.1867 381.0111,84.3866 380.0645,84.7787 379.2125,85.3479 378.4880,86.0725 377.9187,86.9244 377.5266,87.8711 377.3267,88.8760 377.3267,89.9006 377.5266,90.9056 377.9187,91.8522 378.4880,92.7042 379.2125,93.4287 380.0645,93.9979 381.0111,94.3901 382.0160,94.5900 383.0407,94.5900 384.0456,94.3901 384.9922,93.9979 385.8442,93.4287 386.5687,92.7042 387.1380,91.8522 387.5301,90.9056 387.7300,89.9006 387.7300,88.8760" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="382.5284" y="88.2883" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="382.5284" cy="89.3883" r="2.3230" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polyline points="325.9046,68.4811 325.9046,97.5189" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="325.9046,68.4811 325.9046,97.5189" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="325.9046,68.4811 395.5954,68.4811" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="325.9046,68.4811 395.5954,68.4811" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="325.9046,97.5189 395.5954,97.5189" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="325.9046,97.5189 395.5954,97.5189" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="395.5954,68.4811 395.5954,97.5189" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="395.5954,68.4811 395.5954,97.5189" stroke="#333333" stroke-width="0.15" fill="none" />
+<circle cx="338.9716" cy="76.6117" r="1.0000" stroke="#000000" stroke-width="0.2" fill="#000000" />
+<text x="340.1716" y="75.4117" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000000" text-anchor="start" font-weight="bold">PIN 1</text>
+<text x="315.5000" y="117.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.5" fill="#000000" text-anchor="start">MOV 10D271K: not polarized. Verify disc diameter, lead pitch, and rating.</text>
+<rect x="12.0000" y="129.0000" width="94.5000" height="78.0000" stroke="#000000" stroke-width="0.25" fill="none" />
+<text x="14.0000" y="134.0000" font-family="Helvetica, Arial, sans-serif" font-size="2.4" fill="#000000" text-anchor="start" font-weight="bold">TF1 — TCO 96C 10A</text>
+<rect x="15.0000" y="138.0000" width="88.5000" height="58.0000" stroke="#cccccc" stroke-width="0.1" fill="#fafafa" />
+<polygon points="63.4586,182.8506 63.2968,182.0375 62.9796,181.2716 62.5190,180.5823 61.9328,179.9961 61.2435,179.5355 60.4776,179.2182 59.6645,179.0565 58.8355,179.0565 58.0224,179.2182 57.2565,179.5355 56.5672,179.9961 55.9810,180.5823 55.5204,181.2716 55.2032,182.0375 55.0414,182.8506 55.0414,183.6796 55.2032,184.4926 55.5204,185.2586 55.9810,185.9479 56.5672,186.5341 57.2565,186.9946 58.0224,187.3119 58.8355,187.4736 59.6645,187.4736 60.4776,187.3119 61.2435,186.9946 61.9328,186.5341 62.5190,185.9479 62.9796,185.2586 63.2968,184.4926 63.4586,183.6796 63.4586,182.8506" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="59.2500" y="182.1651" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="59.2500" cy="183.2651" r="2.2771" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polygon points="63.4586,150.3204 63.2968,149.5074 62.9796,148.7414 62.5190,148.0521 61.9328,147.4659 61.2435,147.0054 60.4776,146.6881 59.6645,146.5264 58.8355,146.5264 58.0224,146.6881 57.2565,147.0054 56.5672,147.4659 55.9810,148.0521 55.5204,148.7414 55.2032,149.5074 55.0414,150.3204 55.0414,151.1494 55.2032,151.9625 55.5204,152.7284 55.9810,153.4177 56.5672,154.0039 57.2565,154.4645 58.0224,154.7818 58.8355,154.9435 59.6645,154.9435 60.4776,154.7818 61.2435,154.4645 61.9328,154.0039 62.5190,153.4177 62.9796,152.7284 63.2968,151.9625 63.4586,151.1494 63.4586,150.3204" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="59.2500" y="149.6349" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="59.2500" cy="150.7349" r="2.2771" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polyline points="26.7199,150.7349 91.7801,150.7349" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="26.7199,183.2651 26.7199,150.7349" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="91.7801,150.7349 91.7801,183.2651" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="91.7801,183.2651 26.7199,183.2651" stroke="#333333" stroke-width="0.15" fill="none" />
+<circle cx="59.2500" cy="183.2651" r="1.0000" stroke="#000000" stroke-width="0.2" fill="#000000" />
+<text x="60.4500" y="182.0651" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000000" text-anchor="start" font-weight="bold">PIN 1</text>
+<text x="14.0000" y="201.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.5" fill="#000000" text-anchor="start">Thermal cutoff: not polarized. Verify 96 C marking and lead pitch; do not overheat during soldering.</text>
+<rect x="112.5000" y="129.0000" width="94.5000" height="78.0000" stroke="#000000" stroke-width="0.25" fill="none" />
+<text x="114.5000" y="134.0000" font-family="Helvetica, Arial, sans-serif" font-size="2.4" fill="#000000" text-anchor="start" font-weight="bold">PS1 — HLK-5M05</text>
+<rect x="115.5000" y="138.0000" width="88.5000" height="58.0000" stroke="#cccccc" stroke-width="0.1" fill="#fafafa" />
+<polygon points="196.8324,160.5442 196.7527,160.1435 196.5964,159.7661 196.3695,159.4265 196.0806,159.1376 195.7410,158.9107 195.3635,158.7543 194.9629,158.6746 194.5544,158.6746 194.1537,158.7543 193.7763,158.9107 193.4367,159.1376 193.1478,159.4265 192.9208,159.7661 192.7645,160.1435 192.6848,160.5442 192.6848,160.9527 192.7645,161.3534 192.9208,161.7308 193.1478,162.0704 193.4367,162.3593 193.7763,162.5862 194.1537,162.7426 194.5544,162.8223 194.9629,162.8223 195.3635,162.7426 195.7410,162.5862 196.0806,162.3593 196.3695,162.0704 196.5964,161.7308 196.7527,161.3534 196.8324,160.9527 196.8324,160.5442" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="194.7586" y="159.6485" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="194.7586" cy="160.7485" r="1.0419" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polygon points="196.8324,173.0473 196.7527,172.6466 196.5964,172.2692 196.3695,171.9296 196.0806,171.6407 195.7410,171.4138 195.3635,171.2574 194.9629,171.1777 194.5544,171.1777 194.1537,171.2574 193.7763,171.4138 193.4367,171.6407 193.1478,171.9296 192.9208,172.2692 192.7645,172.6466 192.6848,173.0473 192.6848,173.4558 192.7645,173.8565 192.9208,174.2339 193.1478,174.5735 193.4367,174.8624 193.7763,175.0893 194.1537,175.2457 194.5544,175.3254 194.9629,175.3254 195.3635,175.2457 195.7410,175.0893 196.0806,174.8624 196.3695,174.5735 196.5964,174.2339 196.7527,173.8565 196.8324,173.4558 196.8324,173.0473" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="194.7586" y="172.1515" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="194.7586" cy="173.2515" r="1.0419" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polygon points="126.8152,148.0411 126.7355,147.6405 126.5792,147.2631 126.3522,146.9234 126.0633,146.6345 125.7237,146.4076 125.3463,146.2513 124.9456,146.1716 124.5371,146.1716 124.1365,146.2513 123.7590,146.4076 123.4194,146.6345 123.1305,146.9234 122.9036,147.2631 122.7473,147.6405 122.6676,148.0411 122.6676,148.4496 122.7473,148.8503 122.9036,149.2277 123.1305,149.5674 123.4194,149.8562 123.7590,150.0832 124.1365,150.2395 124.5371,150.3192 124.9456,150.3192 125.3463,150.2395 125.7237,150.0832 126.0633,149.8562 126.3522,149.5674 126.5792,149.2277 126.7355,148.8503 126.8152,148.4496 126.8152,148.0411" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="124.7414" y="147.1454" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="124.7414" cy="148.2454" r="1.0419" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polygon points="126.8152,185.5504 126.7355,185.1497 126.5792,184.7723 126.3522,184.4326 126.0633,184.1438 125.7237,183.9168 125.3463,183.7605 124.9456,183.6808 124.5371,183.6808 124.1365,183.7605 123.7590,183.9168 123.4194,184.1438 123.1305,184.4326 122.9036,184.7723 122.7473,185.1497 122.6676,185.5504 122.6676,185.9589 122.7473,186.3595 122.9036,186.7369 123.1305,187.0766 123.4194,187.3655 123.7590,187.5924 124.1365,187.7487 124.5371,187.8284 124.9456,187.8284 125.3463,187.7487 125.7237,187.5924 126.0633,187.3655 126.3522,187.0766 126.5792,186.7369 126.7355,186.3595 126.8152,185.9589 126.8152,185.5504" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="124.7414" y="184.6546" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="124.7414" cy="185.7546" r="1.0419" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polyline points="120.1569,143.0358 199.3431,143.0358" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="120.1569,190.9642 120.1569,143.0358" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="199.3431,143.0358 199.3431,190.9642" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="199.3431,190.9642 120.1569,190.9642" stroke="#333333" stroke-width="0.15" fill="none" />
+<circle cx="194.7586" cy="160.7485" r="1.0000" stroke="#000000" stroke-width="0.2" fill="#000000" />
+<text x="195.9586" y="159.5485" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000000" text-anchor="start" font-weight="bold">PIN 1</text>
+<text x="114.5000" y="201.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.5" fill="#000000" text-anchor="start">HLK-5M05: HOLD. Verify AC/DC pin identities against the official datasheet before insertion.</text>
+<rect x="213.0000" y="129.0000" width="94.5000" height="78.0000" stroke="#000000" stroke-width="0.25" fill="none" />
+<text x="215.0000" y="134.0000" font-family="Helvetica, Arial, sans-serif" font-size="2.4" fill="#000000" text-anchor="start" font-weight="bold">TB1 — KF129-2P 25A IN</text>
+<rect x="216.0000" y="138.0000" width="88.5000" height="58.0000" stroke="#cccccc" stroke-width="0.1" fill="#fafafa" />
+<polygon points="244.4306,163.3897 244.5089,162.9961 244.7318,162.6624 245.0655,162.4394 245.4591,162.3611 254.0991,162.3611 254.4928,162.4394 254.8265,162.6624 255.0494,162.9961 255.1277,163.3897 255.1277,172.0297 255.0494,172.4233 254.8265,172.7570 254.4928,172.9800 254.0991,173.0583 245.4591,173.0583 245.0655,172.9800 244.7318,172.7570 244.5089,172.4233 244.4306,172.0297" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="249.7791" y="166.6097" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="249.7791" cy="167.7097" r="2.6743" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polygon points="276.0118,167.2901 275.8805,166.4611 275.6211,165.6629 275.2401,164.9151 274.7468,164.2361 274.1533,163.6426 273.4743,163.1493 272.7265,162.7683 271.9283,162.5089 271.0994,162.3776 270.2601,162.3776 269.4311,162.5089 268.6329,162.7683 267.8851,163.1493 267.2061,163.6426 266.6126,164.2361 266.1193,164.9151 265.7383,165.6629 265.4789,166.4611 265.3476,167.2901 265.3476,168.1294 265.4789,168.9583 265.7383,169.7565 266.1193,170.5043 266.6126,171.1833 267.2061,171.7768 267.8851,172.2701 268.6329,172.6511 269.4311,172.9105 270.2601,173.0418 271.0994,173.0418 271.9283,172.9105 272.7265,172.6511 273.4743,172.2701 274.1533,171.7768 274.7468,171.1833 275.2401,170.5043 275.6211,169.7565 275.8805,168.9583 276.0118,168.1294 276.0118,167.2901" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="270.6797" y="166.6097" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="270.6797" cy="167.7097" r="2.6743" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polyline points="238.8351,145.8217 281.6237,145.8217" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="238.8351,158.2469 281.6237,158.2469" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="238.8351,178.4069 281.6237,178.4069" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="238.8351,184.5783 281.6237,184.5783" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="238.8351,187.1291 238.8351,145.8217" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="239.3289,146.3154 281.1300,146.3154" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="239.3289,158.2469 281.1300,158.2469" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="239.3289,178.4069 281.1300,178.4069" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="239.3289,184.5783 239.3289,146.3154" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="239.3289,184.5783 281.1300,184.5783" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="241.3860,186.6354 239.3289,184.5783" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="248.5449,187.1291 238.8351,187.1291" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="253.7083,163.0277 245.0971,171.6389" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="254.4612,163.7806 245.8500,172.3918" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="274.6089,163.0277 265.9977,171.6389" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="275.3618,163.7806 266.7506,172.3918" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="281.1300,146.3154 281.1300,186.6354" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="281.1300,186.6354 241.3860,186.6354" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="281.6237,145.8217 281.6237,187.1291" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="281.6237,187.1291 251.0134,187.1291" stroke="#333333" stroke-width="0.15" fill="none" />
+<polygon points="255.9506,167.7097 255.8320,168.9137 255.4808,170.0714 254.9105,171.1384 254.1430,172.0736 253.2078,172.8411 252.1408,173.4114 250.9831,173.7626 249.7791,173.8811 248.5752,173.7626 247.4174,173.4114 246.3505,172.8411 245.4153,172.0736 244.6478,171.1384 244.0775,170.0714 243.7263,168.9137 243.6077,167.7097 243.7263,166.5057 244.0775,165.3480 244.6478,164.2811 245.4153,163.3459 246.3505,162.5784 247.4174,162.0081 248.5752,161.6569 249.7791,161.5383 250.9831,161.6569 252.1408,162.0081 253.2078,162.5784 254.1430,163.3459 254.9105,164.2811 255.4808,165.3480 255.8320,166.5057" stroke="#333333" stroke-width="0.15" fill="none" />
+<polygon points="276.8511,167.7097 276.7326,168.9137 276.3814,170.0714 275.8111,171.1384 275.0436,172.0736 274.1084,172.8411 273.0414,173.4114 271.8837,173.7626 270.6797,173.8811 269.4757,173.7626 268.3180,173.4114 267.2511,172.8411 266.3159,172.0736 265.5484,171.1384 264.9781,170.0714 264.6269,168.9137 264.5083,167.7097 264.6269,166.5057 264.9781,165.3480 265.5484,164.2811 266.3159,163.3459 267.2511,162.5784 268.3180,162.0081 269.4757,161.6569 270.6797,161.5383 271.8837,161.6569 273.0414,162.0081 274.1084,162.5784 275.0436,163.3459 275.8111,164.2811 276.3814,165.3480 276.7326,166.5057" stroke="#333333" stroke-width="0.15" fill="none" />
+<polygon points="249.7791,187.1291 251.5894,189.6389 247.9689,189.6389" stroke="#333333" stroke-width="0.15" fill="none" />
+<circle cx="249.7791" cy="167.7097" r="1.0000" stroke="#000000" stroke-width="0.2" fill="#000000" />
+<text x="250.9791" y="166.5097" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000000" text-anchor="start" font-weight="bold">PIN 1</text>
+<text x="215.0000" y="201.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.5" fill="#000000" text-anchor="start">Terminal block: pin 1 = N, pin 2 = L per board net. Verify wire polarity and rating.</text>
+<rect x="313.5000" y="129.0000" width="94.5000" height="78.0000" stroke="#000000" stroke-width="0.25" fill="none" />
+<text x="315.5000" y="134.0000" font-family="Helvetica, Arial, sans-serif" font-size="2.4" fill="#000000" text-anchor="start" font-weight="bold">J5 — OUT1 CARRIER</text>
+<rect x="316.5000" y="138.0000" width="88.5000" height="58.0000" stroke="#cccccc" stroke-width="0.1" fill="#fafafa" />
+<polygon points="347.8636,159.1761 347.9804,158.5891 348.3130,158.0914 348.8107,157.7588 349.3977,157.6420 356.7614,157.6420 357.3484,157.7588 357.8461,158.0914 358.1787,158.5891 358.2955,159.1761 358.2955,168.3807 358.1787,168.9678 357.8461,169.4654 357.3484,169.7980 356.7614,169.9148 349.3977,169.9148 348.8107,169.7980 348.3130,169.4654 347.9804,168.9678 347.8636,168.3807" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="353.0795" y="162.6784" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="353.0795" cy="163.7784" r="3.0682" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polygon points="373.6112,165.2101 373.4118,166.2130 373.0205,167.1576 372.4524,168.0078 371.7294,168.7308 370.8792,169.2989 369.9346,169.6902 368.9317,169.8897 367.9092,169.8897 366.9064,169.6902 365.9617,169.2989 365.1115,168.7308 364.3885,168.0078 363.8204,167.1576 363.4291,166.2130 363.2297,165.2101 363.2045,164.6989 363.2045,162.8580 363.2297,162.3467 363.4291,161.3439 363.8204,160.3992 364.3885,159.5490 365.1115,158.8260 365.9617,158.2579 366.9064,157.8666 367.9092,157.6672 368.9317,157.6672 369.9346,157.8666 370.8792,158.2579 371.7294,158.8260 372.4524,159.5490 373.0205,160.3992 373.4118,161.3439 373.6112,162.3467 373.6364,162.8580 373.6364,164.6989" stroke="#555555" stroke-width="0.15" fill="#e6e6e6" />
+<text x="368.4205" y="162.6784" font-family="Helvetica, Arial, sans-serif" font-size="1.3" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="368.4205" cy="163.7784" r="3.0682" stroke="#000000" stroke-width="0.1" fill="#ffffff" />
+<polyline points="335.5909,146.9034 335.5909,154.5739" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="337.4318,162.5511 342.0341,162.5511" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="342.0341,162.5511 342.0341,180.6534" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="342.0341,180.6534 360.7500,180.6534" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="343.2614,146.9034 335.5909,146.9034" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="349.2443,149.3580 353.0795,155.4943" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="353.0795,155.4943 356.9148,149.3580" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="379.4659,162.5511 379.4659,180.6534" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="379.4659,180.6534 360.7500,180.6534" stroke="#333333" stroke-width="0.15" fill="none" />
+<polyline points="384.0682,162.5511 379.4659,162.5511" stroke="#333333" stroke-width="0.15" fill="none" />
+<polygon points="337.0023,148.3148 384.4977,148.3148 384.4977,185.6852 337.0023,185.6852" stroke="#333333" stroke-width="0.15" fill="none" />
+<polygon points="337.0636,148.3761 348.8455,148.3761 348.8455,153.7148 337.0636,153.7148" stroke="#333333" stroke-width="0.15" fill="none" />
+<polygon points="337.7386,149.0511 383.7614,149.0511 383.7614,184.9489 337.7386,184.9489" stroke="#333333" stroke-width="0.15" fill="none" />
+<polygon points="357.3136,148.3761 364.1864,148.3761 364.1864,153.7148 357.3136,153.7148" stroke="#333333" stroke-width="0.15" fill="none" />
+<polygon points="372.6545,148.3761 384.4364,148.3761 384.4364,153.7148 372.6545,153.7148" stroke="#333333" stroke-width="0.15" fill="none" />
+<circle cx="353.0795" cy="163.7784" r="1.0000" stroke="#000000" stroke-width="0.2" fill="#000000" />
+<text x="354.2795" y="162.5784" font-family="Helvetica, Arial, sans-serif" font-size="1.4" fill="#000000" text-anchor="start" font-weight="bold">PIN 1</text>
+<text x="315.5000" y="201.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.5" fill="#000000" text-anchor="start">JST-XH 2-pin: pin 1 = +5V, pin 2 = GND. Verify keying.</text>
+<rect x="280.0000" y="260.0000" width="125.0000" height="27.0000" stroke="#000000" stroke-width="0.35" fill="none" />
+<line x1="300.0000" y1="260.0000" x2="300.0000" y2="263.8571" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="260.0000" x2="355.0000" y2="263.8571" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="262.5071" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">PROJECT</text>
+<text x="301.2500" y="262.5071" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">SMART-PLUG-V2</text>
+<text x="356.2500" y="262.5071" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">BOARD</text>
+<text x="373.7500" y="262.5071" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">SMART-PLUG-V2 PSU 50x65</text>
+<line x1="280.0000" y1="263.8571" x2="405.0000" y2="263.8571" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="263.8571" x2="300.0000" y2="267.7143" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="263.8571" x2="355.0000" y2="267.7143" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="266.3643" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">DRAWING</text>
+<text x="301.2500" y="266.3643" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">ORIENTATION &amp; POLARITY</text>
+<text x="356.2500" y="266.3643" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">DWG NO.</text>
+<text x="373.7500" y="266.3643" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">PSU-05</text>
+<line x1="280.0000" y1="267.7143" x2="405.0000" y2="267.7143" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="267.7143" x2="300.0000" y2="271.5714" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="267.7143" x2="355.0000" y2="271.5714" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="270.2214" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">PCB REV</text>
+<text x="301.2500" y="270.2214" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">REV_D_CORE_ONLY</text>
+<text x="356.2500" y="270.2214" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">DOC REV</text>
+<text x="373.7500" y="270.2214" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">A</text>
+<line x1="280.0000" y1="271.5714" x2="405.0000" y2="271.5714" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="271.5714" x2="300.0000" y2="275.4286" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="271.5714" x2="355.0000" y2="275.4286" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="274.0786" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">DATE</text>
+<text x="301.2500" y="274.0786" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">2026-12-04</text>
+<text x="356.2500" y="274.0786" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SCALE</text>
+<text x="373.7500" y="274.0786" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">DETAIL</text>
+<line x1="280.0000" y1="275.4286" x2="405.0000" y2="275.4286" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="275.4286" x2="300.0000" y2="279.2857" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="275.4286" x2="355.0000" y2="279.2857" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="277.9357" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SHEET</text>
+<text x="301.2500" y="277.9357" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">1 / 1</text>
+<text x="356.2500" y="277.9357" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SIZE</text>
+<text x="373.7500" y="277.9357" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">A3</text>
+<line x1="280.0000" y1="279.2857" x2="405.0000" y2="279.2857" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="279.2857" x2="300.0000" y2="283.1429" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="279.2857" x2="355.0000" y2="283.1429" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="281.7929" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SOURCE</text>
+<text x="301.2500" y="281.7929" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">hardware/kicad/psu_rev_d.kicad_pcb</text>
+<text x="356.2500" y="281.7929" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SHA-256</text>
+<text x="373.7500" y="281.7929" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">b02657feeb968879…</text>
+<line x1="280.0000" y1="283.1429" x2="405.0000" y2="283.1429" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="283.1429" x2="300.0000" y2="287.0000" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="283.1429" x2="355.0000" y2="287.0000" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="285.6500" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">STATUS</text>
+<text x="301.2500" y="285.6500" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">PROVISIONAL — MAINS HAZARD</text>
+<text x="356.2500" y="285.6500" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">UNIT</text>
+<text x="373.7500" y="285.6500" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">mm</text>
+<text x="15.0000" y="287.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#000000" text-anchor="start" font-weight="bold">HOLD / VERIFY notes are not assembly approval. Do not solder a component whose polarity is unverified.</text>
+</svg>

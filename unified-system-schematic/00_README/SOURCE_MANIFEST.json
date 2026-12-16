@@ -1,0 +1,111 @@
+{
+  "generated_utc": "2026-12-06T03:53:57.934962+00:00",
+  "root": "C:\\Users\\JEFRY PRATAMA\\Zed\\SMART-PLUG-V2",
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "id": "carrier_pcb",
+      "path": "hardware/kicad/smartplug.kicad_pcb",
+      "role": "Carrier PCB source, do not modify",
+      "exists": true,
+      "size": 241306,
+      "sha256": "baeef30f1bf0ff1bb7ddfb49a8c64d37312be24931f3f63243361bbc8676befe"
+    },
+    {
+      "id": "psu_pcb",
+      "path": "hardware/kicad/psu_rev_d.kicad_pcb",
+      "role": "PSU PCB source, do not modify",
+      "exists": true,
+      "size": 109785,
+      "sha256": "b02657feeb968879c1f470fd06be188e7b6bb1a174d19f154d1c0badc5f91f4e"
+    },
+    {
+      "id": "main_harness",
+      "path": "hardware/wiring/main_harness.yaml",
+      "role": "Main harness source",
+      "exists": true,
+      "size": 2731,
+      "sha256": "8e4ac92042dd2ab839cd61eaa7eb8fe51bf13c0402ac0e9f3cc6fa9267fc6075"
+    },
+    {
+      "id": "metering_harness",
+      "path": "hardware/wiring/metering_harness.yaml",
+      "role": "Metering harness source",
+      "exists": true,
+      "size": 1737,
+      "sha256": "d88c4fdb40877526b793a9ac00cba6eb0201544cd6ea250235c73b6794c28d7c"
+    },
+    {
+      "id": "previous_project",
+      "path": "system-electrical-documentation/01_EASYEDA_NATIVE_PROJECT/SMARTPLUG-V2-SYSTEM-EE-R5.eprj3/SMARTPLUG-V2-SYSTEM-EE-R5.eprj3",
+      "role": "Preserved 18-page native project index",
+      "exists": true,
+      "size": 7224,
+      "sha256": "9457e94e2bd081b365f975c04a31b8197fb4660adacfb2e7544dbf060ec75858"
+    },
+    {
+      "id": "previous_master_book",
+      "path": "system-electrical-documentation/MASTER_ELECTRICAL_ENGINEERING_BOOK.pdf",
+      "role": "Preserved 30-page engineering book",
+      "exists": true,
+      "size": 122630,
+      "sha256": "8677748135c3d8dff1b8b9e6369154a493b6e181103ae2831bc80652a051ceb9"
+    },
+    {
+      "id": "previous_validation",
+      "path": "system-electrical-documentation/09_VALIDATION/VALIDATION_REPORT.md",
+      "role": "Preserved previous validation report",
+      "exists": true,
+      "size": 2296,
+      "sha256": "87a42f2d155b1f5b1a7529e41bfa03814ced810787b0884690d74c9ab520be65"
+    },
+    {
+      "id": "unified_pdf",
+      "path": "unified-system-schematic/01_MASTER_DRAWING/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.pdf",
+      "role": "Unified master drawing PDF",
+      "exists": true,
+      "size": 206311,
+      "sha256": "ec07886093f3d18973a7e2bb6798a9282dba1b1351425fb9ef4e8eaa7b969949"
+    },
+    {
+      "id": "unified_svg",
+      "path": "unified-system-schematic/01_MASTER_DRAWING/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.svg",
+      "role": "Unified master drawing SVG",
+      "exists": true,
+      "size": 406386,
+      "sha256": "2ccd7173e570c89041c64f02cc4038f6cbb06ae25292c5354d79c149a89e6578"
+    },
+    {
+      "id": "unified_png",
+      "path": "unified-system-schematic/01_MASTER_DRAWING/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.png",
+      "role": "Unified master drawing PNG 300 DPI",
+      "exists": true,
+      "size": 5715148,
+      "sha256": "53e2d144eabfad0ab8e299c1bde4c6b6fa590f533a336f4af16b421e3b295e79"
+    },
+    {
+      "id": "unified_project",
+      "path": "unified-system-schematic/02_EASYEDA_NATIVE/PROJECT/SMART_PLUG_UNIFIED_SINGLE_SHEET/SMART-PLUG-UNIFIED-SINGLE-SHEET.eprj3",
+      "role": "Unified native project index",
+      "exists": true,
+      "size": 2503,
+      "sha256": "d5f386190487632f7ed0c2c0be8122faea962484e154464639677331f26f1933"
+    },
+    {
+      "id": "unified_sheet",
+      "path": "unified-system-schematic/02_EASYEDA_NATIVE/PROJECT/SMART_PLUG_UNIFIED_SINGLE_SHEET/sch/UNIFIED/SHEET_1.esch2",
+      "role": "Unified native schematic sheet",
+      "exists": true,
+      "size": 1307848,
+      "sha256": "5d6f75b398059f2ae2e8a5fc4a6852cc71b9b6d1597b82c750b5f9044000c8b9"
+    },
+    {
+      "id": "unified_netlist",
+      "path": "unified-system-schematic/03_CONNECTIVITY_DATA/easyeda_unified_netlist_reopened.json",
+      "role": "Unified netlist after reopen",
+      "exists": true,
+      "size": 161638,
+      "sha256": "5e9e3287b9994628b3c439be31a6e82cdebcab12d1668e18b4684e00e8cb6eeb"
+    }
+  ]
+}

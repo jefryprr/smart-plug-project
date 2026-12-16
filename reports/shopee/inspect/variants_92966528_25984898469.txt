@@ -1,0 +1,38 @@
+🎚 **Varistor 10D101K 10D271K 10D330K 10D390K 10D391K 10D431K 10D471K 10D820K 10D471 390V 430V 470V 560V Metal Voltage Dependent Resistor**
+8 variants | Nilai
+
+1. **10D431K**
+   💰 Rp7.500
+   ✅ In stock | 🆔 model_id: `300367360803`
+
+2. **10D390K**
+   💰 Rp5.000
+   ✅ In stock | 🆔 model_id: `301256621615`
+
+3. **10D271K**
+   💰 Rp3.500
+   ✅ In stock | 🆔 model_id: `351513200805`
+
+4. **10D330K**
+   💰 Rp3.900
+   ❌ Out of stock | 🆔 model_id: `360033390669`
+
+5. **10D101K**
+   💰 Rp2.300
+   ✅ In stock | 🆔 model_id: `421253242232`
+
+6. **10D471K**
+   💰 Rp5.200
+   ✅ In stock | 🆔 model_id: `157423046429`
+
+7. **10D820K**
+   💰 Rp3.900
+   ❌ Out of stock | 🆔 model_id: `223869065635`
+
+8. **10D391K**
+   💰 Rp5.000
+   ❌ Out of stock | 🆔 model_id: `248514964303`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/92966528/25984898469

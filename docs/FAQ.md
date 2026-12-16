@@ -48,9 +48,9 @@ Because it is a 230 VAC module. Putting it on the carrier would bring mains onto
 
 ### Why does the PSU board have three JST outputs?
 
-- J5 → carrier (ESP32/UI)
-- J6 → relay module
-- J7 → PZEM 5 V (conditional)
+- PSU J5 → carrier (ESP32/UI)
+- PSU J6 → relay module
+- PSU J7 → PZEM 5 V (conditional)
 
 J7 is `PROVISIONAL`: it depends on the PZEM batch’s internal isolation and hipot results. If the external ADuM1201/B0505S barrier is restored, PZEM must **not** be fed directly from J7.
 

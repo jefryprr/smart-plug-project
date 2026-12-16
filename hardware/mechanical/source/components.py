@@ -29,21 +29,21 @@ class ModuleEnvelope:
 MODULES: list[ModuleEnvelope] = [
     # SELV side (left). Carrier bottom at z=8.0.
     ModuleEnvelope("carrier", "SELV carrier PCB 100 x 70", (100, 70, 1.6), (-55, 0, 8.8), "SELV", "pcb_design"),
-    ModuleEnvelope("esp32", "ESP32-S3-DevKitC-1 v1.0 (63 x 25.5 approx)", (63, 25.5, 10), (-68.33, -13.57, 22.0), "SELV", "datasheet_approx"),
-    ModuleEnvelope("button", "Panel button + cap", (12, 12, 8), (-62, 28, 63.5), "SELV", "provisional"),
-    ModuleEnvelope("devkit_rgb_window", "Onboard RGB left-wall window", (1, 5, 5), (-107.0, -13.57, 22.0), "MECHANICAL", "provisional"),
-    ModuleEnvelope("devkit_key", "DevKit reverse-insertion key bracket", (8, 63, 12), (-99, 0, 15.0), "MECHANICAL", "engineering_calculation"),
+    ModuleEnvelope("esp32", "ESP32-S3-DevKitC-1 v1.1 (62.7 x 25.4 board)", (62.7, 25.4, 5.0), (-68.33, -13.57, 19.8), "SELV", "datasheet_dxf"),
+    ModuleEnvelope("button", "Panel button + printed plunger (inside lid)", (14, 14, 52.4), (-62, 28, 41.3), "SELV", "engineering_calculation"),
+    ModuleEnvelope("devkit_key", "DevKit reverse-insertion key bracket", (5, 63, 18.5), (-96, 0, 28.75), "MECHANICAL", "engineering_calculation"),
+    ModuleEnvelope("rgb_light_pipe", "Onboard RGB lid light pipe (inside lid)", (5.8, 5.8, 46.5), (-61.4, -19.2, 44.25), "MECHANICAL", "engineering_calculation"),
 
     # Mains side (right).
-    ModuleEnvelope("pzem", "PZEM-004T V4 PCB ~74 x 31 x 18", (31, 74, 18), (28, 0, 19.0), "MAINS", "datasheet_approx"),
-    ModuleEnvelope("pzem_bracket", "PZEM mounting bracket 37 x 80", (37, 80, 2), (28, 0, 9.0), "MAINS", "engineering_calculation"),
+    ModuleEnvelope("pzem", "PZEM-004T V4 PCB ~74 x 31 x 18", (31, 74, 18), (20.0, 0, 19.0), "MAINS", "datasheet_approx"),
+    ModuleEnvelope("pzem_bracket", "PZEM mounting bracket 37 x 80", (37, 80, 2), (20.0, 0, 9.0), "MAINS", "engineering_calculation"),
     ModuleEnvelope("ct", "100 A CT clamp (approx)", (30, 30, 15), (20, 42, 40.0), "MAINS", "provisional"),
-    ModuleEnvelope("psu_board", "PSU PCB 50 x 65 + HLK/terminals", (50, 65, 30), (81, -22.5, 25.0), "MAINS", "pcb_design"),
-    ModuleEnvelope("psu_bracket", "PSU mounting plate 50 x 65", (50, 65, 2), (81, -22.5, 9.0), "MAINS", "engineering_calculation"),
-    ModuleEnvelope("relay_shelf", "Printed relay shelf 55 x 28 x 3", (55, 28, 3), (79.5, -3, 41.5), "MECHANICAL", "engineering_calculation"),
-    ModuleEnvelope("relay", "2-channel relay module 50 x 26 x 18", (50, 26, 18), (80, -3, 52.0), "MAINS", "provisional"),
-    ModuleEnvelope("pe_stud", "PE stud / bonding point M4", (10, 10, 12), (45, 50, 8.5), "MAINS", "engineering_calculation"),
-    ModuleEnvelope("socket", "DV DSMS-2P-16A body (40 x 40 x 45)", (40, 40, 45), (85.0, 34.9, 35.0), "MAINS", "user_confirmed_socket"),
+    ModuleEnvelope("psu_board", "PSU PCB 50 x 65 + HLK/terminals (30 mm envelope)", (50, 65, 30), (69.0, -22.5, 25.0), "MAINS", "pcb_design"),
+    ModuleEnvelope("psu_bracket", "PSU mounting plate 50 x 65", (50, 65, 2), (69.0, -22.5, 9.0), "MAINS", "engineering_calculation"),
+    ModuleEnvelope("relay_shelf", "Printed relay shelf 56 x 60.5 x 3", (56, 60.5, 3), (78, -19, 35.5), "MECHANICAL", "engineering_calculation"),
+    ModuleEnvelope("relay", "2-channel relay module 50 x 41 x 18.5 (HW-383 class, including terminal block)", (50, 41, 18.5), (79, -10, 46.25), "MAINS", "datasheet_approx"),
+    ModuleEnvelope("pe_stud", "PE stud / bonding point M4", (12, 12, 6), (45, 50, 5.5), "MAINS", "engineering_calculation"),
+    ModuleEnvelope("socket", "DV DSMS-2P-16A round can (45.4 dia x 45 deep) on 50 x 50 flange", (42.5, 45.4, 45.4), (86.25, 34.5, 35.0), "MAINS", "datasheet_photo_estimate"),
     ModuleEnvelope("gland", "M16 cable gland (back wall feature)", (22, 22, 12), (20, 56, 18.0), "MAINS", "datasheet"),
 
     # Mechanical barrier.
@@ -73,8 +73,11 @@ EXEMPT_PAIRS = {
     ("psu_board", "psu_bracket"),
     ("carrier", "devkit_key"),
     ("esp32", "devkit_key"),
+    ("esp32", "rgb_light_pipe"),
     ("psu_board", "relay_shelf"),
+    ("psu_board", "relay"),
     ("relay", "relay_shelf"),
+    ("socket", "relay_shelf"),
 }
 
 

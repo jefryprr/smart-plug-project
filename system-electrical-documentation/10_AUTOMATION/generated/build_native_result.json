@@ -1,0 +1,2130 @@
+﻿{
+    "components":  [
+                       {
+                           "ref":  "P1",
+                           "orig":  "OFFBOARD:P1",
+                           "page":  "S01_AC_INPUT_PROTECTION",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "L_IN"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "N_MAINS"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "left",
+                                            "net":  "PE"
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "top",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "5",
+                                            "name":  "5",
+                                            "side":  "bottom",
+                                            "net":  ""
+                                        }
+                                    ],
+                           "nc":  [
+                                      "4",
+                                      "5"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "eda3e88b71b97666"
+                       },
+                       {
+                           "ref":  "PE1",
+                           "orig":  "OFFBOARD:PE1",
+                           "page":  "S01_AC_INPUT_PROTECTION",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "PE"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "c3427972dd30695a"
+                       },
+                       {
+                           "ref":  "TB1",
+                           "orig":  "PSU:TB1",
+                           "page":  "S01_AC_INPUT_PROTECTION",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "N_MAINS"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "L_IN"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "1e8a987dabb3a64d"
+                       },
+                       {
+                           "ref":  "F1_PSU",
+                           "orig":  "PSU:F1",
+                           "page":  "S01_AC_INPUT_PROTECTION",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "L_IN"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "L_FUSED"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "dfb0971c8e58ebc2"
+                       },
+                       {
+                           "ref":  "MOV1_PSU",
+                           "orig":  "PSU:MOV1",
+                           "page":  "S01_AC_INPUT_PROTECTION",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "N_MAINS"
+                                        },
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "L_FUSED"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "7286749f04545629"
+                       },
+                       {
+                           "ref":  "TF1_PSU",
+                           "orig":  "PSU:TF1",
+                           "page":  "S01_AC_INPUT_PROTECTION",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "L_FUSED"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "L_LOAD"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "74d67739699cccfd"
+                       },
+                       {
+                           "ref":  "TB2",
+                           "orig":  "PSU:TB2",
+                           "page":  "S01_AC_INPUT_PROTECTION",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "N_MAINS"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "L_LOAD"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "dbb1de27f44775be"
+                       },
+                       {
+                           "ref":  "X1",
+                           "orig":  "OFFBOARD:X1",
+                           "page":  "S01_AC_INPUT_PROTECTION",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "LOAD_L"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "LOAD_N"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "left",
+                                            "net":  "PE"
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "top",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "5",
+                                            "name":  "5",
+                                            "side":  "bottom",
+                                            "net":  ""
+                                        }
+                                    ],
+                           "nc":  [
+                                      "4",
+                                      "5"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "dd78bdc0d73aec51"
+                       },
+                       {
+                           "ref":  "PS1",
+                           "orig":  "PSU:PS1",
+                           "page":  "S02_PSU_BOARD",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "AC(N)",
+                                            "side":  "left",
+                                            "net":  "L_LOAD"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "AC(L)",
+                                            "side":  "left",
+                                            "net":  "N_MAINS"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "-VO",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "+VO",
+                                            "side":  "right",
+                                            "net":  "+5V_PRE"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "df42816611283fa1"
+                       },
+                       {
+                           "ref":  "F2_PSU",
+                           "orig":  "PSU:F2",
+                           "page":  "S02_PSU_BOARD",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "+5V_PRE"
+                                        },
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "30968b4152f45a47"
+                       },
+                       {
+                           "ref":  "D1_PSU",
+                           "orig":  "PSU:D1",
+                           "page":  "S02_PSU_BOARD",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "2",
+                                            "name":  "A",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "1",
+                                            "name":  "C",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "b8d73e0f51c40ee6"
+                       },
+                       {
+                           "ref":  "C1_PSU",
+                           "orig":  "PSU:C1",
+                           "page":  "S02_PSU_BOARD",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "0945c9e1346a392d"
+                       },
+                       {
+                           "ref":  "C2_PSU",
+                           "orig":  "PSU:C2",
+                           "page":  "S02_PSU_BOARD",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "7555bfb21be11d68"
+                       },
+                       {
+                           "ref":  "J5_PSU",
+                           "orig":  "PSU:J5",
+                           "page":  "S03_DC_DISTRIBUTION",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "bottom",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "top",
+                                            "net":  ""
+                                        }
+                                    ],
+                           "nc":  [
+                                      "3",
+                                      "4"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "a9a293be1665c02e"
+                       },
+                       {
+                           "ref":  "J6_PSU",
+                           "orig":  "PSU:J6",
+                           "page":  "S03_DC_DISTRIBUTION",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "bottom",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "top",
+                                            "net":  ""
+                                        }
+                                    ],
+                           "nc":  [
+                                      "3",
+                                      "4"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "73af704a9e298980"
+                       },
+                       {
+                           "ref":  "J7_PSU",
+                           "orig":  "PSU:J7",
+                           "page":  "S03_DC_DISTRIBUTION",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "bottom",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "top",
+                                            "net":  ""
+                                        }
+                                    ],
+                           "nc":  [
+                                      "3",
+                                      "4"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "762d7119d18ef47a"
+                       },
+                       {
+                           "ref":  "C1",
+                           "orig":  "CARRIER:C1",
+                           "page":  "S04_CARRIER_POWER",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "4c41ea2bdfffb4c9"
+                       },
+                       {
+                           "ref":  "C2",
+                           "orig":  "CARRIER:C2",
+                           "page":  "S04_CARRIER_POWER",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "76e12baad8c4766a"
+                       },
+                       {
+                           "ref":  "J8",
+                           "orig":  "CARRIER:J8",
+                           "page":  "S04_CARRIER_POWER",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V_IN"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "bottom",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "top",
+                                            "net":  ""
+                                        }
+                                    ],
+                           "nc":  [
+                                      "3",
+                                      "4"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "8d9f0972950b721e"
+                       },
+                       {
+                           "ref":  "JP1",
+                           "orig":  "CARRIER:JP1",
+                           "page":  "S04_CARRIER_POWER",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V_IN"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "6c8f6b86a7c7341c"
+                       },
+                       {
+                           "ref":  "J1A",
+                           "orig":  "CARRIER:J1A",
+                           "page":  "S05_ESP32_MAPPING",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+3V3"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "+3V3"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "left",
+                                            "net":  "RELAY_CTRL"
+                                        },
+                                        {
+                                            "number":  "5",
+                                            "name":  "5",
+                                            "side":  "left",
+                                            "net":  "BUTTON"
+                                        },
+                                        {
+                                            "number":  "6",
+                                            "name":  "6",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "7",
+                                            "name":  "7",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "8",
+                                            "name":  "8",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "9",
+                                            "name":  "9",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "10",
+                                            "name":  "10",
+                                            "side":  "left",
+                                            "net":  "PZEM_TX_3V3"
+                                        },
+                                        {
+                                            "number":  "11",
+                                            "name":  "11",
+                                            "side":  "left",
+                                            "net":  "PZEM_RX_3V3"
+                                        },
+                                        {
+                                            "number":  "12",
+                                            "name":  "12",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "13",
+                                            "name":  "13",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "14",
+                                            "name":  "14",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "15",
+                                            "name":  "15",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "16",
+                                            "name":  "16",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "17",
+                                            "name":  "17",
+                                            "side":  "left",
+                                            "net":  "DS18B20_DQ"
+                                        },
+                                        {
+                                            "number":  "18",
+                                            "name":  "18",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "19",
+                                            "name":  "19",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "20",
+                                            "name":  "20",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "21",
+                                            "name":  "21",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "22",
+                                            "name":  "22",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+                                      "3",
+                                      "6",
+                                      "7",
+                                      "8",
+                                      "9",
+                                      "12",
+                                      "13",
+                                      "14",
+                                      "15",
+                                      "16",
+                                      "18",
+                                      "19",
+                                      "20"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "270767db445e8e2f"
+                       },
+                       {
+                           "ref":  "U1",
+                           "orig":  "OFFBOARD:U1",
+                           "page":  "S05_ESP32_MAPPING",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "3V3",
+                                            "side":  "left",
+                                            "net":  "+3V3"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "3V3",
+                                            "side":  "left",
+                                            "net":  "+3V3"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "RST",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "RTC_GPIO4, GPIO4, TOUCH4, ADC1_CH3",
+                                            "side":  "left",
+                                            "net":  "RELAY_CTRL"
+                                        },
+                                        {
+                                            "number":  "5",
+                                            "name":  "RTC_GPIO5, GPIO5, TOUCH5, ADC1_CH4",
+                                            "side":  "left",
+                                            "net":  "BUTTON"
+                                        },
+                                        {
+                                            "number":  "6",
+                                            "name":  "RTC_GPIO6, GPIO6, TOUCH6, ADC1_CH5",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "7",
+                                            "name":  "RTC_GPIO7, GPIO7, TOUCH7, ADC1_CH6",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "8",
+                                            "name":  "RTC_GPIO15, GPIO15, U0RTS, ADC2_CH4, XTAL_32K_P",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "9",
+                                            "name":  "RTC_GPIO16, GPIO16, U0CTS, ADC2_CH5, XTAL_32K_N",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "10",
+                                            "name":  "RTC_GPIO17, GPIO17, U1TXD, ADC2_CH6",
+                                            "side":  "left",
+                                            "net":  "PZEM_TX_3V3"
+                                        },
+                                        {
+                                            "number":  "11",
+                                            "name":  "RTC_GPIO18, GPIO18, U1RXD, ADC2_CH7, CLK_OUT3",
+                                            "side":  "left",
+                                            "net":  "PZEM_RX_3V3"
+                                        },
+                                        {
+                                            "number":  "12",
+                                            "name":  "RTC_GPIO8, GPIO8, TOUCH8, ADC1_CH7, SUBSPICS1",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "13",
+                                            "name":  "RTC_GPIO3, GPIO3, TOUCH3, ADC1_CH2",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "14",
+                                            "name":  "GPIO46",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "15",
+                                            "name":  "RTC_GPIO9, GPIO9, TOUCH9, ADC1_CH8, FSPIHD, SUBSPIHD",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "16",
+                                            "name":  "RTC_GPIO10, GPIO10, TOUCH10, ADC1_CH9, FSPICS0, FSPIIO4, SUBSPICS0",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "17",
+                                            "name":  "RTC_GPIO11, GPIO11, TOUCH11, ADC2_CH0, FSPID, FSPIIO5, SUBSPID",
+                                            "side":  "left",
+                                            "net":  "DS18B20_DQ"
+                                        },
+                                        {
+                                            "number":  "18",
+                                            "name":  "RTC_GPIO12, GPIO12, TOUCH12, ADC2_CH1, FSPICLK, FSPIIO6, SUBSPICLK",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "19",
+                                            "name":  "RTC_GPIO13, GPIO13, TOUCH13, ADC2_CH2, FSPIQ, FSPIIO7, SUBSPIQ",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "20",
+                                            "name":  "RTC_GPIO14, GPIO14, TOUCH14, ADC2_CH3, FSPIWP, FSPIDQS, SUBSPIWP",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "21",
+                                            "name":  "5V",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "22",
+                                            "name":  "G",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "23",
+                                            "name":  "G",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "24",
+                                            "name":  "G",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "25",
+                                            "name":  "RTC_GPIO19, GPIO19, U1RTS, ADC2_CH8, CLK_OUT2, USB_D-",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "26",
+                                            "name":  "RTC_GPIO20, GPIO20, U1CTS, ADC2_CH9, CLK_OUT1, USB_D+",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "27",
+                                            "name":  "RTC_GPIO21, GPIO21",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "28",
+                                            "name":  "GPIO47, SPICLK_P, SUBSPICLK_P_DIFF",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "29",
+                                            "name":  "GPIO48, SPICLK_N, SUBSPICLK_N_DIFF",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "30",
+                                            "name":  "GPIO45",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "31",
+                                            "name":  "RTC_GPIO0, GPIO0",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "32",
+                                            "name":  "SPIIO6, GPIO35, FSPID, SUBSPID",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "33",
+                                            "name":  "SPIIO7, GPIO36, FSPICLK, SUBSPICLK",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "34",
+                                            "name":  "SPIDQS, GPIO37, FSPIQ, SUBSPIQ",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "35",
+                                            "name":  "GPIO38, FSPIWP, SUBSPIWP, RGB LED",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "36",
+                                            "name":  "MTCK, GPIO39, CLK_OUT3, SUBSPICS1",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "37",
+                                            "name":  "MTDO, GPIO40, CLK_OUT2",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "38",
+                                            "name":  "MTDI, GPIO41, CLK_OUT1",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "39",
+                                            "name":  "MTMS, GPIO42",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "40",
+                                            "name":  "RTC_GPIO2, GPIO2, TOUCH2, ADC1_CH1",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "41",
+                                            "name":  "RTC_GPIO1, GPIO1, TOUCH1, ADC1_CH0",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "42",
+                                            "name":  "RX",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "43",
+                                            "name":  "TX",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "44",
+                                            "name":  "G",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+                                      "3",
+                                      "6",
+                                      "7",
+                                      "8",
+                                      "9",
+                                      "12",
+                                      "13",
+                                      "14",
+                                      "15",
+                                      "16",
+                                      "18",
+                                      "19",
+                                      "20",
+                                      "25",
+                                      "26",
+                                      "27",
+                                      "28",
+                                      "29",
+                                      "30",
+                                      "31",
+                                      "32",
+                                      "33",
+                                      "34",
+                                      "35",
+                                      "36",
+                                      "37",
+                                      "38",
+                                      "39",
+                                      "40",
+                                      "41",
+                                      "42",
+                                      "43"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "945fbc73733cb924"
+                       },
+                       {
+                           "ref":  "J1B",
+                           "orig":  "CARRIER:J1B",
+                           "page":  "S05_ESP32_MAPPING",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "5",
+                                            "name":  "5",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "6",
+                                            "name":  "6",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "7",
+                                            "name":  "7",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "8",
+                                            "name":  "8",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "9",
+                                            "name":  "9",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "10",
+                                            "name":  "10",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "11",
+                                            "name":  "11",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "12",
+                                            "name":  "12",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "13",
+                                            "name":  "13",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "14",
+                                            "name":  "14",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "15",
+                                            "name":  "15",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "16",
+                                            "name":  "16",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "17",
+                                            "name":  "17",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "18",
+                                            "name":  "18",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "19",
+                                            "name":  "19",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "20",
+                                            "name":  "20",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "21",
+                                            "name":  "21",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "22",
+                                            "name":  "22",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+                                      "2",
+                                      "3",
+                                      "4",
+                                      "5",
+                                      "6",
+                                      "7",
+                                      "8",
+                                      "9",
+                                      "10",
+                                      "11",
+                                      "12",
+                                      "13",
+                                      "14",
+                                      "15",
+                                      "16",
+                                      "17",
+                                      "18",
+                                      "19",
+                                      "20"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "c50811470654774f"
+                       },
+                       {
+                           "ref":  "U2",
+                           "orig":  "OFFBOARD:U2",
+                           "page":  "S06_PZEM_MEASUREMENT",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "L_LOAD"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "N_MAINS"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "left",
+                                            "net":  "CT_P"
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "left",
+                                            "net":  "CT_N"
+                                        },
+                                        {
+                                            "number":  "5",
+                                            "name":  "5",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "6",
+                                            "name":  "6",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "7",
+                                            "name":  "7",
+                                            "side":  "left",
+                                            "net":  "PZEM_TX_5V"
+                                        },
+                                        {
+                                            "number":  "8",
+                                            "name":  "8",
+                                            "side":  "left",
+                                            "net":  "PZEM_RX_5V"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "c1fea85aee9c584e"
+                       },
+                       {
+                           "ref":  "CT1",
+                           "orig":  "OFFBOARD:CT1",
+                           "page":  "S06_PZEM_MEASUREMENT",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "CT_P"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "CT_N"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "bottom",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "top",
+                                            "net":  ""
+                                        }
+                                    ],
+                           "nc":  [
+                                      "3",
+                                      "4"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "291288fd869322b4"
+                       },
+                       {
+                           "ref":  "J2",
+                           "orig":  "CARRIER:J2",
+                           "page":  "S06_PZEM_MEASUREMENT",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "PZEM_RX_5V"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "left",
+                                            "net":  "PZEM_TX_5V"
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "5",
+                                            "name":  "5",
+                                            "side":  "bottom",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "6",
+                                            "name":  "6",
+                                            "side":  "top",
+                                            "net":  ""
+                                        }
+                                    ],
+                           "nc":  [
+                                      "1",
+                                      "5",
+                                      "6"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "f4978720c165e662"
+                       },
+                       {
+                           "ref":  "R4",
+                           "orig":  "CARRIER:R4",
+                           "page":  "S06_PZEM_MEASUREMENT",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "PZEM_TX_5V"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "PZEM_RX_3V3"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "e92915bac43e8366"
+                       },
+                       {
+                           "ref":  "R5",
+                           "orig":  "CARRIER:R5",
+                           "page":  "S06_PZEM_MEASUREMENT",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "PZEM_RX_3V3"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "e9382318c8495509"
+                       },
+                       {
+                           "ref":  "U9",
+                           "orig":  "CARRIER:U9",
+                           "page":  "S07_UART_LEVEL_INTERFACE",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1OE#",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "1A",
+                                            "side":  "left",
+                                            "net":  "PZEM_TX_3V3"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "1Y",
+                                            "side":  "left",
+                                            "net":  "PZEM_RX_5V"
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "2OE#",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "5",
+                                            "name":  "2A",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "6",
+                                            "name":  "2Y",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "7",
+                                            "name":  "GND",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "8",
+                                            "name":  "3Y",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "9",
+                                            "name":  "3A",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "10",
+                                            "name":  "3OE#",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "11",
+                                            "name":  "4Y",
+                                            "side":  "right",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "12",
+                                            "name":  "4A",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "13",
+                                            "name":  "4OE#",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "14",
+                                            "name":  "VCC",
+                                            "side":  "right",
+                                            "net":  "+5V"
+                                        }
+                                    ],
+                           "nc":  [
+                                      "6",
+                                      "8",
+                                      "11"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "0874a4eb1ccc4a1e"
+                       },
+                       {
+                           "ref":  "C3",
+                           "orig":  "CARRIER:C3",
+                           "page":  "S07_UART_LEVEL_INTERFACE",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "6ae94ddce723950d"
+                       },
+                       {
+                           "ref":  "R1",
+                           "orig":  "CARRIER:R1",
+                           "page":  "S08_RELAY_DRIVER",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "RELAY_CTRL"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "RELAY_GATE"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "9e52db5c5ee5e187"
+                       },
+                       {
+                           "ref":  "R2",
+                           "orig":  "CARRIER:R2",
+                           "page":  "S08_RELAY_DRIVER",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "RELAY_GATE"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "5b6be1ba15359589"
+                       },
+                       {
+                           "ref":  "C4",
+                           "orig":  "CARRIER:C4",
+                           "page":  "S08_RELAY_DRIVER",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "RELAY_GATE"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "5933f24f35042046"
+                       },
+                       {
+                           "ref":  "Q1",
+                           "orig":  "CARRIER:Q1",
+                           "page":  "S08_RELAY_DRIVER",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "3",
+                                            "name":  "D",
+                                            "side":  "top",
+                                            "net":  "RELAY_IN"
+                                        },
+                                        {
+                                            "number":  "1",
+                                            "name":  "G",
+                                            "side":  "left",
+                                            "net":  "RELAY_GATE"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "S",
+                                            "side":  "bottom",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "8c866f64c96a1b6b"
+                       },
+                       {
+                           "ref":  "J3",
+                           "orig":  "CARRIER:J3",
+                           "page":  "S08_RELAY_DRIVER",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "left",
+                                            "net":  "RELAY_IN"
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "left",
+                                            "net":  "RELAY_IN"
+                                        },
+                                        {
+                                            "number":  "5",
+                                            "name":  "5",
+                                            "side":  "bottom",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "6",
+                                            "name":  "6",
+                                            "side":  "top",
+                                            "net":  ""
+                                        }
+                                    ],
+                           "nc":  [
+                                      "1",
+                                      "5",
+                                      "6"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "87b22fa96855a9e9"
+                       },
+                       {
+                           "ref":  "K1",
+                           "orig":  "OFFBOARD:K1",
+                           "page":  "S09_OUTPUT_SWITCHING",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "left",
+                                            "net":  "RELAY_IN"
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "left",
+                                            "net":  "RELAY_IN"
+                                        },
+                                        {
+                                            "number":  "5",
+                                            "name":  "5",
+                                            "side":  "left",
+                                            "net":  "L_LOAD"
+                                        },
+                                        {
+                                            "number":  "6",
+                                            "name":  "6",
+                                            "side":  "left",
+                                            "net":  "LOAD_L"
+                                        },
+                                        {
+                                            "number":  "7",
+                                            "name":  "7",
+                                            "side":  "left",
+                                            "net":  "N_MAINS"
+                                        },
+                                        {
+                                            "number":  "8",
+                                            "name":  "8",
+                                            "side":  "left",
+                                            "net":  "LOAD_N"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "07d9dc87372e8562"
+                       },
+                       {
+                           "ref":  "R8",
+                           "orig":  "CARRIER:R8",
+                           "page":  "S10_BUTTON_UI",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+3V3"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "BUTTON"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "89eaa62c4f87a9c8"
+                       },
+                       {
+                           "ref":  "J6",
+                           "orig":  "CARRIER:J6",
+                           "page":  "S10_BUTTON_UI",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "BUTTON"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "bottom",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "top",
+                                            "net":  ""
+                                        }
+                                    ],
+                           "nc":  [
+                                      "3",
+                                      "4"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "5bdd286555a85a2b"
+                       },
+                       {
+                           "ref":  "SW1",
+                           "orig":  "OFFBOARD:SW1",
+                           "page":  "S10_BUTTON_UI",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "BUTTON"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "42bbfdf68ed444e2"
+                       },
+                       {
+                           "ref":  "U10",
+                           "orig":  "OFFBOARD:U10",
+                           "page":  "S11_EXTERNAL_MODULES",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "GND",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "DQ",
+                                            "side":  "left",
+                                            "net":  "DS18B20_DQ"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "VDD",
+                                            "side":  "left",
+                                            "net":  "+3V3"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "5fd8fa32c27206d0"
+                       },
+                       {
+                           "ref":  "R9",
+                           "orig":  "OFFBOARD:R9",
+                           "page":  "S11_EXTERNAL_MODULES",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+3V3"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "right",
+                                            "net":  "DS18B20_DQ"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "ea8705db09b3437e"
+                       },
+                       {
+                           "ref":  "W5V_CARRIER",
+                           "orig":  "OFFBOARD:W5V_CARRIER",
+                           "page":  "S12_INTERBOARD_CONNECTIVITY",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        },
+                                        {
+                                            "number":  "2",
+                                            "name":  "2",
+                                            "side":  "left",
+                                            "net":  "+5V_IN"
+                                        },
+                                        {
+                                            "number":  "3",
+                                            "name":  "3",
+                                            "side":  "bottom",
+                                            "net":  ""
+                                        },
+                                        {
+                                            "number":  "4",
+                                            "name":  "4",
+                                            "side":  "top",
+                                            "net":  ""
+                                        }
+                                    ],
+                           "nc":  [
+                                      "3",
+                                      "4"
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "fba2b4f4abad9a17"
+                       },
+                       {
+                           "ref":  "TP1",
+                           "orig":  "CARRIER:TP1",
+                           "page":  "S15_TEST_POINTS",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "+5V"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "1914c680b23730c8"
+                       },
+                       {
+                           "ref":  "TP2",
+                           "orig":  "CARRIER:TP2",
+                           "page":  "S15_TEST_POINTS",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "GND"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "2ac5a4c030c86cdc"
+                       },
+                       {
+                           "ref":  "TP4",
+                           "orig":  "CARRIER:TP4",
+                           "page":  "S15_TEST_POINTS",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "RELAY_GATE"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "73315de0ab8d0fc5"
+                       },
+                       {
+                           "ref":  "TP5",
+                           "orig":  "CARRIER:TP5",
+                           "page":  "S15_TEST_POINTS",
+                           "placed":  true,
+                           "pins":  [
+                                        {
+                                            "number":  "1",
+                                            "name":  "1",
+                                            "side":  "left",
+                                            "net":  "BUTTON"
+                                        }
+                                    ],
+                           "nc":  [
+
+                                  ],
+                           "errors":  [
+
+                                      ],
+                           "primitiveId":  "f7f110770c977118"
+                       }
+                   ],
+    "errors":  [
+
+               ],
+    "counts":  {
+                   "texts":  193,
+                   "rects":  4,
+                   "wires":  134,
+                   "labels":  70,
+                   "flags":  64
+               }
+}

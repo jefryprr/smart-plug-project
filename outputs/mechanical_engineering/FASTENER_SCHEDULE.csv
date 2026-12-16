@@ -1,0 +1,10 @@
+id,description,size,qty,locations,material,status,note
+FST-01,M3x16 button-head lid screw,M3x16,4,LID-01..04,SS304,PROVISIONAL,
+FST-02,M3x8 module screw,M3x8,17,"CAR-01..04, PSU-01..03, PZEM-01..04, RELAY-01..02, USB-01..02, KEY-01..02",SS304,PROVISIONAL,
+FST-03,"M3x5 heat-set insert, OD 4.2",M3x5,10,"LID-01..04, CAR-01..04, USB-01..02",Brass,PROVISIONAL,BOM_MECHANICAL.csv lists 4 inserts; design/BOM_FIT uses 10. Procurement must reconcile.
+FST-04,M4x16 socket screw,M4x16,4,SOCK-01..04,SS304,PROVISIONAL,
+FST-05,M4x12 PE screw + nut + washers + ring terminal,M4x12,1,PE-01,SS304,BLOCKED,PE hardware not approved; continuity/fault current unverified.
+FST-06,Printed M3 x 1.0 mm carrier spacer,M3 x 1.0,4,CAR-01..04,PETG/ABS,DESIGN_DEFINED,
+FST-07,M16 cable gland,"M16, 5-10 mm",1,GLAND-01,PA66,PROVISIONAL,
+FST-08,2.5 x 100 mm cable tie,2.5x100,4,Relay shelf slots,Nylon,PROVISIONAL,
+FST-09,M12 vent,M12,0,None,-,DEFERRED,No vent hole in MECH_R2.

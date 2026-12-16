@@ -1,0 +1,1218 @@
+{
+  "get_visual_model_schema": {
+    "type": "object",
+    "properties": {}
+  },
+  "create_diagram": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "visualModelJson",
+      "diagramId",
+      "page"
+    ],
+    "description": "Unknown top-level arguments are rejected. Unknown properties inside visualModelJson and options are ignored. Document/page management, exports and theme overrides remain prohibited.",
+    "properties": {
+      "visualModelJson": {
+        "type": "string",
+        "description": "JSON-encoded Visual Model object, not a native JSON object. See the root schema."
+      },
+      "diagramId": {
+        "type": "string",
+        "description": "Required retained document id returned by manage_document."
+      },
+      "page": {
+        "type": "string",
+        "description": "Existing page name or 1-based index encoded as a string, e.g. \"1\"."
+      },
+      "options": {
+        "type": [
+          "object",
+          "null"
+        ],
+        "additionalProperties": true,
+        "properties": {
+          "diagramKind": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "CFF behavior hint, e.g. swimlane; not template selection. Unrecognized strings retain generic authoring behavior."
+          },
+          "autoLayout": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "off (default), auto, hierarchy, flowchart, tree, network, compact. Case-insensitive aliases are accepted; unrecognized nonblank strings fall back to auto."
+          },
+          "autoOpenStencils": {
+            "type": "boolean",
+            "default": true
+          },
+          "finish": {
+            "type": "boolean",
+            "default": true
+          },
+          "validate": {
+            "type": "boolean",
+            "default": false
+          },
+          "validationDetail": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "summary",
+              "full",
+              "all",
+              "",
+              null
+            ],
+            "default": "summary",
+            "description": "Trimmed, case-insensitive. Omitted/null/blank means summary. all aliases full. full/all imply validate=true."
+          },
+          "returnFields": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "Opt into actions, shapeIdMap (alias shapeIds), ok_ids (alias okIds), or all. Unknown strings are ignored."
+          }
+        },
+        "propertyNames": {
+          "not": {
+            "enum": [
+              "exports",
+              "filePath",
+              "keepOpen",
+              "outputPath",
+              "overwrite",
+              "page",
+              "pageHeightIn",
+              "pageId",
+              "pageOrientation",
+              "pageSize",
+              "pageWidthIn",
+              "pages",
+              "saveAfterOps",
+              "stencils",
+              "targetPage",
+              "theme",
+              "themeSource",
+              "verifySavedFile"
+            ]
+          }
+        }
+      }
+    },
+    "propertyNames": {
+      "not": {
+        "enum": [
+          "exports",
+          "filePath",
+          "keepOpen",
+          "outputPath",
+          "overwrite",
+          "pageHeightIn",
+          "pageId",
+          "pageOrientation",
+          "pageSize",
+          "pageWidthIn",
+          "pages",
+          "saveAfterOps",
+          "stencils",
+          "targetPage",
+          "theme",
+          "themeSource",
+          "verifySavedFile"
+        ]
+      }
+    }
+  },
+  "read_diagram": {
+    "type": "object",
+    "additionalProperties": false,
+    "oneOf": [
+      {
+        "required": [
+          "diagramId",
+          "target"
+        ],
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "artifactPath"
+              ]
+            },
+            {
+              "required": [
+                "chunkOffset"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "type": "object",
+        "required": [
+          "artifactPath"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "artifactPath": {},
+          "chunkOffset": {}
+        }
+      }
+    ],
+    "properties": {
+      "diagramId": {
+        "type": "string",
+        "pattern": "\\S",
+        "description": "Session-scoped id returned by manage_document action='open' or 'create'. Required for source reads; omit for artifact retrieval. Dirty or never-saved documents are read live so unsaved changes are preserved. Compact reads of clean saved .vsdx/.vsdm/.vstx/.vstm files may use the faster package-first path with no minimum file size. Save first only when the user permits persisting current edits; read_diagram never saves automatically."
+      },
+      "scope": {
+        "type": "string",
+        "enum": [
+          "topLevel",
+          "semantic",
+          "allDepth"
+        ],
+        "default": "topLevel",
+        "description": "JSON traversal scope. When omitted, defaults to topLevel for all reads (minimum scope). An explicit scope always wins. topLevel returns page-level shapes, semantic keeps data-bearing masters atomic, and allDepth returns every nested shape. Narrower scopes warn only when matching shapes are hidden."
+      },
+      "target": {
+        "description": "Exactly one read target: document, pages, shape, or user-directed current selection.",
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "const": "document"
+              }
+            },
+            "description": "Read all pages of the source document."
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "pages"
+            ],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "const": "pages"
+              },
+              "pages": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string",
+                  "pattern": "\\S",
+                  "not": {
+                    "pattern": "^[aA][lL][lL]$"
+                  },
+                  "description": "Page name/NameU or 1-based index string; not 'all'."
+                },
+                "description": "Nonempty page selectors. Duplicates read each page once, in document order."
+              }
+            },
+            "description": "Read the requested pages, grouped in document order."
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "page",
+              "shapeId"
+            ],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "const": "shape"
+              },
+              "page": {
+                "type": "string",
+                "pattern": "\\S",
+                "not": {
+                  "pattern": "^[aA][lL][lL]$"
+                },
+                "description": "Page name/NameU or 1-based index string; not 'all'."
+              },
+              "shapeId": {
+                "type": "string",
+                "pattern": "\\S",
+                "description": "Exact stable shape ID copied from read_diagram records for this document and page. Never substitute visible text, a label, master name, displayName, or a guessed identifier. Read output.chunks or retrieve output.artifactPath first to discover IDs."
+              },
+              "relation": {
+                "type": "string",
+                "enum": [
+                  "selected",
+                  "contained",
+                  "overlapping",
+                  "both"
+                ],
+                "default": "both",
+                "description": "contained expands native container/group descendants; overlapping/both use live page bounds. Missing bounds return available matches with complete=false and availability status='NA', not a read error. matchReasons identify evidence; scope can hide nested matches."
+              }
+            },
+            "description": "Read one exact shape on one page and its requested relationships."
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind"
+            ],
+            "properties": {
+              "kind": {
+                "type": "string",
+                "const": "selection"
+              },
+              "relation": {
+                "type": "string",
+                "enum": [
+                  "selected",
+                  "contained",
+                  "overlapping",
+                  "both"
+                ],
+                "default": "selected",
+                "description": "contained expands native container/group descendants; overlapping/both use live page bounds. Missing bounds return available matches with complete=false and availability status='NA', not a read error. matchReasons identify evidence; scope can hide nested matches."
+              }
+            },
+            "description": "Use only when the user explicitly directs you to shapes they manually selected in Visio. Never assume a selection exists or use selection as autonomous discovery or an artifact-reading fallback. Use the current live Visio selection on the target document's active page. The server captures selection IDs live, then automatically reads details from VSDX ZIP/XML when the retained file is saved, clean, and verified unchanged. Dirty or never-saved documents use live details; read_diagram never saves automatically. Formatting, exact geometry, hyperlinks, and overlapping/both relations still require live reads. An empty or wrong-document selection is an error."
+          }
+        ]
+      },
+      "artifactPath": {
+        "type": "string",
+        "pattern": "\\S",
+        "description": "Exact output.artifactPath returned by an earlier read in this server session. Retrieves bounded inline chunks without reading Visio or arbitrary files. Omit all document selectors, read options and outputPath. Concatenate chunks verbatim; follow nextChunkOffset until null."
+      },
+      "chunkOffset": {
+        "type": "integer",
+        "minimum": 0,
+        "default": 0,
+        "description": "Zero-based chunk offset for artifactPath retrieval only. Use the returned nextChunkOffset, not a byte or shape offset."
+      },
+      "outputPath": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 6,
+        "pattern": "[^\\\\/]+\\.[jJ][sS][oO][nN]$",
+        "description": "Optional client-selected exact destination, including a complete filename and .json extension. When omitted, small results are returned inline and large results use a server-generated artifact path under the configured root."
+      },
+      "includeFormatting": {
+        "type": "boolean",
+        "default": false,
+        "description": "Include full shape formatting in the JSON output. May require live Visio."
+      },
+      "includeGeometry": {
+        "type": "boolean",
+        "default": false,
+        "description": "Include exact shape and connector geometry and transforms in the JSON output. May require live Visio."
+      },
+      "includeHyperlinks": {
+        "type": "boolean",
+        "default": false,
+        "description": "Include shape hyperlinks in the JSON output. Requires live Visio."
+      },
+      "includeLayers": {
+        "type": "boolean",
+        "default": false,
+        "description": "Include page layer definitions/properties and per-shape memberships in the JSON output."
+      }
+    }
+  },
+  "update_diagram": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "operations",
+      "diagramId",
+      "page"
+    ],
+    "properties": {
+      "operations": {
+        "type": "string",
+        "minLength": 2,
+        "description": "JSON-encoded non-empty ordered operation array. Canonical shapes: addNode={op,shape:{ID,NameU,Text,PinX,PinY,Width,Height,Angle,Layers:['Flowchart'],Formatting,ShapeData}}; addCallout={op,shape:{ID,NameU,Text},target,preferredSide}; updateNode={op,id,patch:{Text,PinX,PinY,Width,Height,Angle,Layers,Formatting,ShapeData,Hyperlinks}}; addEdge={op,connection:{ID,source,target,Text,Formatting,ShapeData,Hyperlinks}}; updateEdge={op,id,patch:{source,target,Text,Formatting,ShapeData,Hyperlinks}}. Layers is an array of layer-name strings. preferredSide accepts only auto, left, right, above, or below. connection.ID is required for update_diagram addEdge; only create_diagram may omit a connector ID and have one generated. An addEdge ID must be new; use updateEdge for an existing connector, or deleteEdge before addEdge to recreate it. References to existing shapes/connectors must use exact stable IDs returned by read_diagram, never page-local/native IDs such as 1:48 or visioShapeId; a new ID may be referenced only after an earlier operation in this ordered array creates it. fitContainer.heading requires a container master with a visibly rendered heading; otherwise omit heading and set Text through addNode/updateNode. Put FillForegnd, FillPattern, LineColor, LineWeight, LinePattern, CharColor, CharSize, CharStyle, and arrow fields under Formatting. Use PinX/PinY, not LocPinX/LocPinY. addEdge does not author NameU or Layers; use addToLayer after addEdge. Unknown properties are ignored; page/theme overrides and unsupported operations remain prohibited. ShapeData accepts an array of rows or null, not a name/value object; for example, \"ShapeData\":[{\"name\":\"Title\",\"value\":\"Team Lead\"}]. updateEdge patch {\"Text\":\"\"} clears the label; null leaves text unchanged. Patches require at least one non-null change. fitContainer supports only non-list native containers, not native list containers. Use native list membership/order operations and the list master's sizing controls instead; do not retry an unsupported fit. "
+      },
+      "diagramId": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Required retained document id returned by manage_document action='open' or 'create' for the intended document in this server session. Never guess an id or reuse one after document closure, application loss or server restart."
+      },
+      "page": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Required existing page name or 1-based index."
+      },
+      "options": {
+        "type": [
+          "object",
+          "null"
+        ],
+        "additionalProperties": true,
+        "description": "Optional page update options: atomic, autoOpenStencils, validate, returnFields. Choose masters with content_search and use its qualified masterId as shape NameU/nameU, or set per-shape stencilPath; no request-level stencil list. The writable Visio document remains open until manage_document action='close' is called. Set returnFields to opt into heavy response fields.",
+        "properties": {
+          "atomic": {
+            "type": "boolean",
+            "default": false
+          },
+          "autoOpenStencils": {
+            "type": "boolean",
+            "default": true
+          },
+          "validate": {
+            "type": "boolean",
+            "default": false,
+            "description": "Run one post-save visual validation scoped to shapes affected by successful operations."
+          },
+          "returnFields": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "Optional response fields: actions, ok_ids, or all. Heavy fields are omitted by default."
+          }
+        },
+        "propertyNames": {
+          "not": {
+            "enum": [
+              "exports",
+              "filePath",
+              "keepOpen",
+              "outputPath",
+              "overwrite",
+              "page",
+              "pageHeightIn",
+              "pageId",
+              "pageOrientation",
+              "pageSize",
+              "pageWidthIn",
+              "pages",
+              "saveAfterOps",
+              "stencils",
+              "targetPage",
+              "theme",
+              "themeSource",
+              "verifySavedFile"
+            ]
+          }
+        }
+      }
+    },
+    "propertyNames": {
+      "not": {
+        "enum": [
+          "exports",
+          "filePath",
+          "keepOpen",
+          "outputPath",
+          "overwrite",
+          "pageHeightIn",
+          "pageId",
+          "pageOrientation",
+          "pageSize",
+          "pageWidthIn",
+          "pages",
+          "saveAfterOps",
+          "stencils",
+          "targetPage",
+          "theme",
+          "themeSource",
+          "verifySavedFile"
+        ]
+      }
+    }
+  },
+  "manage_document": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "action"
+    ],
+    "properties": {
+      "action": {
+        "type": "string",
+        "enum": [
+          "create",
+          "open",
+          "close",
+          "save",
+          "export",
+          "getActivePage",
+          "addPage",
+          "renamePage",
+          "updatePage",
+          "deletePage",
+          "clearPage",
+          "activatePage",
+          "listThemes",
+          "setTheme"
+        ]
+      },
+      "diagramId": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Use the retained diagramId returned by manage_document action='open' or 'create' for the intended document in this server session; never guess an id or reuse one after document closure or server restart."
+      },
+      "filePath": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "outputPath": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "pages": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "minItems": 1,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "oldPageName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "pageName": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "format": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "options": {
+        "type": [
+          "object",
+          "null"
+        ],
+        "additionalProperties": false,
+        "description": "Options are action-specific, not interchangeable. close accepts only discardUnsavedChanges, default false; use true only with explicit permission to discard edits. create accepts only template; set page dimensions/orientation/AutoSize afterward with updatePage. intent is only for PDF/XPS export; addPage/updatePage accept only widthIn, heightIn, orientation, autoSize, background, assignBackground and position.",
+        "properties": {
+          "overwrite": {
+            "type": "boolean"
+          },
+          "discardUnsavedChanges": {
+            "type": "boolean",
+            "default": false,
+            "description": "close only: explicit permission to discard unsaved changes. Without true, an unsaved document remains open and returns closed=false, requiresConfirmation=true and a warning, not an error. Ask the user before discarding work."
+          },
+          "template": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "intent": {
+            "enum": [
+              "screen",
+              "print",
+              null
+            ],
+            "description": "Only for action='export' with PDF/XPS: print (default) or screen. This field is not valid for updatePage, other actions or image exports. Remove this field when resizing or reorienting a page."
+          },
+          "dpi": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1,
+            "description": "PNG export only: positive pixels per inch for both axes. Omit or pass null to preserve Visio's current raster settings. Applies to every exported PNG page; prior settings are restored afterward."
+          },
+          "widthIn": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0,
+            "description": "Page width in inches; addPage/updatePage only. Explicit dimensions disable AutoSize unless autoSize=true. Create the document first."
+          },
+          "heightIn": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0,
+            "description": "Page height in inches; addPage/updatePage only. Explicit dimensions disable AutoSize unless autoSize=true. Create the document first."
+          },
+          "orientation": {
+            "enum": [
+              "Portrait",
+              "Landscape",
+              null
+            ],
+            "description": "Page orientation; addPage/updatePage only. Create the document first."
+          },
+          "autoSize": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Page-level native AutoSize; addPage/updatePage only. true enables it, false disables it. Omit or pass null to preserve the existing/template setting unless dimensions are supplied, which disable AutoSize by default. With dimensions and true, dimensions are applied first, then AutoSize is enabled and Visio may resize the page. Orientation alone does not disable AutoSize."
+          },
+          "background": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "assignBackground": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "position": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "theme": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "For setTheme, copy an exact themes[].name returned by listThemes for the same diagramId; do not guess theme or color names. Applied to all foreground pages. NoTheme requires themeSource='user'."
+          },
+          "themeSource": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "export"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "diagramId",
+            "outputPath"
+          ],
+          "properties": {
+            "diagramId": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "outputPath": {
+              "type": "string",
+              "pattern": "\\S"
+            }
+          },
+          "anyOf": [
+            {
+              "required": [
+                "format"
+              ],
+              "properties": {
+                "format": {
+                  "type": "string",
+                  "pattern": "\\S"
+                }
+              }
+            },
+            {
+              "required": [
+                "pages"
+              ],
+              "properties": {
+                "pages": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 1
+                },
+                "format": {
+                  "type": "null"
+                }
+              }
+            },
+            {
+              "properties": {
+                "outputPath": {
+                  "type": "string",
+                  "pattern": "\\.([pP][dD][fF]|[xX][pP][sS])$"
+                },
+                "pages": {
+                  "type": "null"
+                },
+                "format": {
+                  "type": "null"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "listThemes"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "diagramId"
+          ],
+          "properties": {
+            "diagramId": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "filePath": {
+              "type": "null"
+            },
+            "outputPath": {
+              "type": "null"
+            },
+            "pages": {
+              "type": "null"
+            },
+            "oldPageName": {
+              "type": "null"
+            },
+            "pageName": {
+              "type": "null"
+            },
+            "format": {
+              "type": "null"
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "create"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {
+                "template": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "open"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {},
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "close"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {
+                "discardUnsavedChanges": {
+                  "type": "boolean",
+                  "default": false,
+                  "description": "close only: explicit permission to discard unsaved changes. Without true, an unsaved document remains open and returns closed=false, requiresConfirmation=true and a warning, not an error. Ask the user before discarding work."
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "save"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {
+                "overwrite": {
+                  "type": "boolean"
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "export"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {
+                "overwrite": {
+                  "type": "boolean"
+                },
+                "intent": {
+                  "enum": [
+                    "screen",
+                    "print",
+                    null
+                  ],
+                  "description": "Only for action='export' with PDF/XPS: print (default) or screen. This field is not valid for updatePage, other actions or image exports. Remove this field when resizing or reorienting a page."
+                },
+                "dpi": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1,
+                  "description": "PNG export only: positive pixels per inch for both axes. Omit or pass null to preserve Visio's current raster settings. Applies to every exported PNG page; prior settings are restored afterward."
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "getActivePage"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {},
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "addPage"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {
+                "widthIn": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "exclusiveMinimum": 0,
+                  "description": "Page width in inches; addPage/updatePage only. Explicit dimensions disable AutoSize unless autoSize=true. Create the document first."
+                },
+                "heightIn": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "exclusiveMinimum": 0,
+                  "description": "Page height in inches; addPage/updatePage only. Explicit dimensions disable AutoSize unless autoSize=true. Create the document first."
+                },
+                "orientation": {
+                  "enum": [
+                    "Portrait",
+                    "Landscape",
+                    null
+                  ],
+                  "description": "Page orientation; addPage/updatePage only. Create the document first."
+                },
+                "autoSize": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ],
+                  "description": "Page-level native AutoSize; addPage/updatePage only. true enables it, false disables it. Omit or pass null to preserve the existing/template setting unless dimensions are supplied, which disable AutoSize by default. With dimensions and true, dimensions are applied first, then AutoSize is enabled and Visio may resize the page. Orientation alone does not disable AutoSize."
+                },
+                "background": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "assignBackground": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "position": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "renamePage"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {},
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "updatePage"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {
+                "widthIn": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "exclusiveMinimum": 0,
+                  "description": "Page width in inches; addPage/updatePage only. Explicit dimensions disable AutoSize unless autoSize=true. Create the document first."
+                },
+                "heightIn": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "exclusiveMinimum": 0,
+                  "description": "Page height in inches; addPage/updatePage only. Explicit dimensions disable AutoSize unless autoSize=true. Create the document first."
+                },
+                "orientation": {
+                  "enum": [
+                    "Portrait",
+                    "Landscape",
+                    null
+                  ],
+                  "description": "Page orientation; addPage/updatePage only. Create the document first."
+                },
+                "autoSize": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ],
+                  "description": "Page-level native AutoSize; addPage/updatePage only. true enables it, false disables it. Omit or pass null to preserve the existing/template setting unless dimensions are supplied, which disable AutoSize by default. With dimensions and true, dimensions are applied first, then AutoSize is enabled and Visio may resize the page. Orientation alone does not disable AutoSize."
+                },
+                "background": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ]
+                },
+                "assignBackground": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "position": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 0
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "deletePage"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {},
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "clearPage"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {},
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "activatePage"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {},
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "listThemes"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {},
+              "additionalProperties": false
+            }
+          }
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "action": {
+              "const": "setTheme"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "options": {
+              "properties": {
+                "theme": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "For setTheme, copy an exact themes[].name returned by listThemes for the same diagramId; do not guess theme or color names. Applied to all foreground pages. NoTheme requires themeSource='user'."
+                },
+                "themeSource": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    ]
+  },
+  "content_search": {
+    "type": "object",
+    "properties": {
+      "keyword": {
+        "description": "Query: 'truck', 'serv*' (prefix), or 'router~' (fuzzy). Case-insensitive. May be empty when type is 'stencil' or 'template' to enumerate files.",
+        "type": "string",
+        "default": ""
+      },
+      "type": {
+        "description": "What to return: 'shape' (masters, default), 'stencil', 'template', or 'any'.",
+        "type": "string",
+        "default": "shape"
+      },
+      "stencil": {
+        "description": "Optional: restrict shape results to one stencil or template (file name, base name, display name, or full indexed path; not a .vsdx diagram). Unindexed paths are not imported: place custom files in a registered Visio My Shapes, stencil or template location and call manage_visio action='update_index' first. Stale local paths recover only a unique indexed filename. With an empty `keyword` this enumerates that file's masters.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "default": null
+      },
+      "count": {
+        "description": "Max results to return. Default 10.",
+        "type": "integer",
+        "default": 10
+      },
+      "offset": {
+        "description": "Zero-based offset for paginating scoped masters or empty-keyword file enumeration. Pass the returned `nextOffset` to fetch the next page. Ignored for ranked searches.",
+        "type": "integer",
+        "default": 0
+      },
+      "synonyms": {
+        "description": "Optional alternate terms to broaden retrieval when `keyword` returns a low-confidence top hit. ';'- or ','-delimited (e.g. \"barcode scanner;handheld terminal\"). Each term is searched and per-master scores are MERGED by max, so a master that strongly matches ANY term surfaces at its true confidence instead of being diluted. The CALLER supplies domain synonyms; the server does the mechanical merge and single re-rank. Omit for a normal single-term search.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "default": null
+      }
+    }
+  },
+  "validate_diagram": {
+    "type": "object",
+    "properties": {
+      "diagramId": {
+        "description": "Required session-scoped retained document id returned by manage_document action='open' or 'create'. Validates live state, including unsaved changes; never opens or reopens the drawing.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "default": null
+      },
+      "options": {
+        "description": "Optional validate options: { pages? (limit to these page names/indices), shapeIds? (logical Visual Model IDs; retain findings involving at least one selected shape), includeOcclusion? (default true; set false to skip CONNECTOR_OCCLUSION detection) }.",
+        "default": null
+      },
+      "codes": {
+        "description": "Optional comma-separated finding codes to return, e.g. 'OVERLAP,TEXT_OVERFLOW'. Filters before the 30-record cap, so it is how you retrieve detail for a code that the unfiltered call omitted. counts always reflects the complete unfiltered set.",
+        "type": [
+          "string",
+          "null"
+        ],
+        "default": null
+      },
+      "offset": {
+        "description": "Optional zero-based index into the stable diversity-preserving matched sequence, for paging past the 30-record cap. Applied after codes; follow nextOffset.",
+        "type": [
+          "integer",
+          "null"
+        ],
+        "default": null
+      }
+    }
+  },
+  "manage_visio": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "action"
+    ],
+    "properties": {
+      "action": {
+        "type": "string",
+        "enum": [
+          "open",
+          "close",
+          "update_index"
+        ],
+        "description": "Open before COM work unless manage_document action='open' or 'create' does it for you; reuse the live instance. Duplicate open is idempotent, returns the same instanceId and preserves documents. close preflights all live documents, closes saved retained documents and quits only the server-owned application. Unsaved documents leave Visio open with requiresConfirmation=true and warnings, not an error; save or explicitly close them with discard consent first. update_index refreshes stencil locations without Visio open."
+      }
+    }
+  }
+}

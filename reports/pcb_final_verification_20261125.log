@@ -1,0 +1,224 @@
+﻿=== FINAL VERIFICATION 2026-11-25T21:30:14.0852109+07:00 ===
+
+=== carrier DRC ===
+RUN D:\Projects\Zed\SMART-PLUG-V2\tools\kicad\bin\kicad-cli.exe pcb drc --output D:\Projects\Zed\SMART-PLUG-V2\reports\kicad\drc.json D:\Projects\Zed\SMART-PLUG-V2\hardware\kicad\smartplug.kicad_pcb
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to D:/Projects/Zed/SMART-PLUG-V2/reports/kicad/drc.json
+DRC violations: 0 (routed SELV carrier)
+exit_code=0
+
+=== PSU DRC/export ===
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to D:/Projects/Zed/SMART-PLUG-V2/reports/kicad/psu_drc.json
+Plotted to 'D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\psu\Gerber\psu_rev_d-F_Cu.gtl'.
+Plotted to 'D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\psu\Gerber\psu_rev_d-B_Cu.gbl'.
+Plotted to 'D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\psu\Gerber\psu_rev_d-F_Silkscreen.gto'.
+Plotted to 'D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\psu\Gerber\psu_rev_d-B_Silkscreen.gbo'.
+Plotted to 'D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\psu\Gerber\psu_rev_d-Edge_Cuts.gm1'.
+Created file 'D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\psu\Drill\psu_rev_d.drl'
+Created file 'D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\psu\Drill\psu_rev_d-drl_map.pdf'.
+Done.
+Wrote position data to 'D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\psu\POSITION.csv'.
+RUN D:\Projects\Zed\SMART-PLUG-V2\tools\kicad\bin\kicad-cli.exe pcb drc --format json --output D:\Projects\Zed\SMART-PLUG-V2\reports\kicad\psu_drc.json D:\Projects\Zed\SMART-PLUG-V2\hardware\kicad\psu_rev_d.kicad_pcb
+PSU DRC violations: 0; unconnected: 0
+RUN D:\Projects\Zed\SMART-PLUG-V2\tools\kicad\bin\kicad-cli.exe pcb export gerbers -o D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\psu\Gerber -l F.Cu,B.Cu,F.SilkS,B.SilkS,Edge.Cuts D:\Projects\Zed\SMART-PLUG-V2\hardware\kicad\psu_rev_d.kicad_pcb
+RUN D:\Projects\Zed\SMART-PLUG-V2\tools\kicad\bin\kicad-cli.exe pcb export drill -o D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\psu\Drill --generate-map --map-format pdf D:\Projects\Zed\SMART-PLUG-V2\hardware\kicad\psu_rev_d.kicad_pcb
+RUN D:\Projects\Zed\SMART-PLUG-V2\tools\kicad\bin\kicad-cli.exe pcb export pos -o D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\psu\POSITION.csv --format csv --units mm --side both D:\Projects\Zed\SMART-PLUG-V2\hardware\kicad\psu_rev_d.kicad_pcb
+PSU Gerber/drill/POS present: True
+exit_code=0
+
+=== path audit ===
+python.exe : Adding duplicate image handler for 'PNG file'
+At line:1 char:729
++ ... c2"; $out = & tools\kicad\bin\python.exe scripts\audit_pcb_paths.py 2 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Adding duplicat... for 'PNG file':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Adding duplicate image handler for 'JPEG file'
+Adding duplicate image handler for 'TIFF file'
+Adding duplicate image handler for 'GIF file'
+Adding duplicate image handler for 'PNM file'
+Adding duplicate image handler for 'PCX file'
+Adding duplicate image handler for 'IFF file'
+Adding duplicate image handler for 'Windows icon file'
+Adding duplicate image handler for 'Windows cursor file'
+Adding duplicate image handler for 'Windows animated cursor file'
+Adding duplicate image handler for 'TGA file'
+Adding duplicate image handler for 'XPM file'
+Adding duplicate image handler for 'WebP file'
+{
+  "generated_at": "2026-11-25",
+  "status": "PASS",
+  "limitations": [
+    "Digital continuity/net audit only; not a creepage, hipot, or safety proof.",
+    "Expected nets are documented design intent, not an independent schematic netlist.",
+    "Unused header pins and NC pins are allowed to be netless; they are not failures."
+  ],
+  "boards": [
+    {
+      "board": "psu",
+      "file": "hardware\\kicad\\psu_rev_d.kicad_pcb",
+      "status": "PASS",
+      "expected_nets": [
+        "+5V",
+        "+5V_PRE",
+        "GND",
+        "L_FUSED",
+        "L_IN",
+        "L_LOAD",
+        "N_MAINS"
+      ],
+      "actual_nets": [
+        "+5V",
+        "+5V_PRE",
+        "GND",
+        "L_FUSED",
+        "L_IN",
+        "L_LOAD",
+        "N_MAINS"
+      ],
+      "footprints": 19,
+      "pads": 34,
+      "tracks": 37,
+      "vias": 6,
+      "zones": [],
+      "unconnected_count": 0,
+      "net_pad_counts": {
+        "+5V": 7,
+        "+5V_PRE": 2,
+        "GND": 7,
+        "L_FUSED": 3,
+        "L_IN": 2,
+        "L_LOAD": 3,
+        "N_MAINS": 4
+      },
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "board": "carrier",
+      "file": "hardware\\kicad\\smartplug.kicad_pcb",
+      "status": "PASS",
+      "expected_nets": [
+        "+3V3",
+        "+5V",
+        "+5V_IN",
+        "BUTTON",
+        "GND",
+        "PZEM_RX_3V3",
+        "PZEM_RX_5V",
+        "PZEM_TX_3V3",
+        "PZEM_TX_5V",
+        "RELAY_CTRL",
+        "RELAY_GATE",
+        "RELAY_IN"
+      ],
+      "actual_nets": [
+        "+3V3",
+        "+5V",
+        "+5V_IN",
+        "BUTTON",
+        "GND",
+        "PZEM_RX_3V3",
+        "PZEM_RX_5V",
+        "PZEM_TX_3V3",
+        "PZEM_TX_5V",
+        "RELAY_CTRL",
+        "RELAY_GATE",
+        "RELAY_IN"
+      ],
+      "footprints": 29,
+      "pads": 104,
+      "tracks": 101,
+      "vias": 15,
+      "zones": [
+        {
+          "net": "GND",
+          "layer": "B.Cu",
+          "filled": true
+        }
+      ],
+      "unconnected_count": 0,
+      "net_pad_counts": {
+        "+3V3": 3,
+        "+5V": 7,
+        "+5V_IN": 2,
+        "BUTTON": 4,
+        "GND": 24,
+        "PZEM_RX_3V3": 3,
+        "PZEM_RX_5V": 2,
+        "PZEM_TX_3V3": 2,
+        "PZEM_TX_5V": 2,
+        "RELAY_CTRL": 2,
+        "RELAY_GATE": 5,
+        "RELAY_IN": 3
+      },
+      "issues": [],
+      "warnings": []
+    }
+  ]
+}
+exit_code=0
+
+=== connectivity ===
+{
+  "pe_path": "PASS",
+  "relay_contacts_separate": "PASS",
+  "relay_coil_selv": "PASS",
+  "pzem_isolation": "PASS",
+  "mains_selv_separation": "PASS",
+  "gpio_crosscheck": "PASS",
+  "bom_crosscheck": "PASS",
+  "overall_status": "PASS"
+}
+exit_code=0
+
+=== validate_psu ===
+python.exe : Adding duplicate image handler for 'PNG file'
+At line:1 char:1311
++ ... c4"; $out = & tools\kicad\bin\python.exe scripts\validate_psu.py 2>&1 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Adding duplicat... for 'PNG file':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Adding duplicate image handler for 'JPEG file'
+Adding duplicate image handler for 'TIFF file'
+Adding duplicate image handler for 'GIF file'
+Adding duplicate image handler for 'PNM file'
+Adding duplicate image handler for 'PCX file'
+Adding duplicate image handler for 'IFF file'
+Adding duplicate image handler for 'Windows icon file'
+Adding duplicate image handler for 'Windows cursor file'
+Adding duplicate image handler for 'Windows animated cursor file'
+Adding duplicate image handler for 'TGA file'
+Adding duplicate image handler for 'XPM file'
+Adding duplicate image handler for 'WebP file'
+{
+  "status": "PASS",
+  "board": "hardware/kicad/psu_rev_d.kicad_pcb",
+  "board_size_mm": [
+    50.1,
+    65.1
+  ],
+  "nets": [
+    "+5V",
+    "+5V_PRE",
+    "GND",
+    "L_FUSED",
+    "L_IN",
+    "L_LOAD",
+    "N_MAINS"
+  ],
+  "footprints": 13,
+  "issues": [],
+  "limitations": [
+    "Static net/width check only; DRC does not prove creepage or hipot.",
+    "HLK-5M05 footprint is custom (KiCad-official geometry), not sample-verified.",
+    "Fuse/MOV/TCO/terminal/JST ratings are not verified by this script.",
+    "No physical mains test was performed."
+  ]
+}
+exit_code=0

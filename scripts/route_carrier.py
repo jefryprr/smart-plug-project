@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Grid-router for the REV_D_CORE_ONLY SELV carrier.
 
+HISTORICAL NOTE (2026-11-28): the checked-in
+`hardware/kicad/smartplug.kicad_pcb` is the FAB_RULES_2026-11-28 source
+(0.50 mm clearance, 0.80 mm drill, 0.40/0.60 mm tracks, via 1.10/0.80).
+This router uses 0.15/0.20 mm clearance and 0.40 mm vias; do not run it over
+the checked-in board. Port the new rules and via keepout before reusing it.
+
 This is deliberately a simple two-layer Manhattan router, not a production
 autorouter. It exists to produce a coherent routed prototype carrier and to
 surface unroutable placement early. DRC and engineering review are still
@@ -338,6 +344,23 @@ def add_gnd_vias(board):
                 board.Add(via)
 
 
+def remove_zero_length_tracks(board, eps_mm: float = 0.01) -> int:
+    """Drop zero-length track stubs created at via transitions."""
+    removed = 0
+    for item in list(board.GetTracks()):
+        if isinstance(item, pcbnew.PCB_VIA):
+            continue
+        start, end = item.GetStart(), item.GetEnd()
+        length = math.hypot(
+            pcbnew.ToMM(end.x - start.x),
+            pcbnew.ToMM(end.y - start.y),
+        )
+        if length < eps_mm:
+            board.Remove(item)
+            removed += 1
+    return removed
+
+
 def main():
     board = pcbnew.LoadBoard(str(BOARD_PATH))
     router = Router(board)
@@ -356,6 +379,8 @@ def main():
         board.GetDesignSettings().m_NetSettings.GetNetClassByName("Default").SetClearance(pcbnew.FromMM(0.15))
     except Exception:
         pass
+    removed = remove_zero_length_tracks(board)
+    print(f"removed {removed} zero-length track stubs")
     pcbnew.SaveBoard(str(BOARD_PATH), board)
     # Re-open and set the default netclass clearance to 0.15 mm. Setting it
     # before the first SaveBoard can be overwritten by KiCad's board setup.

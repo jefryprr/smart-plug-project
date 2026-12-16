@@ -1,0 +1,22 @@
+🎚 **ESP32-S3-DevKit C ESP32 S3 N16R8 Development Board WiFi + Bluetooth**
+4 variants | Port Antena × Kaki Pin
+
+1. **Dengan Port Antena,Belum Disolder**
+   💰 Rp113.000
+   ✅ In stock | 🆔 model_id: `361024104187`
+
+2. **Tanpa Port Antena,Disolder**
+   💰 Rp117.114
+   ❌ Out of stock | 🆔 model_id: `361024104188`
+
+3. **Tanpa Port Antena,Belum Disolder**
+   💰 Rp110.000
+   ✅ In stock | 🆔 model_id: `361024104189`
+
+4. **Dengan Port Antena,Disolder**
+   💰 Rp117.114
+   ❌ Out of stock | 🆔 model_id: `361024104186`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/1555409167/53807075175

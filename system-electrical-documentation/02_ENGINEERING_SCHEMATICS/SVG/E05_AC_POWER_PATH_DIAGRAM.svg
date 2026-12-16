@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594.0mm" height="420.0mm" viewBox="0 0 594.0 420.0">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="18" y="24" font-family="Arial, Helvetica, sans-serif" font-size="4.6" font-weight="bold" fill="#000000" text-anchor="start">AC POWER PATH DIAGRAM</text>
+<text x="18" y="31" font-family="Arial, Helvetica, sans-serif" font-size="2.3" font-weight="normal" fill="#000000" text-anchor="start">Verified PCB nets + harness design intent. Not a creepage/clearance approval.</text>
+<text x="18" y="37" font-family="Arial, Helvetica, sans-serif" font-size="2.3" font-weight="bold" fill="#800000" text-anchor="start">230 VAC — LETHAL — QUALIFIED PERSONNEL ONLY</text>
+<rect x="30" y="60" width="60" height="30" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="60.0" y="73.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">P1 plug</text>
+<text x="60.0" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">L/N/PE</text>
+<rect x="110" y="60" width="60" height="30" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="140.0" y="73.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">TB1</text>
+<text x="140.0" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">N/L</text>
+<rect x="190" y="60" width="55" height="30" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="217.5" y="73.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">F1</text>
+<text x="217.5" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">6.3A</text>
+<rect x="265" y="60" width="55" height="30" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="292.5" y="73.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">MOV1</text>
+<text x="292.5" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">L-N shunt</text>
+<rect x="340" y="60" width="55" height="30" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="367.5" y="73.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">TF1</text>
+<text x="367.5" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">TCO 96C</text>
+<rect x="415" y="60" width="55" height="30" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="442.5" y="73.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">TB2</text>
+<text x="442.5" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">N/L</text>
+<rect x="490" y="60" width="55" height="30" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="517.5" y="73.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">K1</text>
+<text x="517.5" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">COM/NO</text>
+<rect x="565" y="60" width="45" height="30" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="587.5" y="73.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">X1</text>
+<text x="587.5" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">L/N/PE</text>
+<polyline points="90,75 110,75" fill="none" stroke="#000000" stroke-width="0.35"/>
+<polyline points="170,75 190,75" fill="none" stroke="#000000" stroke-width="0.35"/>
+<polyline points="245,75 265,75" fill="none" stroke="#000000" stroke-width="0.35"/>
+<polyline points="320,75 340,75" fill="none" stroke="#000000" stroke-width="0.35"/>
+<polyline points="395,75 415,75" fill="none" stroke="#000000" stroke-width="0.35"/>
+<polyline points="470,75 490,75" fill="none" stroke="#000000" stroke-width="0.35"/>
+<polyline points="545,75 565,75" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="100" y="71" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="middle">L_IN</text>
+<text x="180" y="71" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="middle">L_IN</text>
+<text x="255" y="71" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="middle">L_FUSED</text>
+<text x="330" y="71" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="middle">L_FUSED</text>
+<text x="405" y="71" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="middle">L_LOAD</text>
+<text x="480" y="71" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="middle">L_LOAD</text>
+<text x="555" y="71" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="middle">LOAD_L</text>
+<polyline points="80,90 80,110 585,110" fill="none" stroke="#000000" stroke-width="0.35"/>
+<polyline points="140,90 140,110" fill="none" stroke="#000000" stroke-width="0.35"/>
+<polyline points="280,90 280,110" fill="none" stroke="#000000" stroke-width="0.35"/>
+<polyline points="440,90 440,110" fill="none" stroke="#000000" stroke-width="0.35"/>
+<polyline points="520,90 520,110" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="100" y="107" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000080" text-anchor="start">N_MAINS</text>
+<text x="300" y="107" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000080" text-anchor="start">N_MAINS</text>
+<text x="480" y="107" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000080" text-anchor="start">N_MAINS</text>
+<text x="540" y="107" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000080" text-anchor="start">LOAD_N</text>
+<polyline points="280,75 280,120" fill="none" stroke="#000000" stroke-width="0.35"/>
+<rect x="255" y="120" width="50" height="25" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="280.0" y="131.0" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">MOV1</text>
+<text x="280.0" y="136.5" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">10D271K</text>
+<polyline points="280,145 280,160 200,160 200,110" fill="none" stroke="#000000" stroke-width="0.35"/>
+<circle cx="200" cy="110" r="0.8" fill="#000000" stroke="#000000" stroke-width="0.1"/>
+<polyline points="50,90 50,160 80,160" fill="none" stroke="#000000" stroke-width="0.35"/>
+<rect x="30" y="160" width="55" height="30" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="57.5" y="173.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">PE1</text>
+<text x="57.5" y="179.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">chassis stud</text>
+<polyline points="85,175 565,175" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="120" y="171" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#006000" text-anchor="start">PE — never switched or fused</text>
+<text x="500" y="171" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#006000" text-anchor="start">X1 PE</text>
+<line x1="235" y1="45" x2="235" y2="210" stroke="#800000" stroke-width="0.5" stroke-dasharray="3 2"/>
+<text x="238" y="50" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#800000" text-anchor="start">mains/SELV boundary is NOT proven</text>
+<text x="18" y="240" font-family="Arial, Helvetica, sans-serif" font-size="2.4" font-weight="bold" fill="#000000" text-anchor="start">NOTES</text>
+<text x="18" y="248" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">F1 is a 6.3 A time-lag fuse in a BLX-A holder; continuous rating is derated to 6 A, not 8 A.</text>
+<text x="18" y="254" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">MOV1 is across L-N after F1, before TF1. A failed MOV is cleared by F1.</text>
+<text x="18" y="260" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">TF1 is a one-shot 96 C TCO in the L path after MOV1; it removes both load and HLK input.</text>
+<text x="18" y="266" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">TB2 L/N feed K1 COM1/COM2 and the PZEM L/N sense. K1 NO1/NO2 feed X1 L/N.</text>
+<text x="18" y="272" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">PE is a dedicated chassis stud, not on the PSU PCB. PE continuity and hipot are not tested.</text>
+<rect x="10" y="10" width="574.0" height="400.0" fill="none" stroke="#000000" stroke-width="0.6"/>
+<rect x="15" y="15" width="564.0" height="390.0" fill="none" stroke="#000000" stroke-width="0.25"/>
+<line x1="85.5" y1="10" x2="85.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="85.5" y1="405.0" x2="85.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="85.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">1</text>
+<line x1="156.0" y1="10" x2="156.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="156.0" y1="405.0" x2="156.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="156.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">2</text>
+<line x1="226.5" y1="10" x2="226.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="226.5" y1="405.0" x2="226.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="226.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">3</text>
+<line x1="297.0" y1="10" x2="297.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="297.0" y1="405.0" x2="297.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="297.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">4</text>
+<line x1="367.5" y1="10" x2="367.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="367.5" y1="405.0" x2="367.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="367.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">5</text>
+<line x1="438.0" y1="10" x2="438.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="438.0" y1="405.0" x2="438.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="438.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">6</text>
+<line x1="508.5" y1="10" x2="508.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="508.5" y1="405.0" x2="508.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="508.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">7</text>
+<line x1="10" y1="112.5" x2="15" y2="112.5" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="112.5" x2="584.0" y2="112.5" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="113.3" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<line x1="10" y1="210.0" x2="15" y2="210.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="210.0" x2="584.0" y2="210.0" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="210.8" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">B</text>
+<line x1="10" y1="307.5" x2="15" y2="307.5" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="307.5" x2="584.0" y2="307.5" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="308.3" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">C</text>
+<rect x="399.0" y="367.0" width="180" height="38" fill="none" stroke="#000000" stroke-width="0.5"/>
+<line x1="399.0" y1="367.0" x2="579.0" y2="367.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="375.0" x2="579.0" y2="375.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="383.0" x2="579.0" y2="383.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="391.0" x2="579.0" y2="391.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="397.0" x2="579.0" y2="397.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="405.0" x2="579.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="449.0" y1="367.0" x2="449.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="529.0" y1="367.0" x2="529.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<text x="401.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">PROJECT</text>
+<text x="451.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="bold" fill="#000000" text-anchor="start">SMART-PLUG-V2</text>
+<text x="531.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">DWG</text>
+<text x="531.0" y="395.0" font-family="Arial, Helvetica, sans-serif" font-size="2.2" font-weight="bold" fill="#000000" text-anchor="start">E05</text>
+<text x="401.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">TITLE</text>
+<text x="451.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="bold" fill="#000000" text-anchor="start">AC_POWER_PATH_DIAGRAM</text>
+<text x="401.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">REV</text>
+<text x="451.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">A</text>
+<text x="531.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">SHEET 1/1</text>
+<text x="401.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">DATE</text>
+<text x="451.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">2026-12-06</text>
+<text x="531.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">A3</text>
+<text x="401.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">STATUS</text>
+<text x="451.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#800000" text-anchor="start">PROVISIONAL / ENGINEERING HOLD</text>
+<text x="531.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">PREPARED BY: automated</text>
+</svg>

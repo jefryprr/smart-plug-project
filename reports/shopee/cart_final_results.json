@@ -1,0 +1,27 @@
+[
+  {
+    "label": "BLX-A holder",
+    "ok": false,
+    "message": "added 0/2 one-by-one"
+  },
+  {
+    "label": "Header 1x40",
+    "ok": false,
+    "message": "added 0/2 one-by-one"
+  },
+  {
+    "label": "M4x16 truss head",
+    "ok": false,
+    "message": "added 0/6 one-by-one"
+  },
+  {
+    "label": "Star washer M4",
+    "ok": false,
+    "message": "added 0/2 one-by-one"
+  },
+  {
+    "label": "100k 0805",
+    "ok": false,
+    "message": "added 0/10 one-by-one"
+  }
+]

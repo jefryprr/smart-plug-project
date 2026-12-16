@@ -1,0 +1,57 @@
+{
+  "project": "SMART-PLUG-V2",
+  "revision": "REV_D_CORE_ONLY",
+  "date": "2026-12-06",
+  "files": [
+    {
+      "path": "hardware/kicad/smartplug.kicad_pcb",
+      "sha256": "baeef30f1bf0ff1bb7ddfb49a8c64d37312be24931f3f63243361bbc8676befe",
+      "size": 241306
+    },
+    {
+      "path": "hardware/kicad/psu_rev_d.kicad_pcb",
+      "sha256": "b02657feeb968879c1f470fd06be188e7b6bb1a174d19f154d1c0badc5f91f4e",
+      "size": 109785
+    },
+    {
+      "path": "hardware/kicad/smartplug.kicad_sch",
+      "sha256": "83d72999d41fe3732ad258273a87780927986e9a251595d1bb33165c5d4ed4f2",
+      "size": 4478
+    },
+    {
+      "path": "hardware/kicad/psu_rev_d.kicad_pro",
+      "sha256": "a719f611d9457731dd2a6a3b4dcce674923eb71f57ef3abda6c245b0caad3a49",
+      "size": 9840
+    },
+    {
+      "path": "firmware/main/board_config.h",
+      "sha256": "3540fc9674b9d71ac8b712f7a9233e818b7884a4b27805895906083ba43ca795",
+      "size": 2267
+    },
+    {
+      "path": "hardware/carrier/netlist.csv",
+      "sha256": "56ebcc8c582e1126abfc340b6c6b1096845a195aca91f44b49c018a12e82cee0",
+      "size": 4273
+    },
+    {
+      "path": "hardware/psu/netlist.csv",
+      "sha256": "803620f85c3338f7b15b55cf2f111b421b3c4893cbea9293b3683d8472413ae9",
+      "size": 1215
+    },
+    {
+      "path": "hardware/wiring/main_harness.yaml",
+      "sha256": "8e4ac92042dd2ab839cd61eaa7eb8fe51bf13c0402ac0e9f3cc6fa9267fc6075",
+      "size": 2731
+    },
+    {
+      "path": "hardware/wiring/metering_harness.yaml",
+      "sha256": "d88c4fdb40877526b793a9ac00cba6eb0201544cd6ea250235c73b6794c28d7c",
+      "size": 1737
+    },
+    {
+      "path": "bom/BOM_MASTER.csv",
+      "sha256": "d7f66993845c62d1b458c8a7097a303d2937b1429ca1081958c5d2891182bce1",
+      "size": 28550
+    }
+  ]
+}

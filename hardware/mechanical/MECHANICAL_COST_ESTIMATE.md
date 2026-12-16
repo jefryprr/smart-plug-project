@@ -6,12 +6,15 @@
 
 | Item | Estimate (IDR) | Note |
 |---|---:|---|
-| Lid gasket, 1.0 mm silicone/EPDM, 216 x 116 frame | 5,000 | Cut from sheet; exact material/UL rating TBD |
+| Lid gasket, 1.0 mm silicone/EPDM, 218 x 118 / 212 x 112 frame | 5,000 | Cut from sheet; exact material/UL rating TBD |
 | 3D-printed PSU bracket 50 x 65 | 3,000 | Filament/time share |
 | 3D-printed PZEM bracket 37 x 80 | 3,000 | Filament/time share |
-| 3D-printed relay shelf 55 x 28 | 4,000 | Filament/time share |
-| 3D-printed USB service cover | 3,000 | Printed with gasket lip |
-| 3D-printed DevKit reverse-insertion key | 2,000 | Printed bracket, 2x M3 |
+| 3D-printed relay L-shelf 56 x 60.5 | 4,500 | Filament/time share |
+| 3D-printed USB service cover 40 x 26 | 3,000 | Printed with lip |
+| 3D-printed DevKit reverse-insertion key | 2,000 | Left-wall bracket, 2x M3 |
+| 3D-printed button plunger 56.9 mm | 1,500 | Replaces the purchased 15 mm cap |
+| 3D-printed RGB light pipe (optional) | 1,500 | Clear/translucent material |
+| 4x printed M3 carrier spacer | 500 | Prevents M3x8 bottoming |
 | M4 x 16 socket screws (4 pcs) | 4,000 | Estimated; not a quote |
 | Thermal pad / barrier piece | 3,000 | Flame-retardant grade TBD |
 | Safety/rating label | 2,000 | Already in electronics BOM as E-042; listed for completeness |

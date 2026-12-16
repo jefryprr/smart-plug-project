@@ -1,0 +1,189 @@
+[
+  {
+    "connector_id": "OFFBOARD:P1",
+    "easyeda_designator": "P1",
+    "board": "OFFBOARD",
+    "category": "AC input connector",
+    "device": "XH2.54-3P",
+    "pin_count": 5,
+    "page": "S01_AC_INPUT_PROTECTION",
+    "status": "DOCUMENTED-EXTERNAL",
+    "note": "Physical plug model not measured."
+  },
+  {
+    "connector_id": "OFFBOARD:PE1",
+    "easyeda_designator": "PE1",
+    "board": "OFFBOARD",
+    "category": "Protective earth terminal",
+    "device": "TP-橘色测试点",
+    "pin_count": 1,
+    "page": "S01_AC_INPUT_PROTECTION",
+    "status": "DOCUMENTED-EXTERNAL",
+    "note": "PE path not continuity-tested."
+  },
+  {
+    "connector_id": "PSU:TB1",
+    "easyeda_designator": "TB1",
+    "board": "PSU",
+    "category": "Mains terminal block",
+    "device": "KF129-5.08-2P",
+    "pin_count": 2,
+    "page": "S01_AC_INPUT_PROTECTION",
+    "status": "PROVISIONAL",
+    "note": "KF129 fit/rating unverified."
+  },
+  {
+    "connector_id": "PSU:TB2",
+    "easyeda_designator": "TB2",
+    "board": "PSU",
+    "category": "Mains terminal block",
+    "device": "KF129-5.08-2P",
+    "pin_count": 2,
+    "page": "S01_AC_INPUT_PROTECTION",
+    "status": "PROVISIONAL",
+    "note": "KF129 fit/rating unverified."
+  },
+  {
+    "connector_id": "OFFBOARD:X1",
+    "easyeda_designator": "X1",
+    "board": "OFFBOARD",
+    "category": "AC output connector",
+    "device": "XH2.54-3P",
+    "pin_count": 5,
+    "page": "S01_AC_INPUT_PROTECTION",
+    "status": "DOCUMENTED-EXTERNAL",
+    "note": "Physical socket model not measured."
+  },
+  {
+    "connector_id": "PSU:J5",
+    "easyeda_designator": "J5_PSU",
+    "board": "PSU",
+    "category": "Connector",
+    "device": "XH2.54-2P",
+    "pin_count": 4,
+    "page": "S03_DC_DISTRIBUTION",
+    "status": "PROVISIONAL",
+    "note": ""
+  },
+  {
+    "connector_id": "PSU:J6",
+    "easyeda_designator": "J6_PSU",
+    "board": "PSU",
+    "category": "Connector",
+    "device": "XH2.54-2P",
+    "pin_count": 4,
+    "page": "S03_DC_DISTRIBUTION",
+    "status": "PROVISIONAL",
+    "note": ""
+  },
+  {
+    "connector_id": "PSU:J7",
+    "easyeda_designator": "J7_PSU",
+    "board": "PSU",
+    "category": "Connector",
+    "device": "XH2.54-2P",
+    "pin_count": 4,
+    "page": "S03_DC_DISTRIBUTION",
+    "status": "PROVISIONAL",
+    "note": "OUT3 conditional on PZEM batch/hipot."
+  },
+  {
+    "connector_id": "CARRIER:J8",
+    "easyeda_designator": "J8",
+    "board": "CARRIER",
+    "category": "Connector",
+    "device": "XH2.54-2P",
+    "pin_count": 4,
+    "page": "S04_CARRIER_POWER",
+    "status": "PROVISIONAL",
+    "note": ""
+  },
+  {
+    "connector_id": "CARRIER:J1A",
+    "easyeda_designator": "J1A",
+    "board": "CARRIER",
+    "category": "Socket",
+    "device": "YXY-PZ2.54-1X22PIN-DIP",
+    "pin_count": 22,
+    "page": "S05_ESP32_MAPPING",
+    "status": "PROVISIONAL",
+    "note": "Socket fit/reverse insertion key unverified."
+  },
+  {
+    "connector_id": "CARRIER:J1B",
+    "easyeda_designator": "J1B",
+    "board": "CARRIER",
+    "category": "Socket",
+    "device": "YXY-PZ2.54-1X22PIN-DIP",
+    "pin_count": 22,
+    "page": "S05_ESP32_MAPPING",
+    "status": "PROVISIONAL",
+    "note": "Socket fit/reverse insertion key unverified."
+  },
+  {
+    "connector_id": "OFFBOARD:U2",
+    "easyeda_designator": "U2",
+    "board": "OFFBOARD",
+    "category": "Energy meter module",
+    "device": "XH2.54-8PIN",
+    "pin_count": 8,
+    "page": "S06_PZEM_MEASUREMENT",
+    "status": "DOCUMENTATION_DEFICIENT",
+    "note": "Pin order [L,N,CT,CT,5V,GND,TX,RX] is a project assumption; verify module marking."
+  },
+  {
+    "connector_id": "OFFBOARD:CT1",
+    "easyeda_designator": "CT1",
+    "board": "OFFBOARD",
+    "category": "Current transformer",
+    "device": "XH2.54-2P",
+    "pin_count": 4,
+    "page": "S06_PZEM_MEASUREMENT",
+    "status": "DOCUMENTED-EXTERNAL",
+    "note": "Orientation/ratio unverified."
+  },
+  {
+    "connector_id": "CARRIER:J2",
+    "easyeda_designator": "J2",
+    "board": "CARRIER",
+    "category": "Connector",
+    "device": "XH2.54-4P",
+    "pin_count": 6,
+    "page": "S06_PZEM_MEASUREMENT",
+    "status": "PROVISIONAL",
+    "note": "Pin 1 intentionally NC."
+  },
+  {
+    "connector_id": "CARRIER:J3",
+    "easyeda_designator": "J3",
+    "board": "CARRIER",
+    "category": "Connector",
+    "device": "XH2.54-4P",
+    "pin_count": 6,
+    "page": "S08_RELAY_DRIVER",
+    "status": "PROVISIONAL",
+    "note": "Pin 1 intentionally NC."
+  },
+  {
+    "connector_id": "OFFBOARD:K1",
+    "easyeda_designator": "K1",
+    "board": "OFFBOARD",
+    "category": "Relay module",
+    "device": "XH2.54-8PIN",
+    "pin_count": 8,
+    "page": "S09_OUTPUT_SWITCHING",
+    "status": "DOCUMENTATION_DEFICIENT",
+    "note": "Pin order [VCC,GND,IN1,IN2,COM1,NO1,COM2,NO2] is a project assumption; verify module."
+  },
+  {
+    "connector_id": "CARRIER:J6",
+    "easyeda_designator": "J6",
+    "board": "CARRIER",
+    "category": "Connector",
+    "device": "XH2.54-2P",
+    "pin_count": 4,
+    "page": "S10_BUTTON_UI",
+    "status": "PROVISIONAL",
+    "note": ""
+  }
+]

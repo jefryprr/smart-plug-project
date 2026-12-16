@@ -1,0 +1,29 @@
+STATUS: MECHANICAL PROTOTYPE ONLY
+=================================
+
+This folder contains 3D-printable plastic parts for the SMART-PLUG-V2
+enclosure, mechanical revision MECH_R2 (minimal print set).
+
+IT IS NOT A CERTIFIED ELECTRICAL ENCLOSURE.
+DO NOT USE IT FOR 230 VAC, MAINS WIRING, OR A FINISHED APPLIANCE.
+
+The print shop is only responsible for printing the STL files to the stated
+dimensions. The customer is responsible for engineering review, material
+verification, PE continuity, hipot/leakage, thermal, IP, creepage, and all
+safety testing before any mains use.
+
+Read PRINT_ORDER.pdf (or PRINT_ORDER.md/.txt) before printing.
+Print 00_TEST_FIRST_socket_coupon.stl first. If the actual socket can does not
+pass the 46.0 mm bore, stop and report the measured diameter.
+
+Files:
+  00_TEST_FIRST_socket_coupon.stl
+  01_body_bottom.stl
+  02_body_top.stl
+  03_relay_shelf.stl
+  04_button_plunger.stl
+  05_devkit_key.stl
+  PRINT_ORDER.pdf / .md / .txt
+  DIMENSION_BASIS.md
+  CHECKSUMS.sha256
+  REFERENCE/  (assembly STEP + verification JSON; NOT print files)

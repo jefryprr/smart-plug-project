@@ -1,0 +1,153 @@
+{
+  "generated_utc": "2026-12-06T03:53:57.956032+00:00",
+  "revision": "REV_D_CORE_ONLY / DOC-A",
+  "easyeda": {
+    "version": "EasyEDA Pro 4.1.105.0339a6cd",
+    "api": "eda 0.3.78",
+    "project_uuid_source": "47f041a287b471029c874bbc1afa7c7210ce00c375e7f11c6ecf1b5bcfbbe190",
+    "project_uuid_reopened": "422801e571c3d68ca1010358adff3b2ec6a42b3a607ecd54c28d7400dd9a57a8",
+    "schematic_documents": 1,
+    "schematic_sheets": 1,
+    "canvas_units": [
+      4676,
+      3304
+    ]
+  },
+  "coverage": {
+    "components": 46,
+    "symbol_pins": 225,
+    "mapped_pins": 134,
+    "intentional_nc_pins": 91,
+    "nets": 23,
+    "connectors": 17,
+    "cables": 16,
+    "native_stub_wires": 134,
+    "native_direct_link_wires": 7,
+    "native_wires_total_expected": 141,
+    "native_net_labels": 134,
+    "functional_zone_boundaries": 13,
+    "annotation_texts": 66
+  },
+  "netlist": {
+    "expected_mapped_pins": 134,
+    "actual_pins": 225,
+    "mismatch_count": 0,
+    "net_count": 23,
+    "result": "PASS"
+  },
+  "reopen": {
+    "pre_reopen": {
+      "pins": 225,
+      "mapped_pins": 134,
+      "nets": 23
+    },
+    "post_reopen": {
+      "pins": 225,
+      "mapped_pins": 134,
+      "nets": 23
+    },
+    "identical": true,
+    "diff_count": 0,
+    "project_uuid_source": "47f041a287b471029c874bbc1afa7c7210ce00c375e7f11c6ecf1b5bcfbbe190",
+    "project_uuid_reopened": "422801e571c3d68ca1010358adff3b2ec6a42b3a607ecd54c28d7400dd9a57a8",
+    "note": "Reopening a copied project folder assigns a new project UUID; schematic/page UUIDs and netlist are retained.",
+    "result": "PASS"
+  },
+  "equivalence_18page": {
+    "dataset_a": {
+      "name": "Previous 18-page native EasyEDA project (SMARTPLUG-V2-SYSTEM-EE-R5)",
+      "path": "system-electrical-documentation/06_SYSTEM_DATA/easyeda_netlist.json",
+      "components": 46,
+      "pins": 225,
+      "mapped_pins": 134,
+      "nets": 23
+    },
+    "dataset_b": {
+      "name": "Unified single-sheet native EasyEDA project (reopened copy)",
+      "path": "unified-system-schematic/03_CONNECTIVITY_DATA/easyeda_unified_netlist_reopened.json",
+      "components": 46,
+      "pins": 225,
+      "mapped_pins": 134,
+      "nets": 23
+    },
+    "endpoint_map_identical": true,
+    "net_endpoint_sets_identical": true,
+    "endpoint_diff_count": 0,
+    "endpoint_diff_sample": {},
+    "nets_only_in_previous": {},
+    "nets_only_in_unified": {},
+    "result": "PASS"
+  },
+  "drc": {
+    "errors": 0,
+    "warnings": 5,
+    "total": 5
+  },
+  "pdf": {
+    "path": "unified-system-schematic/01_MASTER_DRAWING/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.pdf",
+    "sha256": "ec07886093f3d18973a7e2bb6798a9282dba1b1351425fb9ef4e8eaa7b969949",
+    "page_count": 1,
+    "page_size_pt": [
+      3373.2,
+      2386.55
+    ],
+    "page_size_mm": [
+      1189.99,
+      841.92
+    ],
+    "text_chars": 10164,
+    "embedded_images": 0,
+    "vector_drawings": 1679,
+    "fonts": [
+      "Arial",
+      "Arial-Bold",
+      "Arial-BoldOblique",
+      "Arial-Oblique",
+      "ArialMT",
+      "Courier",
+      "Courier-Bold",
+      "Courier-BoldOblique",
+      "Courier-Oblique",
+      "Helvetica",
+      "Helvetica-Bold",
+      "Helvetica-BoldOblique",
+      "Helvetica-Oblique",
+      "SimSun",
+      "Symbol",
+      "Times-Bold",
+      "Times-BoldItalic",
+      "Times-Italic",
+      "Times-Roman",
+      "ZapfDingbats"
+    ],
+    "searchable_text": true
+  },
+  "svg": {
+    "path": "unified-system-schematic/01_MASTER_DRAWING/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.svg",
+    "sha256": "2ccd7173e570c89041c64f02cc4038f6cbb06ae25292c5354d79c149a89e6578",
+    "valid_xml": true,
+    "viewBox": "-10.5 -3314.5 4697 3325",
+    "width": "4697",
+    "height": "3325",
+    "chars": 406188,
+    "embedded_image_tags": 1,
+    "external_http_assets": 0
+  },
+  "png": {
+    "path": "unified-system-schematic/01_MASTER_DRAWING/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.png",
+    "sha256": "53e2d144eabfad0ab8e299c1bde4c6b6fa590f533a336f4af16b421e3b295e79",
+    "width": 14055,
+    "height": 9944,
+    "mode": "RGB",
+    "dpi": [
+      300,
+      300
+    ],
+    "estimated_dpi_from_pdf": 300.0
+  },
+  "issues": {
+    "inherited": 18,
+    "unified_specific": 9,
+    "total": 27
+  }
+}

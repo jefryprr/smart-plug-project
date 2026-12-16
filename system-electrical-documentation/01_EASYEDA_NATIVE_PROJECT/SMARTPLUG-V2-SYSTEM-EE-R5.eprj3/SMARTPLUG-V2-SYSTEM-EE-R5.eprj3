@@ -1,0 +1,249 @@
+{
+  "name": "SMARTPLUG-V2-SYSTEM-EE-R5",
+  "owner_uuid": "075e7d8348e64dbfbb44aca24b01cfa9",
+  "creator_uuid": "075e7d8348e64dbfbb44aca24b01cfa9",
+  "created_at": "2026-12-06 08:08:01",
+  "updated_at": "2026-12-06 08:08:01",
+  "modifier_uuid": "075e7d8348e64dbfbb44aca24b01cfa9",
+  "content": "SMART-PLUG-V2 complete system electrical schematic, reconstructed from PCB/firmware/harness evidence",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "281ad78a1d436d35",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "93988eb4b9a2beec": {
+        "uuid": "93988eb4b9a2beec",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "90a30bd9db32d579": {
+        "uuid": "90a30bd9db32d579",
+        "name": "Schematic1",
+        "board": "",
+        "source": "",
+        "version": "1796519465853",
+        "updateTime": 1796519465853
+      }
+    },
+    "sheets": {
+      "3b58aa7b987d5288": {
+        "uuid": "3b58aa7b987d5288",
+        "title": "S00_MASTER",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796519425808",
+        "updateTime": 1796519425808
+      },
+      "7d3bfbbbe84670fa": {
+        "uuid": "7d3bfbbbe84670fa",
+        "title": "S01_AC_INPUT_PROTECTION",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 2,
+        "source": "",
+        "version": "1796519433594",
+        "updateTime": 1796519433594
+      },
+      "00d7519d80edcf95": {
+        "uuid": "00d7519d80edcf95",
+        "title": "S02_PSU_BOARD",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 3,
+        "source": "",
+        "version": "1796519444344",
+        "updateTime": 1796519444344
+      },
+      "8c6d39ff1c59a053": {
+        "uuid": "8c6d39ff1c59a053",
+        "title": "S03_DC_DISTRIBUTION",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 4,
+        "source": "",
+        "version": "1796519445890",
+        "updateTime": 1796519445890
+      },
+      "2dcdabb064f50f6b": {
+        "uuid": "2dcdabb064f50f6b",
+        "title": "S04_CARRIER_POWER",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 5,
+        "source": "",
+        "version": "1796519447784",
+        "updateTime": 1796519447784
+      },
+      "24acbe0766d00094": {
+        "uuid": "24acbe0766d00094",
+        "title": "S05_ESP32_MAPPING",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 6,
+        "source": "",
+        "version": "1796519451291",
+        "updateTime": 1796519451291
+      },
+      "abe8bbd5a0f93afc": {
+        "uuid": "abe8bbd5a0f93afc",
+        "title": "S06_PZEM_MEASUREMENT",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 7,
+        "source": "",
+        "version": "1796519456342",
+        "updateTime": 1796519456342
+      },
+      "ae68a9d2d661302d": {
+        "uuid": "ae68a9d2d661302d",
+        "title": "S07_UART_LEVEL_INTERFACE",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 8,
+        "source": "",
+        "version": "1796519458933",
+        "updateTime": 1796519458933
+      },
+      "28c2b9d999aa6ad5": {
+        "uuid": "28c2b9d999aa6ad5",
+        "title": "S08_RELAY_DRIVER",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 9,
+        "source": "",
+        "version": "1796519460888",
+        "updateTime": 1796519460888
+      },
+      "f7be35434887c462": {
+        "uuid": "f7be35434887c462",
+        "title": "S09_OUTPUT_SWITCHING",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 10,
+        "source": "",
+        "version": "1796519461490",
+        "updateTime": 1796519461490
+      },
+      "ade483c851f65d6e": {
+        "uuid": "ade483c851f65d6e",
+        "title": "S10_BUTTON_UI",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 11,
+        "source": "",
+        "version": "1796519463011",
+        "updateTime": 1796519463011
+      },
+      "d3f4212e561fbc74": {
+        "uuid": "d3f4212e561fbc74",
+        "title": "S11_EXTERNAL_MODULES",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 12,
+        "source": "",
+        "version": "1796519464465",
+        "updateTime": 1796519464465
+      },
+      "3d99da3f0b8c25b3": {
+        "uuid": "3d99da3f0b8c25b3",
+        "title": "S12_INTERBOARD_CONNECTIVITY",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 13,
+        "source": "",
+        "version": "1796519465853",
+        "updateTime": 1796519465853
+      },
+      "68689c514fd6ef61": {
+        "uuid": "68689c514fd6ef61",
+        "title": "S13_CONNECTOR_PINOUT",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 14,
+        "source": "",
+        "version": "1796519465853",
+        "updateTime": 1796519465853
+      },
+      "a2ca10579e432a93": {
+        "uuid": "a2ca10579e432a93",
+        "title": "S14_CABLE_HARNESS",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 15,
+        "source": "",
+        "version": "1796519465853",
+        "updateTime": 1796519465853
+      },
+      "2fae948380d2b232": {
+        "uuid": "2fae948380d2b232",
+        "title": "S15_TEST_POINTS",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 16,
+        "source": "",
+        "version": "1796519465853",
+        "updateTime": 1796519465853
+      },
+      "768eb733ff7ce0c8": {
+        "uuid": "768eb733ff7ce0c8",
+        "title": "S16_UNRESOLVED_INTERFACES",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 17,
+        "source": "",
+        "version": "1796519465853",
+        "updateTime": 1796519465853
+      },
+      "ef9c984b490135b6": {
+        "uuid": "ef9c984b490135b6",
+        "title": "S17_PROPOSED_EXTENSIONS",
+        "schematic_uuid": "90a30bd9db32d579",
+        "zIndex": 18,
+        "source": "",
+        "version": "1796519465853",
+        "updateTime": 1796519465853
+      }
+    },
+    "pcbs": {
+      "8558a520a300441e": {
+        "uuid": "8558a520a300441e",
+        "title": "PCB1",
+        "board": "93988eb4b9a2beec",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796519284028",
+        "updateTime": 1796519284028
+      }
+    },
+    "panels": {
+      "b889d820baa8716b": {
+        "uuid": "b889d820baa8716b",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "075e7d8348e64dbfbb44aca24b01cfa9"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "281ad78a1d436d35",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

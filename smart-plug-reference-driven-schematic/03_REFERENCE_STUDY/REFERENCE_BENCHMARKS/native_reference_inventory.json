@@ -1,0 +1,57 @@
+{
+  "A01": {
+    "lines": 275,
+    "types": {
+      "UNPARSED": 275
+    }
+  },
+  "A03": {
+    "sheets": 6,
+    "lines": 4011,
+    "types": {
+      "UNPARSED": 4011
+    }
+  },
+  "A02": {
+    "lines": 6129,
+    "types": {
+      "DOCHEAD": 83,
+      "LAYER": 435,
+      "ACTIVE_LAYER": 17,
+      "CANVAS": 44,
+      "ELE_PLACEHOLDER": 477,
+      "FILL": 213,
+      "POLY": 208,
+      "PAD": 103,
+      "ATTR": 1996,
+      "META": 82,
+      "NET": 44,
+      "VIA": 90,
+      "RULE_TEMPLATE": 2,
+      "PRIMITIVE": 73,
+      "SILK_OPTS": 4,
+      "PREFERENCE": 2,
+      "LAYER_PHYS": 18,
+      "RULE": 31,
+      "RULE_SELECTOR": 39,
+      "PANELIZE": 2,
+      "PART": 27,
+      "PIN": 121,
+      "RECT": 11,
+      "CIRCLE": 4,
+      "OBJ": 1,
+      "TABLE": 1,
+      "ELLIPSE": 3,
+      "ARC": 2,
+      "META_MODIFY": 1,
+      "COMPONENT": 119,
+      "LINE": 1422,
+      "WIRE": 77,
+      "META_PLACEHOLDER": 2,
+      "PAD_NET": 364,
+      "POURED": 8,
+      "POUR": 2,
+      "BLOB": 1
+    }
+  }
+}

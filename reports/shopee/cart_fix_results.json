@@ -1,0 +1,73 @@
+[
+  {
+    "label": "ESP32 N16R8 no antenna, unsoldered",
+    "qty": 1,
+    "ok": true,
+    "response": "✅ Added to your Shopee cart.\n📦 ESP32-S3-DevKit C ESP32 S3 N16R8 Development Board WiFi + Bluetooth (Tanpa Port Antena,Belum Disolder)\n🔢 Quantity: 1 × Rp110.000\n🔗 https://shopee.co.id/product/1555409167/53807075175\n\nNo checkout or payment was performed."
+  },
+  {
+    "label": "PZEM-004T V4 100A close CT",
+    "qty": 1,
+    "ok": true,
+    "response": "✅ Added to your Shopee cart.\n📦 PZEM-004T V.4 Sensor Watt Volt Current Meter AC 100A 80-260V CLOSE CT\n🔢 Quantity: 1 × Rp133.000\n🔗 https://shopee.co.id/product/62956347/41901420529\n\nNo checkout or payment was performed."
+  },
+  {
+    "label": "Tactile 6x6x5",
+    "qty": 10,
+    "ok": true,
+    "response": "✅ Added to your Shopee cart.\n📦 KYWARE Tactile Switch 4 Kaki Pin 6x6x5mm Tact Push Button Micro 6x6 Tombol 6x6x5H 6x6x5\n🔢 Quantity: 10 × Rp300\n🔗 https://shopee.co.id/product/70136393/49356297377\n\nNo checkout or payment was performed."
+  },
+  {
+    "label": "BLX-A holder",
+    "qty": 2,
+    "ok": false,
+    "added_one_by_one": 0,
+    "response": "❌ Error: page.waitForResponse: Timeout 15000ms exceeded while waiting for event \"response\""
+  },
+  {
+    "label": "PTC 1A 1206",
+    "qty": 2,
+    "ok": true,
+    "response": "✅ Added to your Shopee cart.\n📦 JK-nSMD100-6 6V 1A 1.8A 1206 JH PTC Resettable Fuse Jinrui\n🔢 Quantity: 2 × Rp934\n🔗 https://shopee.co.id/product/9011098/43874361283\n\nNo checkout or payment was performed."
+  },
+  {
+    "label": "Header 1x40",
+    "qty": 2,
+    "ok": false,
+    "added_one_by_one": 0,
+    "response": "❌ Error: page.waitForResponse: Timeout 15000ms exceeded while waiting for event \"response\""
+  },
+  {
+    "label": "Ring terminal M4",
+    "qty": 4,
+    "ok": true,
+    "response": "✅ Added to your Shopee cart.\n📦 Ring Skun Tipis Socket Terminal M3 M4 M5 M6 M8 M10 For Small Cable (M4)\n🔢 Quantity: 4 × Rp650\n🔗 https://shopee.co.id/product/71510012/42257876677\n\nNo checkout or payment was performed."
+  },
+  {
+    "label": "Heat shrink 5mm blue",
+    "qty": 2,
+    "ok": true,
+    "response": "✅ Added to your Shopee cart.\n📦 Heat Shrink Tube Selang Selongsong Bakar 5mm Heatshrink HARGA Per METER (Biru)\n🔢 Quantity: 2 × Rp1.498\n🔗 https://shopee.co.id/product/465287797/16998131148\n\nNo checkout or payment was performed."
+  },
+  {
+    "label": "Resistor 100k 0805",
+    "qty": 10,
+    "ok": false,
+    "added_one_by_one": 0,
+    "response": "❌ Error: Could not set the quantity to 10 (the page shows nothing; stock or a purchase limit may cap it). Nothing was added."
+  },
+  {
+    "label": "M4x16 truss head",
+    "qty": 6,
+    "ok": false,
+    "added_one_by_one": 0,
+    "response": "🔒 Not signed in to Shopee.\n\nShopee blocks anonymous product requests. Run this once in the project folder:\n`npm run login`\n\nA Chromium window opens — log into your Shopee account, then come back and press Enter. The session is saved and reused; retry your request afterwards."
+  },
+  {
+    "label": "Star washer M4",
+    "qty": 2,
+    "ok": false,
+    "added_one_by_one": 0,
+    "response": "MCP error -32602: Tool add_to_cart disabled"
+  }
+]

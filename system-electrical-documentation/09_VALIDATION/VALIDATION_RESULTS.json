@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-06",
+  "source_integrity": {
+    "carrier_sha256": "baeef30f1bf0ff1bb7ddfb49a8c64d37312be24931f3f63243361bbc8676befe",
+    "psu_sha256": "b02657feeb968879c1f470fd06be188e7b6bb1a174d19f154d1c0badc5f91f4e",
+    "match_expected": true
+  },
+  "easyeda_native": {
+    "pages": 18,
+    "components_expected": 46,
+    "components_found": 46,
+    "mapped_pins_expected": 134,
+    "mapped_pins_matched": 134,
+    "mismatches": 0
+  },
+  "erc": {
+    "errors": 0,
+    "warnings": 5,
+    "total": 5
+  },
+  "coverage": {
+    "components": 46,
+    "pins": 225,
+    "nets": 23,
+    "connectors": 18,
+    "cables": 16
+  },
+  "drawings": {
+    "expected": 24,
+    "pdf": 24,
+    "svg": 24,
+    "png": 24,
+    "all_pass": true
+  },
+  "master_book": {
+    "pages": 30,
+    "toc_entries": 30
+  }
+}

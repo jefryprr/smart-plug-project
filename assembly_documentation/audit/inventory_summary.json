@@ -1,0 +1,32 @@
+{
+  "CARRIER": {
+    "footprints": 29,
+    "pads": 104,
+    "vias": 14,
+    "tracks": 121,
+    "nets": 13,
+    "smd_footprints": 10,
+    "tht_footprints": 0,
+    "connectors": 4,
+    "pcb_features": 12,
+    "socket_adapter": 3,
+    "dnp": 0,
+    "exclude_bom": 12,
+    "exclude_pos": 9
+  },
+  "PSU": {
+    "footprints": 19,
+    "pads": 34,
+    "vias": 6,
+    "tracks": 37,
+    "nets": 8,
+    "smd_footprints": 3,
+    "tht_footprints": 5,
+    "connectors": 5,
+    "pcb_features": 6,
+    "socket_adapter": 0,
+    "dnp": 0,
+    "exclude_bom": 6,
+    "exclude_pos": 6
+  }
+}

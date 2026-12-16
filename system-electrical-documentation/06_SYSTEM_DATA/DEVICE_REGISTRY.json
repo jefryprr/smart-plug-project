@@ -1,0 +1,327 @@
+[
+  {
+    "device_id": "DEV-001",
+    "device_name": "XH2.54-3P",
+    "category": "AC input connector",
+    "board_membership": [
+      "OFFBOARD"
+    ],
+    "model": "Type F plug",
+    "evidence": "DOCUMENTED-EXTERNAL",
+    "verification_status": "DOCUMENTED-EXTERNAL",
+    "components": [
+      "P1",
+      "X1"
+    ]
+  },
+  {
+    "device_id": "DEV-002",
+    "device_name": "TP-橘色测试点",
+    "category": "Protective earth terminal",
+    "board_membership": [
+      "OFFBOARD",
+      "CARRIER"
+    ],
+    "model": "PE stud",
+    "evidence": "DOCUMENTED-EXTERNAL",
+    "verification_status": "DOCUMENTED-EXTERNAL",
+    "components": [
+      "PE1",
+      "TP1",
+      "TP2",
+      "TP4",
+      "TP5"
+    ]
+  },
+  {
+    "device_id": "DEV-003",
+    "device_name": "KF129-5.08-2P",
+    "category": "Mains terminal block",
+    "board_membership": [
+      "PSU"
+    ],
+    "model": "KF129-2P 25A IN",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "TB1",
+      "TB2"
+    ]
+  },
+  {
+    "device_id": "DEV-004",
+    "device_name": "4A5x20保险管底座",
+    "category": "Fuse holder",
+    "board_membership": [
+      "PSU"
+    ],
+    "model": "BLX-A + 6.3A fuse",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "F1_PSU",
+      "TF1_PSU"
+    ]
+  },
+  {
+    "device_id": "DEV-005",
+    "device_name": "10D271K",
+    "category": "MOV",
+    "board_membership": [
+      "PSU"
+    ],
+    "model": "10D271K",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "MOV1_PSU"
+    ]
+  },
+  {
+    "device_id": "DEV-006",
+    "device_name": "HLK-5M05",
+    "category": "AC/DC power module",
+    "board_membership": [
+      "PSU"
+    ],
+    "model": "HLK-5M05",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PENDING_APPROVAL",
+    "components": [
+      "PS1"
+    ]
+  },
+  {
+    "device_id": "DEV-007",
+    "device_name": "WH30-300",
+    "category": "PTC",
+    "board_membership": [
+      "PSU"
+    ],
+    "model": "1.0A PTC",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "F2_PSU"
+    ]
+  },
+  {
+    "device_id": "DEV-008",
+    "device_name": "SMBJ5.0A",
+    "category": "TVS",
+    "board_membership": [
+      "PSU"
+    ],
+    "model": "SMBJ5.0A",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "D1_PSU"
+    ]
+  },
+  {
+    "device_id": "DEV-009",
+    "device_name": "100uF 10V",
+    "category": "Capacitor",
+    "board_membership": [
+      "PSU",
+      "CARRIER"
+    ],
+    "model": "100uF 10V",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "C1_PSU",
+      "C1"
+    ]
+  },
+  {
+    "device_id": "DEV-010",
+    "device_name": "电容35P-C0805",
+    "category": "Capacitor",
+    "board_membership": [
+      "PSU",
+      "CARRIER"
+    ],
+    "model": "100nF 50V",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "C2_PSU",
+      "C2",
+      "C3",
+      "C4"
+    ]
+  },
+  {
+    "device_id": "DEV-011",
+    "device_name": "XH2.54-2P",
+    "category": "Connector",
+    "board_membership": [
+      "PSU",
+      "CARRIER",
+      "OFFBOARD"
+    ],
+    "model": "OUT1 CARRIER",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "J5_PSU",
+      "J6_PSU",
+      "J7_PSU",
+      "J8",
+      "CT1",
+      "J6",
+      "W5V_CARRIER"
+    ]
+  },
+  {
+    "device_id": "DEV-012",
+    "device_name": "Jumper2",
+    "category": "Jumper",
+    "board_membership": [
+      "CARRIER"
+    ],
+    "model": "5V PSU/USB",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "JP1"
+    ]
+  },
+  {
+    "device_id": "DEV-013",
+    "device_name": "YXY-PZ2.54-1X22PIN-DIP",
+    "category": "Socket",
+    "board_membership": [
+      "CARRIER"
+    ],
+    "model": "1x22 socket J1",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "J1A",
+      "J1B"
+    ]
+  },
+  {
+    "device_id": "DEV-014",
+    "device_name": "ESP32-S3-DEVKITC-1-N8",
+    "category": "MCU module",
+    "board_membership": [
+      "OFFBOARD"
+    ],
+    "model": "ESP32-S3-DevKitC-1-N16R8",
+    "evidence": "DOCUMENTED-EXTERNAL",
+    "verification_status": "USER_CONFIRMED",
+    "components": [
+      "U1"
+    ]
+  },
+  {
+    "device_id": "DEV-015",
+    "device_name": "XH2.54-8PIN",
+    "category": "Energy meter module",
+    "board_membership": [
+      "OFFBOARD"
+    ],
+    "model": "PZEM-004T V4",
+    "evidence": "DOCUMENTED-EXTERNAL",
+    "verification_status": "DOCUMENTATION_DEFICIENT",
+    "components": [
+      "U2",
+      "K1"
+    ]
+  },
+  {
+    "device_id": "DEV-016",
+    "device_name": "XH2.54-4P",
+    "category": "Connector",
+    "board_membership": [
+      "CARRIER"
+    ],
+    "model": "PZEM_TTL",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "J2",
+      "J3"
+    ]
+  },
+  {
+    "device_id": "DEV-017",
+    "device_name": "R0805测试",
+    "category": "Resistor",
+    "board_membership": [
+      "CARRIER",
+      "OFFBOARD"
+    ],
+    "model": "10k",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "R4",
+      "R5",
+      "R1",
+      "R2",
+      "R8",
+      "R9"
+    ]
+  },
+  {
+    "device_id": "DEV-018",
+    "device_name": "74HCT125DB,118",
+    "category": "Logic IC",
+    "board_membership": [
+      "CARRIER"
+    ],
+    "model": "74HCT125D",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "U9"
+    ]
+  },
+  {
+    "device_id": "DEV-019",
+    "device_name": "AO3400",
+    "category": "MOSFET",
+    "board_membership": [
+      "CARRIER"
+    ],
+    "model": "AO3400A",
+    "evidence": "PCB-VERIFIED",
+    "verification_status": "PENDING_APPROVAL",
+    "components": [
+      "Q1"
+    ]
+  },
+  {
+    "device_id": "DEV-020",
+    "device_name": "SWITCH",
+    "category": "Push button",
+    "board_membership": [
+      "OFFBOARD"
+    ],
+    "model": "Panel button",
+    "evidence": "DOCUMENTED-EXTERNAL",
+    "verification_status": "DOCUMENTED-EXTERNAL",
+    "components": [
+      "SW1"
+    ]
+  },
+  {
+    "device_id": "DEV-021",
+    "device_name": "DS18B20",
+    "category": "Temperature sensor",
+    "board_membership": [
+      "OFFBOARD"
+    ],
+    "model": "DS18B20",
+    "evidence": "DOCUMENTED-EXTERNAL",
+    "verification_status": "PROVISIONAL",
+    "components": [
+      "U10"
+    ]
+  }
+]

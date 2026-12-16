@@ -1,0 +1,38 @@
+🎚 **Soket Konektor Terminal Kabel JST XH2.54mm Male 2 Pin XH 2.54**
+8 variants | 2.54mm × Pin
+
+1. **Siku,3 Pin**
+   💰 Rp600
+   ❌ Out of stock | 🆔 model_id: `157021626239`
+
+2. **Siku,4 Pin**
+   💰 Rp600
+   ❌ Out of stock | 🆔 model_id: `157021626240`
+
+3. **Lurus,2 Pin**
+   💰 Rp350 ~~Rp600~~
+   ✅ In stock | 🆔 model_id: `157021626241`
+
+4. **Lurus,3 Pin**
+   💰 Rp390 ~~Rp600~~
+   ✅ In stock | 🆔 model_id: `157021626242`
+
+5. **Lurus,4 Pin**
+   💰 Rp410 ~~Rp600~~
+   ✅ In stock | 🆔 model_id: `157021626243`
+
+6. **Siku,2 Pin**
+   💰 Rp450 ~~Rp600~~
+   ✅ In stock | 🆔 model_id: `157021626244`
+
+7. **Lurus,5 Pin**
+   💰 Rp490 ~~Rp1.000~~
+   ✅ In stock | 🆔 model_id: `147583182845`
+
+8. **Siku,5 Pin**
+   💰 Rp590 ~~Rp1.000~~
+   ✅ In stock | 🆔 model_id: `147583182846`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/147804825/12393968788

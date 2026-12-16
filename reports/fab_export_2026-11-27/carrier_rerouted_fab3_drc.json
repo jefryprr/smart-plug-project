@@ -1,0 +1,398 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-28T15:00:29",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "smartplug_routed_fab3.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 2 [PZEM_TX_3V3] of U9",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 36.54
+                    },
+                    "uuid": "8f9ef865-68c6-4f6b-bf9f-f654fbedaa74"
+                },
+                {
+                    "description": "Track [PZEM_TX_3V3] on F.Cu, length 6,4000 mm",
+                    "pos": {
+                        "x": 64.8,
+                        "y": 35.8
+                    },
+                    "uuid": "ea99c0ed-6a41-445c-bfbb-8f283c7b203d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,4238 mm)",
+            "items": [
+                {
+                    "description": "Track [BUTTON] on F.Cu, length 0,8000 mm",
+                    "pos": {
+                        "x": 18.8,
+                        "y": 9.4
+                    },
+                    "uuid": "3b035a83-686a-439d-82d9-39a994d2468b"
+                },
+                {
+                    "description": "PTH pad 4 [RELAY_CTRL] of J1A",
+                    "pos": {
+                        "x": 17.62,
+                        "y": 10.0
+                    },
+                    "uuid": "6d6572b7-a851-4938-a48d-d77c4994555a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,2180 mm)",
+            "items": [
+                {
+                    "description": "Track [PZEM_RX_5V] on F.Cu, length 0,8000 mm",
+                    "pos": {
+                        "x": 72.6,
+                        "y": 38.4
+                    },
+                    "uuid": "7f53a00c-f823-4599-a36c-c67d1237705c"
+                },
+                {
+                    "description": "PTH pad 2 [PZEM_TX_3V3] of U9",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 36.54
+                    },
+                    "uuid": "8f9ef865-68c6-4f6b-bf9f-f654fbedaa74"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,2180 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 2 [PZEM_TX_3V3] of U9",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 36.54
+                    },
+                    "uuid": "8f9ef865-68c6-4f6b-bf9f-f654fbedaa74"
+                },
+                {
+                    "description": "Track [PZEM_RX_5V] on F.Cu, length 1,0000 mm",
+                    "pos": {
+                        "x": 72.6,
+                        "y": 37.6
+                    },
+                    "uuid": "a0041231-0043-474b-92d4-1e13b763072d"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,4000 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of J1B",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 32.86
+                    },
+                    "uuid": "376dd7e1-01a6-4d96-bb57-ffd83987c77e"
+                },
+                {
+                    "description": "Track [+3V3] on F.Cu, length 22,0000 mm",
+                    "pos": {
+                        "x": 8.6,
+                        "y": 31.4
+                    },
+                    "uuid": "6d87f706-9669-44db-b95c-b36a1b63d837"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,2171 mm)",
+            "items": [
+                {
+                    "description": "Pad 1 [RELAY_CTRL] of R1 on F.Cu",
+                    "pos": {
+                        "x": 75.0875,
+                        "y": 28.0
+                    },
+                    "uuid": "718819e8-af9d-45c4-ac31-0646438ce002"
+                },
+                {
+                    "description": "Track [RELAY_GATE] on F.Cu, length 0,4000 mm",
+                    "pos": {
+                        "x": 76.4,
+                        "y": 27.4
+                    },
+                    "uuid": "81a9cdd2-dd6c-4bfa-83b8-2212a84e090a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,0243 mm)",
+            "items": [
+                {
+                    "description": "Track [PZEM_RX_3V3] on F.Cu, length 1,0000 mm",
+                    "pos": {
+                        "x": 79.8,
+                        "y": 19.4
+                    },
+                    "uuid": "78372354-adec-42ba-95b5-7bd6a598477b"
+                },
+                {
+                    "description": "Pad 1 [PZEM_TX_5V] of R4 on F.Cu",
+                    "pos": {
+                        "x": 79.0875,
+                        "y": 20.0
+                    },
+                    "uuid": "ca63a8c2-c1a0-4203-8f85-9632c57fd075"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,0243 mm)",
+            "items": [
+                {
+                    "description": "Track [PZEM_RX_3V3] on F.Cu, length 0,6000 mm",
+                    "pos": {
+                        "x": 80.4,
+                        "y": 19.4
+                    },
+                    "uuid": "24463c9d-47e3-40a7-ad40-211348c2d974"
+                },
+                {
+                    "description": "Pad 1 [PZEM_TX_5V] of R4 on F.Cu",
+                    "pos": {
+                        "x": 79.0875,
+                        "y": 20.0
+                    },
+                    "uuid": "ca63a8c2-c1a0-4203-8f85-9632c57fd075"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,0243 mm)",
+            "items": [
+                {
+                    "description": "Track [BUTTON] on F.Cu, length 0,8000 mm",
+                    "pos": {
+                        "x": 39.8,
+                        "y": 55.4
+                    },
+                    "uuid": "7c7e9021-c91e-48c2-b555-a0ee5d27fa9e"
+                },
+                {
+                    "description": "Pad 1 [+3V3] of R8 on F.Cu",
+                    "pos": {
+                        "x": 39.0875,
+                        "y": 54.0
+                    },
+                    "uuid": "bf624d73-9009-4dff-b6f7-28ae2c89806c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,4238 mm)",
+            "items": [
+                {
+                    "description": "Track [BUTTON] on F.Cu, length 0,8000 mm",
+                    "pos": {
+                        "x": 19.6,
+                        "y": 9.4
+                    },
+                    "uuid": "62aeb11c-9058-4de4-a125-2cef9e80a768"
+                },
+                {
+                    "description": "PTH pad 4 [RELAY_CTRL] of J1A",
+                    "pos": {
+                        "x": 17.62,
+                        "y": 10.0
+                    },
+                    "uuid": "6d6572b7-a851-4938-a48d-d77c4994555a"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,0243 mm)",
+            "items": [
+                {
+                    "description": "Track [BUTTON] on F.Cu, length 0,6000 mm",
+                    "pos": {
+                        "x": 39.8,
+                        "y": 54.6
+                    },
+                    "uuid": "5e7b4278-2149-4146-81e2-ae0e044138dc"
+                },
+                {
+                    "description": "Pad 1 [+3V3] of R8 on F.Cu",
+                    "pos": {
+                        "x": 39.0875,
+                        "y": 54.0
+                    },
+                    "uuid": "bf624d73-9009-4dff-b6f7-28ae2c89806c"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,4500 mm)",
+            "items": [
+                {
+                    "description": "Track [+5V] on F.Cu, length 3,6000 mm",
+                    "pos": {
+                        "x": 94.6,
+                        "y": 55.2
+                    },
+                    "uuid": "4e25724f-051e-4f38-9568-f3cfb118d3e8"
+                },
+                {
+                    "description": "PTH pad 1 [<no net>] of J3",
+                    "pos": {
+                        "x": 93.0,
+                        "y": 57.0
+                    },
+                    "uuid": "8c7c12ce-43db-47ea-80d9-a3cd6e195390"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,4600 mm)",
+            "items": [
+                {
+                    "description": "PTH pad 1 [GND] of J1B",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 32.86
+                    },
+                    "uuid": "376dd7e1-01a6-4d96-bb57-ffd83987c77e"
+                },
+                {
+                    "description": "Track [+3V3] on F.Cu, length 3,4000 mm",
+                    "pos": {
+                        "x": 12.0,
+                        "y": 31.4
+                    },
+                    "uuid": "7e68de2a-e721-4179-b4f4-0e72dcc59973"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,2171 mm)",
+            "items": [
+                {
+                    "description": "Track [RELAY_GATE] on F.Cu, length 2,6000 mm",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 27.4
+                    },
+                    "uuid": "181c6fc4-726d-4b81-bf34-11c2ad521f49"
+                },
+                {
+                    "description": "Pad 1 [RELAY_CTRL] of R1 on F.Cu",
+                    "pos": {
+                        "x": 75.0875,
+                        "y": 28.0
+                    },
+                    "uuid": "718819e8-af9d-45c4-ac31-0646438ce002"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation ( clearance 0,5000 mm; actual 0,3000 mm)",
+            "items": [
+                {
+                    "description": "Pad 2 [+5V] of JP1 on F.Cu",
+                    "pos": {
+                        "x": 62.35,
+                        "y": 63.0
+                    },
+                    "uuid": "8587a91f-ad1f-410d-8af1-86b254623922"
+                },
+                {
+                    "description": "Pad 1 [+5V_IN] of JP1 on F.Cu",
+                    "pos": {
+                        "x": 63.65,
+                        "y": 63.0
+                    },
+                    "uuid": "e58c3b78-dd42-4f86-b25e-b06dc19c3d51"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [PZEM_TX_3V3] on F.Cu, length 6,4000 mm",
+                    "pos": {
+                        "x": 64.8,
+                        "y": 35.8
+                    },
+                    "uuid": "ea99c0ed-6a41-445c-bfbb-8f283c7b203d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

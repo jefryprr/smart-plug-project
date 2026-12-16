@@ -1,0 +1,74 @@
+﻿=== relay replacement BEST A&Y 2026-11-27T10:07:39.8527395+07:00 ===
+
+=== generate_bom.py ===
+Wrote 59 master rows, 6 tools, 5 consumables.
+Procurement: 49 lines; CORE Rp701,875; FULL add-ons Rp0; verdict CORE_OVER_750K_MARKETPLACE; RESTOCK_WITH_MECH_OVER_750K; FULL_DEFERRED.
+exit_code=0
+
+=== relay_shelf.py ===
+wrote relay_shelf.step/.stl
+exit_code=0
+
+=== enclosure.py ===
+python.exe : C:\Users\JEFRY PRATAMA\Zed\SMART-PLUG-V2\.venv\Lib\site-packages\cadquery\utils.py:82: FutureWarning: 
+save will be removed in the next release.
+At line:1 char:716
++ ... c2"; $out = & .venv\Scripts\python.exe hardware\mechanical\source\enc ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\JEFRY ...e next release.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+Exported CORE_ONLY_SHOPEE enclosure, lid, gasket, USB cover, DevKit key, assembly STEP
+exit_code=0
+
+=== render.py ===
+Rendered views, drawings, fit report, and mechanical BOM.
+exit_code=0
+
+=== render.py (relay 50x35) ===
+Rendered views, drawings, fit report, and mechanical BOM.
+exit_code=0
+
+=== generate_bom.py final ===
+Wrote 59 master rows, 6 tools, 5 consumables.
+Procurement: 49 lines; CORE Rp701,875; FULL add-ons Rp0; verdict CORE_OVER_750K_MARKETPLACE; RESTOCK_WITH_MECH_OVER_750K; FULL_DEFERRED.
+exit_code=0
+
+=== cart add attempt ===
+BEST A&Y 173966459/3157447149 model 40492088389: FAILED - browserContext.cookies target page/context/browser closed; MCP namespace later removed. Add manually.
+
+=== BOM + mechanical ===
+BOM_PROCUREMENT E-010 = Rp13.900 BEST A&Y; CORE Rp701.875
+relay_shelf.stl/.step = 55x37x3; fit AABB PASS; module mounting holes TBD
+
+=== relay_shelf.py 55x43 ===
+wrote relay_shelf.step/.stl
+exit_code=0
+
+=== enclosure.py 55x43 ===
+python.exe : C:\Users\JEFRY PRATAMA\Zed\SMART-PLUG-V2\.venv\Lib\site-packages\cadquery\utils.py:82: FutureWarning: 
+save will be removed in the next release.
+At line:1 char:356
++ ... c1"; $out = & .venv\Scripts\python.exe hardware\mechanical\source\enc ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\JEFRY ...e next release.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+Exported CORE_ONLY_SHOPEE enclosure, lid, gasket, USB cover, DevKit key, assembly STEP
+exit_code=0
+
+=== render.py 55x43 ===
+Rendered views, drawings, fit report, and mechanical BOM.
+exit_code=0
+
+=== generate_bom.py 50x41 ===
+Wrote 59 master rows, 6 tools, 5 consumables.
+Procurement: 49 lines; CORE Rp701,875; FULL add-ons Rp0; verdict CORE_OVER_750K_MARKETPLACE; RESTOCK_WITH_MECH_OVER_750K; FULL_DEFERRED.
+exit_code=0
+
+=== final ===
+Relay BEST A&Y 50x41 class; shelf 55x43x3 at y=-8; fit AABB PASS; socket gap 1.4 mm
+BOM E-010 Rp13.900; Shopee CSV total Rp635.974; print package updated
+Cart add/remove FAILED: Shopee MCP browser context closed and namespace removed.

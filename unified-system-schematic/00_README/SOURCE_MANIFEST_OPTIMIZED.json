@@ -1,0 +1,53 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "id": "optimized_pdf",
+      "path": "01_MASTER_DRAWING_OPTIMIZED/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC_OPTIMIZED.pdf",
+      "role": "Optimized one-page vector PDF",
+      "exists": true,
+      "size": 203690,
+      "sha256": "adc97c828c397ede695035fd0fe6de87dffddb99be355a725a127fad6ff09873"
+    },
+    {
+      "id": "optimized_svg",
+      "path": "01_MASTER_DRAWING_OPTIMIZED/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC_OPTIMIZED.svg",
+      "role": "Optimized SVG",
+      "exists": true,
+      "size": 398447,
+      "sha256": "00ee9fdb8fb703afd7513faa7a2431cb9f5d2db3ee7efd3d66fc4342eb5d2833"
+    },
+    {
+      "id": "optimized_png",
+      "path": "01_MASTER_DRAWING_OPTIMIZED/SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC_OPTIMIZED.png",
+      "role": "Optimized 300 DPI PNG",
+      "exists": true,
+      "size": 3657051,
+      "sha256": "e5f3943fe88bc35bd9d89338025127371aa9f2cc573c5a356b0801a41e1c77b0"
+    },
+    {
+      "id": "optimized_project",
+      "path": "02_EASYEDA_NATIVE/PROJECT_OPTIMIZED/SMART_PLUG_UNIFIED_OPTIMIZED/SMART-PLUG-UNIFIED-OPTIMIZED.eprj3",
+      "role": "Optimized native project index",
+      "exists": true,
+      "size": 2519,
+      "sha256": "b36b7f6fe8d31782e35073930ac6e8008b1a7f3b8c5be538848c368cd36be5ff"
+    },
+    {
+      "id": "optimized_sheet",
+      "path": "02_EASYEDA_NATIVE/PROJECT_OPTIMIZED/SMART_PLUG_UNIFIED_OPTIMIZED/sch/UNIFIED_OPT/SHEET_1.esch2",
+      "role": "Optimized native sheet",
+      "exists": true,
+      "size": 1297737,
+      "sha256": "a079633444434230660a25b76f58cc0f9ca9670489661423af2e88a4332780b7"
+    },
+    {
+      "id": "optimized_netlist",
+      "path": "03_CONNECTIVITY_DATA/easyeda_optimized_netlist_reopened.json",
+      "role": "Optimized netlist after reopen",
+      "exists": true,
+      "size": 161638,
+      "sha256": "ac516c89643d437ea9dc21adabf0cbbb41d5f1d374137767147564ad855f49a9"
+    }
+  ]
+}

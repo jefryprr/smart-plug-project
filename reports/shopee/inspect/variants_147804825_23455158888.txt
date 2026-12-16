@@ -1,0 +1,22 @@
+🎚 **Sepasang Kabel JST XH 2.54 20cm 2P Male + Female**
+4 variants | XH2.54 20cm
+
+1. **2 Pin**
+   💰 Rp1.800 ~~Rp2.000~~
+   ✅ In stock | 🆔 model_id: `194590526583`
+
+2. **3 Pin**
+   💰 Rp2.090 ~~Rp3.000~~
+   ✅ In stock | 🆔 model_id: `194590526584`
+
+3. **4 Pin**
+   💰 Rp2.450 ~~Rp3.000~~
+   ❌ Out of stock | 🆔 model_id: `194590526585`
+
+4. **5 Pin**
+   💰 Rp2.900 ~~Rp4.500~~
+   ✅ In stock | 🆔 model_id: `255549141570`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/147804825/23455158888

@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594.0mm" height="420.0mm" viewBox="0 0 594.0 420.0">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="18" y="24" font-family="Arial, Helvetica, sans-serif" font-size="4.6" font-weight="bold" fill="#000000" text-anchor="start">UNRESOLVED CONNECTION REGISTER</text>
+<text x="18" y="31" font-family="Arial, Helvetica, sans-serif" font-size="2.3" font-weight="normal" fill="#000000" text-anchor="start">Connections that are NOT verified. Do not convert these to production connections.</text>
+<rect x="20" y="55" width="25" height="11" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="21.0" y="61.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="bold" fill="#000000" text-anchor="start">ID</text>
+<rect x="45" y="55" width="70" height="11" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="46.0" y="61.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="bold" fill="#000000" text-anchor="start">Connection / item</text>
+<rect x="115" y="55" width="100" height="11" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="116.0" y="61.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="bold" fill="#000000" text-anchor="start">Why unresolved</text>
+<rect x="215" y="55" width="45" height="11" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="216.0" y="61.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="bold" fill="#000000" text-anchor="start">Status</text>
+<rect x="20" y="66" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="72.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-01</text>
+<rect x="45" y="66" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="72.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">PZEM U2 pin order</text>
+<rect x="115" y="66" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="72.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Module marking/batch not verified</text>
+<rect x="215" y="66" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="72.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">HOLD</text>
+<rect x="20" y="77" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="83.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-02</text>
+<rect x="45" y="77" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="83.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Relay K1 pinout/rating</text>
+<rect x="115" y="77" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="83.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Module sample not measured</text>
+<rect x="215" y="77" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="83.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">HOLD</text>
+<rect x="20" y="88" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="94.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-03</text>
+<rect x="45" y="88" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="94.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">P1/X1/PE1 mechanics</text>
+<rect x="115" y="88" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="94.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Samples/creepage/strain relief not measured</text>
+<rect x="215" y="88" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="94.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">UNVERIFIED</text>
+<rect x="20" y="99" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="105.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-04</text>
+<rect x="45" y="99" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="105.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">DS18B20 DQ wire</text>
+<rect x="115" y="99" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="105.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Soldered to J1A.17, not built</text>
+<rect x="215" y="99" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="105.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">NOT BUILT</text>
+<rect x="20" y="110" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="116.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-05</text>
+<rect x="45" y="110" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="116.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">CT orientation/ratio</text>
+<rect x="115" y="110" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="116.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Clamp position/orientation not measured</text>
+<rect x="215" y="110" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="116.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">UNVERIFIED</text>
+<rect x="20" y="121" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="127.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-06</text>
+<rect x="45" y="121" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="127.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">JP1/USB backfeed</text>
+<rect x="115" y="121" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="127.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">No interlock/test</text>
+<rect x="215" y="121" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="127.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">HOLD</text>
+<rect x="20" y="132" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="138.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-07</text>
+<rect x="45" y="132" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="138.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">8 A rating vs 6.3 A holder</text>
+<rect x="115" y="132" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="138.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Rating chain conflict</text>
+<rect x="215" y="132" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="138.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">CONFLICT</text>
+<rect x="20" y="143" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="149.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-08</text>
+<rect x="45" y="143" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="149.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">PSU schematic parity</text>
+<rect x="115" y="143" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="149.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">No native PSU schematic/ERC</text>
+<rect x="215" y="143" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="149.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">NOT EXECUTED</text>
+<rect x="20" y="154" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="160.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-09</text>
+<rect x="45" y="154" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="160.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Mains creepage/hipot/leakage</text>
+<rect x="115" y="154" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="160.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Not tested</text>
+<rect x="215" y="154" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="160.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">HOLD</text>
+<rect x="20" y="165" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="171.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-10</text>
+<rect x="45" y="165" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="171.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">PE continuity/bonding</text>
+<rect x="115" y="165" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="171.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Not tested</text>
+<rect x="215" y="165" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="171.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">HOLD</text>
+<rect x="20" y="176" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="182.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-11</text>
+<rect x="45" y="176" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="182.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Enclosure flame/IP/thermal</text>
+<rect x="115" y="176" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="182.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Not tested</text>
+<rect x="215" y="176" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="182.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">UNVERIFIED</text>
+<rect x="20" y="187" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="193.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-12</text>
+<rect x="45" y="187" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="193.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">HLK AC pin naming</text>
+<rect x="115" y="187" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="193.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">L_LOAD-&gt;pin1 AC(N), N-&gt;pin2 AC(L)</text>
+<rect x="215" y="187" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="193.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">UNVERIFIED</text>
+<rect x="20" y="198" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="204.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-13</text>
+<rect x="45" y="198" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="204.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">EasyEDA symbol N8 vs N16R8</text>
+<rect x="115" y="198" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="204.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Library mismatch; pin mapping v1.0-identical</text>
+<rect x="215" y="198" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="204.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="20" y="209" width="25" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="21.0" y="215.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">U-14</text>
+<rect x="45" y="209" width="70" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="46.0" y="215.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">J2.4/J3.2 spare GND</text>
+<rect x="115" y="209" width="100" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="116.0" y="215.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Do not double-bond without review</text>
+<rect x="215" y="209" width="45" height="11" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="216.0" y="215.82" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">DOCUMENTED</text>
+<text x="18" y="230" font-family="Arial, Helvetica, sans-serif" font-size="2.3" font-weight="bold" fill="#000000" text-anchor="start">RULE</text>
+<text x="18" y="238" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">A net label in the native schematic is a design connection, not proof of the physical assembly.</text>
+<text x="18" y="244" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">Resolve each item with measurement, datasheet or qualified test before energization.</text>
+<rect x="10" y="10" width="574.0" height="400.0" fill="none" stroke="#000000" stroke-width="0.6"/>
+<rect x="15" y="15" width="564.0" height="390.0" fill="none" stroke="#000000" stroke-width="0.25"/>
+<line x1="85.5" y1="10" x2="85.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="85.5" y1="405.0" x2="85.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="85.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">1</text>
+<line x1="156.0" y1="10" x2="156.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="156.0" y1="405.0" x2="156.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="156.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">2</text>
+<line x1="226.5" y1="10" x2="226.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="226.5" y1="405.0" x2="226.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="226.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">3</text>
+<line x1="297.0" y1="10" x2="297.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="297.0" y1="405.0" x2="297.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="297.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">4</text>
+<line x1="367.5" y1="10" x2="367.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="367.5" y1="405.0" x2="367.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="367.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">5</text>
+<line x1="438.0" y1="10" x2="438.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="438.0" y1="405.0" x2="438.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="438.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">6</text>
+<line x1="508.5" y1="10" x2="508.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="508.5" y1="405.0" x2="508.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="508.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">7</text>
+<line x1="10" y1="112.5" x2="15" y2="112.5" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="112.5" x2="584.0" y2="112.5" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="113.3" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<line x1="10" y1="210.0" x2="15" y2="210.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="210.0" x2="584.0" y2="210.0" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="210.8" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">B</text>
+<line x1="10" y1="307.5" x2="15" y2="307.5" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="307.5" x2="584.0" y2="307.5" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="308.3" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">C</text>
+<rect x="399.0" y="367.0" width="180" height="38" fill="none" stroke="#000000" stroke-width="0.5"/>
+<line x1="399.0" y1="367.0" x2="579.0" y2="367.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="375.0" x2="579.0" y2="375.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="383.0" x2="579.0" y2="383.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="391.0" x2="579.0" y2="391.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="397.0" x2="579.0" y2="397.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="405.0" x2="579.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="449.0" y1="367.0" x2="449.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="529.0" y1="367.0" x2="529.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<text x="401.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">PROJECT</text>
+<text x="451.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="bold" fill="#000000" text-anchor="start">SMART-PLUG-V2</text>
+<text x="531.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">DWG</text>
+<text x="531.0" y="395.0" font-family="Arial, Helvetica, sans-serif" font-size="2.2" font-weight="bold" fill="#000000" text-anchor="start">E23</text>
+<text x="401.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">TITLE</text>
+<text x="451.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="bold" fill="#000000" text-anchor="start">UNRESOLVED_CONNECTION_REGISTER</text>
+<text x="401.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">REV</text>
+<text x="451.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">A</text>
+<text x="531.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">SHEET 1/1</text>
+<text x="401.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">DATE</text>
+<text x="451.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">2026-12-06</text>
+<text x="531.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">A3</text>
+<text x="401.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">STATUS</text>
+<text x="451.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#800000" text-anchor="start">PROVISIONAL / ENGINEERING HOLD</text>
+<text x="531.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">PREPARED BY: automated</text>
+</svg>

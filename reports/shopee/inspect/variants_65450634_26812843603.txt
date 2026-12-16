@@ -1,0 +1,38 @@
+🎚 **[25 PCS] Resistor SMD 0805 1% YAGEO Original RC0805 2K2 4K7 5K1 10K 15K 27K 47K 100K Chip Resistor**
+8 variants | Resistance
+
+1. **15K**
+   💰 Rp3.750
+   ✅ In stock | 🆔 model_id: `241700106909`
+
+2. **27K**
+   💰 Rp3.750
+   ✅ In stock | 🆔 model_id: `241700106910`
+
+3. **47K**
+   💰 Rp3.750
+   ✅ In stock | 🆔 model_id: `241700106911`
+
+4. **100K**
+   💰 Rp3.750
+   ✅ In stock | 🆔 model_id: `241700106912`
+
+5. **5K1**
+   💰 Rp3.750
+   ✅ In stock | 🆔 model_id: `241700106913`
+
+6. **2K2**
+   💰 Rp3.750
+   ✅ In stock | 🆔 model_id: `251700102561`
+
+7. **4K7**
+   💰 Rp3.750
+   ✅ In stock | 🆔 model_id: `251700102562`
+
+8. **10K**
+   💰 Rp3.750
+   ❌ Out of stock | 🆔 model_id: `251700102563`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/65450634/26812843603

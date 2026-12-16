@@ -1,0 +1,26 @@
+🎚 **Heat Shrink Tube Selang Selongsong Bakar 5mm Heatshrink HARGA Per METER**
+5 variants | Warna
+
+1. **Kuning**
+   💰 Rp1.700
+   ❌ Out of stock | 🆔 model_id: `146935157245`
+
+2. **Hijau**
+   💰 Rp1.600
+   ✅ In stock | 🆔 model_id: `146935157241`
+
+3. **Biru**
+   💰 Rp1.498 ~~Rp1.700~~
+   ✅ In stock | 🆔 model_id: `146935157242`
+
+4. **Hitam**
+   💰 Rp1.700
+   ❌ Out of stock | 🆔 model_id: `146935157243`
+
+5. **Merah**
+   💰 Rp1.700
+   ❌ Out of stock | 🆔 model_id: `146935157244`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/465287797/16998131148

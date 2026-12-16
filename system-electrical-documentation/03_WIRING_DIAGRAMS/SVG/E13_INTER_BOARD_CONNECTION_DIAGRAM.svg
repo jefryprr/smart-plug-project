@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594.0mm" height="420.0mm" viewBox="0 0 594.0 420.0">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="18" y="24" font-family="Arial, Helvetica, sans-serif" font-size="4.6" font-weight="bold" fill="#000000" text-anchor="start">INTER-BOARD CONNECTION DIAGRAM</text>
+<text x="18" y="31" font-family="Arial, Helvetica, sans-serif" font-size="2.3" font-weight="normal" fill="#000000" text-anchor="start">PSU J5/J6/J7 to carrier/relay/PZEM. Pin 1 and latch orientation must be verified.</text>
+<rect x="30" y="60" width="100" height="60" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="80.0" y="88.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">PSU BOARD</text>
+<text x="80.0" y="94.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">REV_D_CORE_ONLY</text>
+<rect x="250" y="60" width="100" height="60" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="300.0" y="88.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">CARRIER</text>
+<text x="300.0" y="94.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">SELV 100x70</text>
+<rect x="470" y="60" width="90" height="60" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="515.0" y="88.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">K1 RELAY</text>
+<text x="515.0" y="94.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">off-board</text>
+<rect x="470" y="160" width="90" height="60" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="515.0" y="188.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">U2 PZEM</text>
+<text x="515.0" y="194.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">off-board</text>
+<rect x="30" y="160" width="100" height="60" fill="#f7f7f7" stroke="#000000" stroke-width="0.4"/>
+<text x="80.0" y="188.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="#000000" text-anchor="middle">X1 SOCKET</text>
+<text x="80.0" y="194.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="middle">L/N/PE</text>
+<polyline points="130,75 250,75" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="160" y="71" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="start">J5 +5V/GND -&gt; J8 +5V_IN/GND  (W5V_CARRIER)</text>
+<polyline points="130,95 470,95" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="300" y="91" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="start">J6 +5V/GND -&gt; K1 VCC/GND  (W5V_RELAY)</text>
+<polyline points="130,110 470,110" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="300" y="106" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="start">J7 +5V/GND -&gt; U2 +5V/GND  (W_PZEM_5V)</text>
+<polyline points="350,120 350,160" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="355" y="138" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="start">J3 RELAY_IN -&gt; K1 IN1/IN2</text>
+<polyline points="350,120 470,160" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="380" y="150" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="start">J2 TTL -&gt; U2 TX/RX</text>
+<polyline points="130,180 250,180" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="150" y="176" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000080" text-anchor="start">TB2 L/N -&gt; K1 COM1/COM2 + U2 L/N sense</text>
+<polyline points="130,200 250,200" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="150" y="196" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#006000" text-anchor="start">PE P1 -&gt; PE1 -&gt; X1 (not on PSU board)</text>
+<rect x="30" y="230" width="55" height="5.5" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="31.0" y="233.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="bold" fill="#000000" text-anchor="start">Link</text>
+<rect x="85" y="230" width="55" height="5.5" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="86.0" y="233.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="bold" fill="#000000" text-anchor="start">Connector A</text>
+<rect x="140" y="230" width="55" height="5.5" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="141.0" y="233.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="bold" fill="#000000" text-anchor="start">Pins</text>
+<rect x="195" y="230" width="60" height="5.5" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="196.0" y="233.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="bold" fill="#000000" text-anchor="start">Connector B</text>
+<rect x="255" y="230" width="55" height="5.5" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="256.0" y="233.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="bold" fill="#000000" text-anchor="start">Cable</text>
+<rect x="310" y="230" width="40" height="5.5" fill="#eeeeee" stroke="#000000" stroke-width="0.25"/>
+<text x="311.0" y="233.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="bold" fill="#000000" text-anchor="start">Status</text>
+<rect x="30" y="235.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="31.0" y="238.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">PSU -&gt; carrier</text>
+<rect x="85" y="235.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="238.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">J5</text>
+<rect x="140" y="235.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="141.0" y="238.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">1 +5V / 2 GND</text>
+<rect x="195" y="235.5" width="60" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="196.0" y="238.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">J8</text>
+<rect x="255" y="235.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="256.0" y="238.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">W5V_CARRIER</text>
+<rect x="310" y="235.5" width="40" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="311.0" y="238.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="30" y="241.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="31.0" y="244.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">PSU -&gt; relay</text>
+<rect x="85" y="241.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="244.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">J6</text>
+<rect x="140" y="241.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="141.0" y="244.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">1 +5V / 2 GND</text>
+<rect x="195" y="241.0" width="60" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="196.0" y="244.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">K1 VCC/GND</text>
+<rect x="255" y="241.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="256.0" y="244.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">W5V_RELAY</text>
+<rect x="310" y="241.0" width="40" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="311.0" y="244.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="30" y="246.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="31.0" y="249.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">PSU -&gt; PZEM</text>
+<rect x="85" y="246.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="249.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">J7</text>
+<rect x="140" y="246.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="141.0" y="249.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">1 +5V / 2 GND</text>
+<rect x="195" y="246.5" width="60" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="196.0" y="249.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">U2 +5V/GND</text>
+<rect x="255" y="246.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="256.0" y="249.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">W_PZEM_5V</text>
+<rect x="310" y="246.5" width="40" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="311.0" y="249.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="30" y="252.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="31.0" y="255.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">Carrier -&gt; relay</text>
+<rect x="85" y="252.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="255.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">J3</text>
+<rect x="140" y="252.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="141.0" y="255.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">3/4 RELAY_IN</text>
+<rect x="195" y="252.0" width="60" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="196.0" y="255.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">K1 IN1/IN2</text>
+<rect x="255" y="252.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="256.0" y="255.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">WRELAY</text>
+<rect x="310" y="252.0" width="40" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="311.0" y="255.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="30" y="257.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="31.0" y="260.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">Carrier -&gt; PZEM</text>
+<rect x="85" y="257.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="260.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">J2</text>
+<rect x="140" y="257.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="141.0" y="260.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">2 RX / 3 TX / 4 GND</text>
+<rect x="195" y="257.5" width="60" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="196.0" y="260.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">U2 RX/TX/GND</text>
+<rect x="255" y="257.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="256.0" y="260.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">W_TTL</text>
+<rect x="310" y="257.5" width="40" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="311.0" y="260.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">PROVISIONAL</text>
+<rect x="30" y="263.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="31.0" y="266.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">PSU -&gt; PZEM sense</text>
+<rect x="85" y="263.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="266.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">TB2</text>
+<rect x="140" y="263.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="141.0" y="266.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">L/N</text>
+<rect x="195" y="263.0" width="60" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="196.0" y="266.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">U2 L/N</text>
+<rect x="255" y="263.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="256.0" y="266.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">W_PZEM_L/N</text>
+<rect x="310" y="263.0" width="40" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="311.0" y="266.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">HOLD</text>
+<rect x="30" y="268.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="31.0" y="271.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">CT -&gt; PZEM</text>
+<rect x="85" y="268.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="271.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">CT1</text>
+<rect x="140" y="268.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="141.0" y="271.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">CT_P/CT_N</text>
+<rect x="195" y="268.5" width="60" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="196.0" y="271.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">U2 CT_P/CT_N</text>
+<rect x="255" y="268.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="256.0" y="271.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">W_CT</text>
+<rect x="310" y="268.5" width="40" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="311.0" y="271.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">HOLD</text>
+<rect x="30" y="274.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="31.0" y="277.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">Mains output</text>
+<rect x="85" y="274.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="277.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">TB2</text>
+<rect x="140" y="274.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="141.0" y="277.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">L/N</text>
+<rect x="195" y="274.0" width="60" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="196.0" y="277.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">K1 COM1/COM2</text>
+<rect x="255" y="274.0" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="256.0" y="277.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">WL_OUT/WN_OUT</text>
+<rect x="310" y="274.0" width="40" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="311.0" y="277.41" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">HOLD</text>
+<rect x="30" y="279.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="31.0" y="282.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">Relay output</text>
+<rect x="85" y="279.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="86.0" y="282.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">K1 NO1/NO2</text>
+<rect x="140" y="279.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="141.0" y="282.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">L/N</text>
+<rect x="195" y="279.5" width="60" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="196.0" y="282.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">X1 L/N</text>
+<rect x="255" y="279.5" width="55" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="256.0" y="282.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">WOUT_L/WOUT_N</text>
+<rect x="310" y="279.5" width="40" height="5.5" fill="none" stroke="#000000" stroke-width="0.2"/>
+<text x="311.0" y="282.91" font-family="Arial, Helvetica, sans-serif" font-size="1.6" font-weight="normal" fill="#000000" text-anchor="start">HOLD</text>
+<rect x="10" y="10" width="574.0" height="400.0" fill="none" stroke="#000000" stroke-width="0.6"/>
+<rect x="15" y="15" width="564.0" height="390.0" fill="none" stroke="#000000" stroke-width="0.25"/>
+<line x1="85.5" y1="10" x2="85.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="85.5" y1="405.0" x2="85.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="85.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">1</text>
+<line x1="156.0" y1="10" x2="156.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="156.0" y1="405.0" x2="156.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="156.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">2</text>
+<line x1="226.5" y1="10" x2="226.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="226.5" y1="405.0" x2="226.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="226.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">3</text>
+<line x1="297.0" y1="10" x2="297.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="297.0" y1="405.0" x2="297.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="297.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">4</text>
+<line x1="367.5" y1="10" x2="367.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="367.5" y1="405.0" x2="367.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="367.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">5</text>
+<line x1="438.0" y1="10" x2="438.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="438.0" y1="405.0" x2="438.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="438.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">6</text>
+<line x1="508.5" y1="10" x2="508.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="508.5" y1="405.0" x2="508.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="508.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">7</text>
+<line x1="10" y1="112.5" x2="15" y2="112.5" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="112.5" x2="584.0" y2="112.5" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="113.3" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<line x1="10" y1="210.0" x2="15" y2="210.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="210.0" x2="584.0" y2="210.0" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="210.8" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">B</text>
+<line x1="10" y1="307.5" x2="15" y2="307.5" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="307.5" x2="584.0" y2="307.5" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="308.3" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">C</text>
+<rect x="399.0" y="367.0" width="180" height="38" fill="none" stroke="#000000" stroke-width="0.5"/>
+<line x1="399.0" y1="367.0" x2="579.0" y2="367.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="375.0" x2="579.0" y2="375.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="383.0" x2="579.0" y2="383.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="391.0" x2="579.0" y2="391.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="397.0" x2="579.0" y2="397.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="405.0" x2="579.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="449.0" y1="367.0" x2="449.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="529.0" y1="367.0" x2="529.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<text x="401.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">PROJECT</text>
+<text x="451.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="bold" fill="#000000" text-anchor="start">SMART-PLUG-V2</text>
+<text x="531.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">DWG</text>
+<text x="531.0" y="395.0" font-family="Arial, Helvetica, sans-serif" font-size="2.2" font-weight="bold" fill="#000000" text-anchor="start">E13</text>
+<text x="401.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">TITLE</text>
+<text x="451.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="bold" fill="#000000" text-anchor="start">INTER_BOARD_CONNECTION_DIAGRAM</text>
+<text x="401.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">REV</text>
+<text x="451.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">A</text>
+<text x="531.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">SHEET 1/1</text>
+<text x="401.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">DATE</text>
+<text x="451.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">2026-12-06</text>
+<text x="531.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">A3</text>
+<text x="401.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">STATUS</text>
+<text x="451.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#800000" text-anchor="start">PROVISIONAL / ENGINEERING HOLD</text>
+<text x="531.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">PREPARED BY: automated</text>
+</svg>

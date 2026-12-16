@@ -1,0 +1,17 @@
+wire_id,cable_id,source_file,gauge,length_m,wirecount,color,status
+,WL,main_harness.yaml,1.5 mm2,0.20 m,1,BN,DOCUMENTED-EXTERNAL
+,WN,main_harness.yaml,1.5 mm2,0.20 m,1,BU,DOCUMENTED-EXTERNAL
+,WPE_IN,main_harness.yaml,1.5 mm2,0.20 m,1,GNYE,DOCUMENTED-EXTERNAL
+,WPE_OUT,main_harness.yaml,1.5 mm2,0.15 m,1,GNYE,DOCUMENTED-EXTERNAL
+,WL_OUT,main_harness.yaml,1.5 mm2,0.15 m,1,BN,DOCUMENTED-EXTERNAL
+,WN_OUT,main_harness.yaml,1.5 mm2,0.15 m,1,BU,DOCUMENTED-EXTERNAL
+,WOUT_L,main_harness.yaml,1.5 mm2,0.10 m,1,BN,DOCUMENTED-EXTERNAL
+,WOUT_N,main_harness.yaml,1.5 mm2,0.10 m,1,BU,DOCUMENTED-EXTERNAL
+,W5V_CARRIER,main_harness.yaml,0.5 mm2,0.20 m,2,GY,DOCUMENTED-EXTERNAL
+,W5V_RELAY,main_harness.yaml,0.5 mm2,0.20 m,2,GY,DOCUMENTED-EXTERNAL
+,WRELAY,main_harness.yaml,0.25 mm2,0.15 m,2,GY,DOCUMENTED-EXTERNAL
+,W_CT,metering_harness.yaml,0.25 mm2,0.20 m,2,GY,DOCUMENTED-EXTERNAL
+,W_PZEM_5V,metering_harness.yaml,0.25 mm2,0.20 m,2,GY,DOCUMENTED-EXTERNAL
+,W_TTL,metering_harness.yaml,0.25 mm2,0.20 m,2,GY,DOCUMENTED-EXTERNAL
+,W_PZEM_L,metering_harness.yaml,0.5 mm2,0.20 m,1,BN,DOCUMENTED-EXTERNAL
+,W_PZEM_N,metering_harness.yaml,0.5 mm2,0.20 m,1,BU,DOCUMENTED-EXTERNAL

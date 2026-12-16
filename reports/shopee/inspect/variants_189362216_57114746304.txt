@@ -1,0 +1,14 @@
+🎚 **ESP32-S3 DevKitC-1 N8R2 N16R8 WiFi + Bluetooth Development Board WROOM PSRAM**
+2 variants | Variasi
+
+1. **ESP32-N16R8**
+   💰 Rp114.000
+   ✅ In stock | 🆔 model_id: `316268348825`
+
+2. **ESP32-N8R2**
+   💰 Rp108.000
+   ✅ In stock | 🆔 model_id: `316268348826`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/189362216/57114746304

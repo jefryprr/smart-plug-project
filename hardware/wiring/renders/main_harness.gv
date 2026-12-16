@@ -179,6 +179,30 @@ graph {
  </td></tr>
 </table>
 > fillcolor="#FFFFFF" shape=box style=filled]
+	PE1 [label=<
+<table border="0" cellspacing="0" cellpadding="0">
+ <tr><td>
+  <table border="0" cellspacing="0" cellpadding="3" cellborder="1"><tr>
+   <td balign="left">PE1</td>
+  </tr></table>
+ </td></tr>
+ <tr><td>
+  <table border="0" cellspacing="0" cellpadding="3" cellborder="1"><tr>
+   <td balign="left">Chassis PE stud (M4, dedicated bonding point, tool-access)</td>
+   <td balign="left">1-pin</td>
+  </tr></table>
+ </td></tr>
+ <tr><td>
+  <table border="0" cellspacing="0" cellpadding="3" cellborder="1">
+   <tr>
+    <td port="p1l">1</td>
+    <td>PE</td>
+    <td port="p1r">1</td>
+   </tr>
+  </table>
+ </td></tr>
+</table>
+> fillcolor="#FFFFFF" shape=box style=filled]
 	PSU_J5 [label=<
 <table border="0" cellspacing="0" cellpadding="0">
  <tr><td>
@@ -276,7 +300,7 @@ graph {
  <tr><td>
   <table border="0" cellspacing="0" cellpadding="3" cellborder="1">
    <tr>
-    <td>+5V</td>
+    <td>NC</td>
     <td port="p1r">1</td>
    </tr>
    <tr>
@@ -554,13 +578,13 @@ graph {
 </table>
 > fillcolor="#FFFFFF" shape=box style=filled]
 	edge [color="#000000:#ffffff:#000000"]
-	P1:p3r:e -- WPE:w1:w
-	WPE:w1:e -- X1:p3l:w
-	WPE [label=<
+	P1:p3r:e -- WPE_IN:w1:w
+	WPE_IN:w1:e -- PE1:p1l:w
+	WPE_IN [label=<
 <table border="0" cellspacing="0" cellpadding="0">
  <tr><td>
   <table border="0" cellspacing="0" cellpadding="3" cellborder="1"><tr>
-   <td balign="left">WPE</td>
+   <td balign="left">WPE_IN</td>
   </tr></table>
  </td></tr>
  <tr><td>
@@ -577,6 +601,49 @@ graph {
    <tr><td>&nbsp;</td></tr>
    <tr>
     <td>P1:3:PE</td>
+    <td>
+     1
+    </td>
+    <td>PE1:1:PE</td>
+   </tr>
+   <tr>
+    <td colspan="3" border="0" cellspacing="0" cellpadding="0" port="w1" height="6">
+     <table cellspacing="0" cellborder="0" border="0">
+      <tr><td colspan="3" cellpadding="0" height="2" bgcolor="#000000" border="0"></td></tr>
+      <tr><td colspan="3" cellpadding="0" height="2" bgcolor="#ffffff" border="0"></td></tr>
+      <tr><td colspan="3" cellpadding="0" height="2" bgcolor="#000000" border="0"></td></tr>
+     </table>
+    </td>
+   </tr>
+   <tr><td>&nbsp;</td></tr>
+  </table>
+ </td></tr>
+</table>
+> fillcolor="#FFFFFF" shape=box style=filled]
+	edge [color="#000000:#ffffff:#000000"]
+	PE1:p1r:e -- WPE_OUT:w1:w
+	WPE_OUT:w1:e -- X1:p3l:w
+	WPE_OUT [label=<
+<table border="0" cellspacing="0" cellpadding="0">
+ <tr><td>
+  <table border="0" cellspacing="0" cellpadding="3" cellborder="1"><tr>
+   <td balign="left">WPE_OUT</td>
+  </tr></table>
+ </td></tr>
+ <tr><td>
+  <table border="0" cellspacing="0" cellpadding="3" cellborder="1"><tr>
+   <td balign="left">1x</td>
+   <td balign="left">1.5 mm²</td>
+   <td balign="left">0.15 m</td>
+   <td balign="left">GNYE</td>
+   <td balign="left" bgcolor="#00FF00:#FFFF00:#00FF00" width="4"></td>
+  </tr></table>
+ </td></tr>
+ <tr><td>
+  <table border="0" cellspacing="0" cellborder="0">
+   <tr><td>&nbsp;</td></tr>
+   <tr>
+    <td>PE1:1:PE</td>
     <td>
      1
     </td>

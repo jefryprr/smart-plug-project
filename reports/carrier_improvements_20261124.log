@@ -282,3 +282,52 @@ exit_code=0
 Wrote position data to 'D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\POSITION.csv'.
 carrier pads=104 placement=29 pcba=17
 exit_code=0
+=== generate_carrier_pcb.py (zero-length cleanup) ===
+Wrote D:\Projects\Zed\SMART-PLUG-V2\hardware\kicad\smartplug.kicad_pcb with 25 footprints and 12 nets
+exit_code=0
+=== route_carrier.py (zero-length cleanup) ===
+python.exe : Adding duplicate image handler for 'PNG file'
+At line:1 char:371
++ ... c1"; $out = & tools\kicad\bin\python.exe scripts\route_carrier.py 2>& ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Adding duplicat... for 'PNG file':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Adding duplicate image handler for 'JPEG file'
+Adding duplicate image handler for 'TIFF file'
+Adding duplicate image handler for 'GIF file'
+Adding duplicate image handler for 'PNM file'
+Adding duplicate image handler for 'PCX file'
+Adding duplicate image handler for 'IFF file'
+Adding duplicate image handler for 'Windows icon file'
+Adding duplicate image handler for 'Windows cursor file'
+Adding duplicate image handler for 'Windows animated cursor file'
+Adding duplicate image handler for 'TGA file'
+Adding duplicate image handler for 'XPM file'
+Adding duplicate image handler for 'WebP file'
+route PZEM_TX_3V3: 2 pads
+route PZEM_RX_3V3: 3 pads
+route +3V3: 3 pads
+route BUTTON: 4 pads
+route RELAY_CTRL: 2 pads
+route PZEM_RX_5V: 2 pads
+route RELAY_GATE: 5 pads
+route RELAY_IN: 3 pads
+route PZEM_TX_5V: 2 pads
+route +5V: 7 pads
+route +5V_IN: 2 pads
+removed 8 zero-length track stubs
+routing complete
+saved D:\Projects\Zed\SMART-PLUG-V2\hardware\kicad\smartplug.kicad_pcb (default clearance 0.15 mm)
+exit_code=0
+=== carrier DRC (zero-length cleanup) ===
+RUN D:\Projects\Zed\SMART-PLUG-V2\tools\kicad\bin\kicad-cli.exe pcb drc --output D:\Projects\Zed\SMART-PLUG-V2\reports\kicad\drc.json D:\Projects\Zed\SMART-PLUG-V2\hardware\kicad\smartplug.kicad_pcb
+Found 0 violations
+Found 0 unconnected items
+Saved DRC Report to D:/Projects/Zed/SMART-PLUG-V2/reports/kicad/drc.json
+DRC violations: 0 (routed SELV carrier)
+exit_code=0
+=== export carrier (zero-length cleanup) ===
+Wrote position data to 'D:\Projects\Zed\SMART-PLUG-V2\hardware\manufacturing\provisional\POSITION.csv'.
+carrier pads=104 placement=29 pcba=17
+exit_code=0

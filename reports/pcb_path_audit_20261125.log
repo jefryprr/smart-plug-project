@@ -1,0 +1,318 @@
+﻿=== audit_pcb_paths.py 2026-11-25T21:20:50.8204598+07:00 ===
+python.exe : Adding duplicate image handler for 'PNG file'
+At line:1 char:52
++ ... og"; $out = & tools\kicad\bin\python.exe scripts\audit_pcb_paths.py 2 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Adding duplicat... for 'PNG file':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Adding duplicate image handler for 'JPEG file'
+Adding duplicate image handler for 'TIFF file'
+Adding duplicate image handler for 'GIF file'
+Adding duplicate image handler for 'PNM file'
+Adding duplicate image handler for 'PCX file'
+Adding duplicate image handler for 'IFF file'
+Adding duplicate image handler for 'Windows icon file'
+Adding duplicate image handler for 'Windows cursor file'
+Adding duplicate image handler for 'Windows animated cursor file'
+Adding duplicate image handler for 'TGA file'
+Adding duplicate image handler for 'XPM file'
+Adding duplicate image handler for 'WebP file'
+{
+  "generated_at": "2026-11-25",
+  "status": "PASS",
+  "limitations": [
+    "Digital continuity/net audit only; not a creepage, hipot, or safety proof.",
+    "Expected nets are documented design intent, not an independent schematic netlist.",
+    "Unused header pins and NC pins are allowed to be netless; they are not failures."
+  ],
+  "boards": [
+    {
+      "board": "psu",
+      "file": "hardware\\kicad\\psu_rev_d.kicad_pcb",
+      "status": "PASS",
+      "expected_nets": [
+        "+5V",
+        "+5V_PRE",
+        "GND",
+        "L_FUSED",
+        "L_IN",
+        "L_LOAD",
+        "N_MAINS"
+      ],
+      "actual_nets": [
+        "+5V",
+        "+5V_PRE",
+        "GND",
+        "L_FUSED",
+        "L_IN",
+        "L_LOAD",
+        "N_MAINS"
+      ],
+      "footprints": 19,
+      "pads": 34,
+      "tracks": 37,
+      "vias": 6,
+      "zones": [],
+      "unconnected_count": 0,
+      "net_pad_counts": {
+        "+5V": 7,
+        "+5V_PRE": 2,
+        "GND": 7,
+        "L_FUSED": 3,
+        "L_IN": 2,
+        "L_LOAD": 3,
+        "N_MAINS": 4
+      },
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "board": "carrier",
+      "file": "hardware\\kicad\\smartplug.kicad_pcb",
+      "status": "PASS",
+      "expected_nets": [
+        "+3V3",
+        "+5V",
+        "+5V_IN",
+        "BUTTON",
+        "GND",
+        "PZEM_RX_3V3",
+        "PZEM_RX_5V",
+        "PZEM_TX_3V3",
+        "PZEM_TX_5V",
+        "RELAY_CTRL",
+        "RELAY_GATE",
+        "RELAY_IN"
+      ],
+      "actual_nets": [
+        "+3V3",
+        "+5V",
+        "+5V_IN",
+        "BUTTON",
+        "GND",
+        "PZEM_RX_3V3",
+        "PZEM_RX_5V",
+        "PZEM_TX_3V3",
+        "PZEM_TX_5V",
+        "RELAY_CTRL",
+        "RELAY_GATE",
+        "RELAY_IN"
+      ],
+      "footprints": 29,
+      "pads": 104,
+      "tracks": 109,
+      "vias": 15,
+      "zones": [
+        {
+          "net": "GND",
+          "layer": "B.Cu",
+          "filled": true
+        }
+      ],
+      "unconnected_count": 0,
+      "net_pad_counts": {
+        "+3V3": 3,
+        "+5V": 7,
+        "+5V_IN": 2,
+        "BUTTON": 4,
+        "GND": 24,
+        "PZEM_RX_3V3": 3,
+        "PZEM_RX_5V": 2,
+        "PZEM_TX_3V3": 2,
+        "PZEM_TX_5V": 2,
+        "RELAY_CTRL": 2,
+        "RELAY_GATE": 5,
+        "RELAY_IN": 3
+      },
+      "issues": [],
+      "warnings": []
+    }
+  ]
+}
+exit_code=0
+=== render_wiring.py (PE stud + J2/J3 labels) ===
+Rendering main_harness.yaml ...
+WireViz 0.4.1
+Input file:   D:\Projects\Zed\SMART-PLUG-V2\hardware\wiring\main_harness.yaml
+Output file:  D:\Projects\Zed\SMART-PLUG-V2\hardware\wiring\renders\main_harness.[gv|png|svg]
+  PDF: main_harness.pdf (52659 bytes)
+Rendering metering_harness.yaml ...
+WireViz 0.4.1
+Input file:   D:\Projects\Zed\SMART-PLUG-V2\hardware\wiring\metering_harness.yaml
+Output file:  D:\Projects\Zed\SMART-PLUG-V2\hardware\wiring\renders\metering_harness.[gv|png|svg]
+  PDF: metering_harness.pdf (46010 bytes)
+
+Rendered 2 harnesses to D:\Projects\Zed\SMART-PLUG-V2\hardware\wiring\renders
+exit_code=0
+=== validate_connectivity.py (PE stud) ===
+{
+  "pe_path": "PASS",
+  "relay_contacts_separate": "PASS",
+  "relay_coil_selv": "PASS",
+  "pzem_isolation": "PASS",
+  "mains_selv_separation": "PASS",
+  "gpio_crosscheck": "PASS",
+  "bom_crosscheck": "PASS",
+  "overall_status": "PASS"
+}
+exit_code=0
+=== render_wiring.py (PZEM L/N sense) ===
+Rendering main_harness.yaml ...
+WireViz 0.4.1
+Input file:   D:\Projects\Zed\SMART-PLUG-V2\hardware\wiring\main_harness.yaml
+Output file:  D:\Projects\Zed\SMART-PLUG-V2\hardware\wiring\renders\main_harness.[gv|png|svg]
+  PDF: main_harness.pdf (52659 bytes)
+Rendering metering_harness.yaml ...
+WireViz 0.4.1
+Input file:   D:\Projects\Zed\SMART-PLUG-V2\hardware\wiring\metering_harness.yaml
+Output file:  D:\Projects\Zed\SMART-PLUG-V2\hardware\wiring\renders\metering_harness.[gv|png|svg]
+  PDF: metering_harness.pdf (47410 bytes)
+
+Rendered 2 harnesses to D:\Projects\Zed\SMART-PLUG-V2\hardware\wiring\renders
+exit_code=0
+=== validate_connectivity.py (PZEM L/N sense) ===
+{
+  "pe_path": "PASS",
+  "relay_contacts_separate": "PASS",
+  "relay_coil_selv": "PASS",
+  "pzem_isolation": "PASS",
+  "mains_selv_separation": "PASS",
+  "gpio_crosscheck": "PASS",
+  "bom_crosscheck": "PASS",
+  "overall_status": "PASS"
+}
+exit_code=0
+=== audit_pcb_paths.py (zero-length cleanup) ===
+python.exe : Adding duplicate image handler for 'PNG file'
+At line:1 char:52
++ ... og"; $out = & tools\kicad\bin\python.exe scripts\audit_pcb_paths.py 2 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Adding duplicat... for 'PNG file':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Adding duplicate image handler for 'JPEG file'
+Adding duplicate image handler for 'TIFF file'
+Adding duplicate image handler for 'GIF file'
+Adding duplicate image handler for 'PNM file'
+Adding duplicate image handler for 'PCX file'
+Adding duplicate image handler for 'IFF file'
+Adding duplicate image handler for 'Windows icon file'
+Adding duplicate image handler for 'Windows cursor file'
+Adding duplicate image handler for 'Windows animated cursor file'
+Adding duplicate image handler for 'TGA file'
+Adding duplicate image handler for 'XPM file'
+Adding duplicate image handler for 'WebP file'
+{
+  "generated_at": "2026-11-25",
+  "status": "PASS",
+  "limitations": [
+    "Digital continuity/net audit only; not a creepage, hipot, or safety proof.",
+    "Expected nets are documented design intent, not an independent schematic netlist.",
+    "Unused header pins and NC pins are allowed to be netless; they are not failures."
+  ],
+  "boards": [
+    {
+      "board": "psu",
+      "file": "hardware\\kicad\\psu_rev_d.kicad_pcb",
+      "status": "PASS",
+      "expected_nets": [
+        "+5V",
+        "+5V_PRE",
+        "GND",
+        "L_FUSED",
+        "L_IN",
+        "L_LOAD",
+        "N_MAINS"
+      ],
+      "actual_nets": [
+        "+5V",
+        "+5V_PRE",
+        "GND",
+        "L_FUSED",
+        "L_IN",
+        "L_LOAD",
+        "N_MAINS"
+      ],
+      "footprints": 19,
+      "pads": 34,
+      "tracks": 37,
+      "vias": 6,
+      "zones": [],
+      "unconnected_count": 0,
+      "net_pad_counts": {
+        "+5V": 7,
+        "+5V_PRE": 2,
+        "GND": 7,
+        "L_FUSED": 3,
+        "L_IN": 2,
+        "L_LOAD": 3,
+        "N_MAINS": 4
+      },
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "board": "carrier",
+      "file": "hardware\\kicad\\smartplug.kicad_pcb",
+      "status": "PASS",
+      "expected_nets": [
+        "+3V3",
+        "+5V",
+        "+5V_IN",
+        "BUTTON",
+        "GND",
+        "PZEM_RX_3V3",
+        "PZEM_RX_5V",
+        "PZEM_TX_3V3",
+        "PZEM_TX_5V",
+        "RELAY_CTRL",
+        "RELAY_GATE",
+        "RELAY_IN"
+      ],
+      "actual_nets": [
+        "+3V3",
+        "+5V",
+        "+5V_IN",
+        "BUTTON",
+        "GND",
+        "PZEM_RX_3V3",
+        "PZEM_RX_5V",
+        "PZEM_TX_3V3",
+        "PZEM_TX_5V",
+        "RELAY_CTRL",
+        "RELAY_GATE",
+        "RELAY_IN"
+      ],
+      "footprints": 29,
+      "pads": 104,
+      "tracks": 101,
+      "vias": 15,
+      "zones": [
+        {
+          "net": "GND",
+          "layer": "B.Cu",
+          "filled": true
+        }
+      ],
+      "unconnected_count": 0,
+      "net_pad_counts": {
+        "+3V3": 3,
+        "+5V": 7,
+        "+5V_IN": 2,
+        "BUTTON": 4,
+        "GND": 24,
+        "PZEM_RX_3V3": 3,
+        "PZEM_RX_5V": 2,
+        "PZEM_TX_3V3": 2,
+        "PZEM_TX_5V": 2,
+        "RELAY_CTRL": 2,
+        "RELAY_GATE": 5,
+        "RELAY_IN": 3
+      },
+      "issues": [],
+      "warnings": []
+    }
+  ]
+}
+exit_code=0

@@ -1,0 +1,96 @@
+{
+  "name": "SMART-PLUG-UNIFIED-SINGLE-SHEET",
+  "owner_uuid": "075e7d8348e64dbfbb44aca24b01cfa9",
+  "creator_uuid": "075e7d8348e64dbfbb44aca24b01cfa9",
+  "created_at": "2026-12-06 09:16:50",
+  "updated_at": "2026-12-06 09:16:50",
+  "modifier_uuid": "075e7d8348e64dbfbb44aca24b01cfa9",
+  "content": "Unified single-sheet end-to-end electrical schematic",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "5b71394ab7fc1a6b",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "32eb0aafb423947a": {
+        "uuid": "32eb0aafb423947a",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "88e7bb563e903bed": {
+        "uuid": "88e7bb563e903bed",
+        "name": "UNIFIED",
+        "board": "",
+        "source": "",
+        "version": "1796529189085",
+        "updateTime": 1796529189085
+      }
+    },
+    "sheets": {
+      "f0dba9d7a559bbfd": {
+        "uuid": "f0dba9d7a559bbfd",
+        "title": "SHEET_1",
+        "schematic_uuid": "88e7bb563e903bed",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796529189085",
+        "updateTime": 1796529189085
+      }
+    },
+    "pcbs": {
+      "42bf205d584e9424": {
+        "uuid": "42bf205d584e9424",
+        "title": "PCB1",
+        "board": "32eb0aafb423947a",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796524534924",
+        "updateTime": 1796524534924
+      }
+    },
+    "panels": {
+      "e6d8f11916380b0b": {
+        "uuid": "e6d8f11916380b0b",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "075e7d8348e64dbfbb44aca24b01cfa9"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "5b71394ab7fc1a6b",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

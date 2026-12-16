@@ -1,0 +1,41 @@
+{
+  "drawings": {
+    "expected": 24,
+    "pdf_found": 24,
+    "missing": [],
+    "svg_found": 24,
+    "png_found": 24
+  },
+  "master_book": {
+    "pages": 30,
+    "toc": 30
+  },
+  "native_project": {
+    "folder_exists": true,
+    "esch2_pages": 18,
+    "index_exists": true,
+    "netlist": true,
+    "netlist_components": 46
+  },
+  "source_integrity": {
+    "carrier": "baeef30f1bf0ff1bb7ddfb49a8c64d37312be24931f3f63243361bbc8676befe",
+    "psu": "b02657feeb968879c1f470fd06be188e7b6bb1a174d19f154d1c0badc5f91f4e",
+    "carrier_ok": true,
+    "psu_ok": true
+  },
+  "inventory": {
+    "files": 281,
+    "bytes": 55737979,
+    "pdfs": 40,
+    "html": 0,
+    "svg": 47,
+    "png": 47,
+    "csv": 16,
+    "json": 21
+  },
+  "drawing_validation": {
+    "all_pdf_ok": true,
+    "all_svg_ok": true,
+    "missing": []
+  }
+}

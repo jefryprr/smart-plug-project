@@ -9,6 +9,7 @@
 - Tidak ada jaminan L/N tetap pada posisi yang sama setiap kali dicolok.
 - Sakelar satu kutub dapat meninggalkan konduktor lain tetap bertegangan.
 - Warna kabel bukan bukti polaritas pada instalasi yang salah.
+- **F1 dan TF1 saat ini hanya berada di TB1 pin2 (L_IN).** Jika Schuko dibalik, fuse/TCO berada di N dan L tetap tidak dilindungi fuse/TCO. Relay 2-pole tidak menggantikan proteksi overcurrent 2-pole. Ini `BLOCKED` sampai engineer memilih double-pole fuse/breaker, input non-reversible, atau safety case yang menerima single-pole protection.
 
 ## 2. Keputusan yang diminta
 

@@ -1,0 +1,46 @@
+🎚 **Kabel Konektor JST XH 2.54 mm -  2 3 4 5 6 7 8 9 10 12 Pin Male Female per 1 pasang set**
+10 variants | Ukuran
+
+1. **10 Pin**
+   💰 Rp11.500
+   ✅ In stock | 🆔 model_id: `185632773931`
+
+2. **12 Pin**
+   💰 Rp12.500
+   ✅ In stock | 🆔 model_id: `185632773932`
+
+3. **2 Pin**
+   💰 Rp3.500
+   ✅ In stock | 🆔 model_id: `223319369226`
+
+4. **3 Pin**
+   💰 Rp4.500
+   ✅ In stock | 🆔 model_id: `223319369227`
+
+5. **4 Pin**
+   💰 Rp5.500
+   ✅ In stock | 🆔 model_id: `223319369228`
+
+6. **8 Pin**
+   💰 Rp9.500
+   ✅ In stock | 🆔 model_id: `185632773929`
+
+7. **9 Pin**
+   💰 Rp10.500
+   ✅ In stock | 🆔 model_id: `185632773930`
+
+8. **5 Pin**
+   💰 Rp6.500
+   ❌ Out of stock | 🆔 model_id: `223319369229`
+
+9. **7 Pin**
+   💰 Rp8.500
+   ✅ In stock | 🆔 model_id: `185632773928`
+
+10. **6 Pin**
+   💰 Rp7.500
+   ❌ Out of stock | 🆔 model_id: `223319369230`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/1201382/29513958183

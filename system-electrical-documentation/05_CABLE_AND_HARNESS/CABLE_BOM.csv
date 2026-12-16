@@ -1,0 +1,17 @@
+cable_id,description,qty,status
+WL,"1 conductor, 1.5 mm2, 0.20 m m",1,DOCUMENTED-EXTERNAL
+WN,"1 conductor, 1.5 mm2, 0.20 m m",1,DOCUMENTED-EXTERNAL
+WPE_IN,"1 conductor, 1.5 mm2, 0.20 m m",1,DOCUMENTED-EXTERNAL
+WPE_OUT,"1 conductor, 1.5 mm2, 0.15 m m",1,DOCUMENTED-EXTERNAL
+WL_OUT,"1 conductor, 1.5 mm2, 0.15 m m",1,DOCUMENTED-EXTERNAL
+WN_OUT,"1 conductor, 1.5 mm2, 0.15 m m",1,DOCUMENTED-EXTERNAL
+WOUT_L,"1 conductor, 1.5 mm2, 0.10 m m",1,DOCUMENTED-EXTERNAL
+WOUT_N,"1 conductor, 1.5 mm2, 0.10 m m",1,DOCUMENTED-EXTERNAL
+W5V_CARRIER,"2 conductor, 0.5 mm2, 0.20 m m",1,DOCUMENTED-EXTERNAL
+W5V_RELAY,"2 conductor, 0.5 mm2, 0.20 m m",1,DOCUMENTED-EXTERNAL
+WRELAY,"2 conductor, 0.25 mm2, 0.15 m m",1,DOCUMENTED-EXTERNAL
+W_CT,"2 conductor, 0.25 mm2, 0.20 m m",1,DOCUMENTED-EXTERNAL
+W_PZEM_5V,"2 conductor, 0.25 mm2, 0.20 m m",1,DOCUMENTED-EXTERNAL
+W_TTL,"2 conductor, 0.25 mm2, 0.20 m m",1,DOCUMENTED-EXTERNAL
+W_PZEM_L,"1 conductor, 0.5 mm2, 0.20 m m",1,DOCUMENTED-EXTERNAL
+W_PZEM_N,"1 conductor, 0.5 mm2, 0.20 m m",1,DOCUMENTED-EXTERNAL

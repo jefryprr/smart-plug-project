@@ -1,0 +1,12 @@
+item,system_id,easyeda_designator,board,category,value,device,qty,page,status,note
+H-001,OFFBOARD:P1,P1,OFFBOARD,AC input connector,Type F plug,XH2.54-3P,1,S01_AC_INPUT_PROTECTION,DOCUMENTED-EXTERNAL,Physical plug model not measured.
+H-002,OFFBOARD:PE1,PE1,OFFBOARD,Protective earth terminal,PE stud,TP-橘色测试点,1,S01_AC_INPUT_PROTECTION,DOCUMENTED-EXTERNAL,PE path not continuity-tested.
+H-008,OFFBOARD:X1,X1,OFFBOARD,AC output connector,Type F socket,XH2.54-3P,1,S01_AC_INPUT_PROTECTION,DOCUMENTED-EXTERNAL,Physical socket model not measured.
+H-022,OFFBOARD:U1,U1,OFFBOARD,MCU module,ESP32-S3-DevKitC-1-N16R8,ESP32-S3-DEVKITC-1-N8,1,S05_ESP32_MAPPING,USER_CONFIRMED,Library symbol is N8; pin mapping is v1.0-identical. N16R8 marking unverified.
+H-024,OFFBOARD:U2,U2,OFFBOARD,Energy meter module,PZEM-004T V4,XH2.54-8PIN,1,S06_PZEM_MEASUREMENT,DOCUMENTATION_DEFICIENT,"Pin order [L,N,CT,CT,5V,GND,TX,RX] is a project assumption; verify module marking."
+H-025,OFFBOARD:CT1,CT1,OFFBOARD,Current transformer,100A CT,XH2.54-2P,1,S06_PZEM_MEASUREMENT,DOCUMENTED-EXTERNAL,Orientation/ratio unverified.
+H-036,OFFBOARD:K1,K1,OFFBOARD,Relay module,2CH-5V-OPTO-10A,XH2.54-8PIN,1,S09_OUTPUT_SWITCHING,DOCUMENTATION_DEFICIENT,"Pin order [VCC,GND,IN1,IN2,COM1,NO1,COM2,NO2] is a project assumption; verify module."
+H-039,OFFBOARD:SW1,SW1,OFFBOARD,Push button,Panel button,SWITCH,1,S10_BUTTON_UI,DOCUMENTED-EXTERNAL,Physical button type/rating unverified.
+H-040,OFFBOARD:U10,U10,OFFBOARD,Temperature sensor,DS18B20,DS18B20,1,S11_EXTERNAL_MODULES,PROVISIONAL,Pull-up and cable not on PCB.
+H-041,OFFBOARD:R9,R9,OFFBOARD,Resistor,4.7k,R0805测试,1,S11_EXTERNAL_MODULES,PROVISIONAL,
+H-042,OFFBOARD:W5V_CARRIER,W5V_CARRIER,OFFBOARD,Cable assembly,W5V_CARRIER cable,XH2.54-2P,1,S12_INTERBOARD_CONNECTIVITY,DOCUMENTED-EXTERNAL,Cable links PSU +5V to carrier +5V_IN; GND is the common return. Physical cable not tested.

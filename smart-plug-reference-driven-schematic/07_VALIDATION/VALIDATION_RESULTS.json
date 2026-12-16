@@ -1,0 +1,108 @@
+{
+  "status": "DIGITAL_COMPLETE / ENGINEERING_REVIEW_REQUIRED / HARDWARE_VALIDATION_REQUIRED / SAFETY HOLD",
+  "design_revision": "REV_D / DIRECT-V3 (no-socket)",
+  "coverage": {
+    "design_revision": "REV_D / DIRECT-V3 (no-socket)",
+    "schematic_document": "DIRECT_WIRED",
+    "schematic_sheet": "SHEET_1",
+    "components": 44,
+    "removed_components": [
+      "J1A",
+      "J1B"
+    ],
+    "total_pins": 181,
+    "mapped_pins": 122,
+    "mapped_pins_with_exact_wire_endpoint": 122,
+    "mapped_pin_direct_coverage_percent": 100.0,
+    "external_pins": 32,
+    "external_pins_with_exact_wire_endpoint": 32,
+    "external_direct_coverage_percent": 100.0,
+    "nets": 23,
+    "netlist_mismatches": 0,
+    "netlist_missing": 0,
+    "netlist_extra": 0,
+    "cross_net_geometric_conflicts": 0,
+    "wire_groups": 250,
+    "wire_segments": 344,
+    "power_ground_symbols": 12,
+    "drc_errors": 0,
+    "drc_warnings": 3,
+    "drc_warning_rules": [
+      "ATTRMATCHCODE",
+      "CHECKFLOATPIN x2"
+    ],
+    "schematic_documents_count": 1,
+    "schematic_sheets_count": 1,
+    "pdf_pages": 1,
+    "page_size_units": {
+      "width": 3100,
+      "height": 1750
+    },
+    "page_size_mm": {
+      "width": 787.4,
+      "height": 444.5
+    },
+    "pdf_mediabox_mm": {
+      "width": 789.69,
+      "height": 447.21
+    },
+    "reopen_pass": true,
+    "deliverable_reopen_pass": true,
+    "netlist_prereopen_postreopen_identical": true,
+    "source_pcb_sha256": {
+      "carrier_smartplug_kicad_pcb": "baeef30f1bf0ff1bb7ddfb49a8c64d37312be24931f3f63243361bbc8676befe",
+      "psu_rev_d_kicad_pcb": "b02657feeb968879c1f470fd06be188e7b6bb1a174d19f154d1c0badc5f91f4e"
+    },
+    "source_pcb_unchanged": true,
+    "firmware_unchanged": true,
+    "artifact_sha256": {
+      "pdf": "9ada25ea450b736824da5e0824efdacf90fa3ab61303c0ec6d97aaa70c3e1a70",
+      "svg": "a8b07896055e76ea1e12b641b4e69c99a9dea4ff837c2793b4b59d53ab067ba9",
+      "png": "cfc299c8164342d9aabe38f9d8edee634a7203d74c88c3cc3d3f4628550ba231",
+      "native_eprj3": "cb53fefc289ee2147ca0dc18d8f55cf393facafe7b5ce107a88db69076dfbafe",
+      "native_sheet_esch2": "7d3b2de14520e1ba9b4cc318450e3a417a0d66a7f66695dc363fb8558b47dbb2"
+    },
+    "status": "DIGITAL_COMPLETE",
+    "engineering_review": "ENGINEERING_REVIEW_REQUIRED",
+    "safety": "HARDWARE_VALIDATION_REQUIRED / HOLD"
+  },
+  "artifacts": {
+    "pdf": {
+      "path": "smart-plug-reference-driven-schematic/01_MASTER_ENGINEERING_DRAWING/DIRECT_WIRED_V3/SMART_PLUG_DIRECT_WIRED_V3.pdf",
+      "sha256": "9ada25ea450b736824da5e0824efdacf90fa3ab61303c0ec6d97aaa70c3e1a70"
+    },
+    "svg": {
+      "path": "smart-plug-reference-driven-schematic/01_MASTER_ENGINEERING_DRAWING/DIRECT_WIRED_V3/SMART_PLUG_DIRECT_WIRED_V3.svg",
+      "sha256": "a8b07896055e76ea1e12b641b4e69c99a9dea4ff837c2793b4b59d53ab067ba9"
+    },
+    "png": {
+      "path": "smart-plug-reference-driven-schematic/01_MASTER_ENGINEERING_DRAWING/DIRECT_WIRED_V3/SMART_PLUG_DIRECT_WIRED_V3.png",
+      "sha256": "cfc299c8164342d9aabe38f9d8edee634a7203d74c88c3cc3d3f4628550ba231"
+    },
+    "native_project": {
+      "path": "smart-plug-reference-driven-schematic/02_NATIVE_EASYEDA/SMART_PLUG_DIRECT_WIRED_V3/SMART_PLUG_DIRECT_WIRED_V3.eprj3",
+      "sha256": "cb53fefc289ee2147ca0dc18d8f55cf393facafe7b5ce107a88db69076dfbafe"
+    },
+    "native_sheet_esch2": {
+      "path": "smart-plug-reference-driven-schematic/02_NATIVE_EASYEDA/SMART_PLUG_DIRECT_WIRED_V3/sch/DIRECT_WIRED/SHEET_1.esch2",
+      "sha256": "7d3b2de14520e1ba9b4cc318450e3a417a0d66a7f66695dc363fb8558b47dbb2"
+    }
+  },
+  "scorecard": {
+    "reference_study": "PASS (retained)",
+    "no_socket_revision": "PASS (J1A/J1B removed)",
+    "native_record_writer": "PASS",
+    "net_aware_router": "PASS",
+    "mapped_pin_direct_coverage": "PASS (122/122)",
+    "external_direct_coverage": "PASS (32/32)",
+    "netlist_equivalence": "PASS (0 mismatch)",
+    "cross_net_geometric_conflicts": "PASS (0)",
+    "functional_poc": "PASS (record-writer T-junction/crossing sandbox)",
+    "subsystem_poc": "PASS (44-component no-socket integration)",
+    "native_reopen": "PASS",
+    "one_schematic_one_sheet": "PASS",
+    "one_page_vector_pdf": "PASS",
+    "visual_readability": "PASS WITH NOTES (dense U1 pin names; engineering review required)",
+    "safety": "HOLD"
+  }
+}

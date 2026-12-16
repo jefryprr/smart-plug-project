@@ -1,0 +1,156 @@
+{
+  "generated_utc": "2026-12-06T03:53:58.474162+00:00",
+  "summary": {
+    "pass": 22,
+    "fail": 0,
+    "hold": 2,
+    "not_verified": 0,
+    "not_executed": 0
+  },
+  "results": [
+    {
+      "id": "TEST-001",
+      "name": "PDF page count",
+      "status": "PASS",
+      "detail": "pages=1"
+    },
+    {
+      "id": "TEST-002",
+      "name": "EasyEDA schematic sheet count",
+      "status": "PASS",
+      "detail": "native readback: 1 sheet (SHEET_1)"
+    },
+    {
+      "id": "TEST-003",
+      "name": "EasyEDA schematic document count",
+      "status": "PASS",
+      "detail": "native readback: 1 document (UNIFIED)"
+    },
+    {
+      "id": "TEST-004",
+      "name": "Component coverage",
+      "status": "PASS",
+      "detail": "expected=46 actual=46 missing=[] extra=[]"
+    },
+    {
+      "id": "TEST-005",
+      "name": "Pin coverage",
+      "status": "PASS",
+      "detail": "rows=225 classes={'MAPPED/CONNECTED': 134, 'INTENTIONAL_NC': 91}"
+    },
+    {
+      "id": "TEST-006",
+      "name": "Internal PCB connectivity",
+      "status": "PASS",
+      "detail": "mapped=134 mismatches=0"
+    },
+    {
+      "id": "TEST-007",
+      "name": "External wiring coverage",
+      "status": "HOLD",
+      "detail": "16 cables documented; PZEM, relay, Type F, CT, DS18B20, JP1, fuse rating remain HOLD"
+    },
+    {
+      "id": "TEST-008",
+      "name": "Component identity preservation",
+      "status": "PASS",
+      "detail": "original reference stored in Original Reference property; 46 unique refs"
+    },
+    {
+      "id": "TEST-009",
+      "name": "No unintended duplicate components",
+      "status": "PASS",
+      "detail": "0 duplicates in netlist"
+    },
+    {
+      "id": "TEST-010",
+      "name": "No missing verified connections",
+      "status": "PASS",
+      "detail": "0 endpoint mismatches"
+    },
+    {
+      "id": "TEST-011",
+      "name": "No unexpected connections",
+      "status": "PASS",
+      "detail": "23 nets, exact endpoint sets"
+    },
+    {
+      "id": "TEST-012",
+      "name": "No accidental domain merge",
+      "status": "PASS",
+      "detail": "no net contains both mains and SELV pins; PE separate"
+    },
+    {
+      "id": "TEST-013",
+      "name": "Native electrical object validation",
+      "status": "PASS",
+      "detail": "native symbols, pins, wires, net labels; 7 direct links"
+    },
+    {
+      "id": "TEST-014",
+      "name": "Project reopen",
+      "status": "PASS",
+      "detail": "1 doc / 1 sheet / 46 components; see EASYEDA_REOPEN_REPORT.md"
+    },
+    {
+      "id": "TEST-015",
+      "name": "Netlist equivalence after reopen",
+      "status": "PASS",
+      "detail": "0 differences"
+    },
+    {
+      "id": "TEST-016",
+      "name": "PDF drawing coverage",
+      "status": "PASS",
+      "detail": "refs_found=46/46 missing=[]"
+    },
+    {
+      "id": "TEST-017",
+      "name": "Visual readability",
+      "status": "HOLD",
+      "detail": "zoom-readable; full-size print readability not verified; some long U1/U9 names overlap labels"
+    },
+    {
+      "id": "TEST-018",
+      "name": "Drawing clipping",
+      "status": "PASS",
+      "detail": "text_blocks=347 inside=True page=Rect(0.0, 0.0, 3373.199951171875, 2386.550048828125)"
+    },
+    {
+      "id": "TEST-019",
+      "name": "SVG integrity",
+      "status": "PASS",
+      "detail": "viewBox=-10.5 -3314.5 4697 3325"
+    },
+    {
+      "id": "TEST-020",
+      "name": "PNG integrity",
+      "status": "PASS",
+      "detail": "14055x9944 mode=RGB"
+    },
+    {
+      "id": "TEST-021",
+      "name": "Source integrity",
+      "status": "PASS",
+      "detail": "carrier/PSU SHA-256 match previous package"
+    },
+    {
+      "id": "TEST-022",
+      "name": "Safety issue transparency",
+      "status": "PASS",
+      "detail": "register rows=27; 9 HOLDs on sheet"
+    },
+    {
+      "id": "TEST-023",
+      "name": "PDF and EasyEDA equivalence",
+      "status": "PASS",
+      "detail": "PDF is direct export of native sheet; 0 embedded raster images; same netlist"
+    },
+    {
+      "id": "TEST-024",
+      "name": "No visual collage",
+      "status": "PASS",
+      "detail": "one native sheet, one title block, no imported SVG/PDF background, 0 embedded images in PDF"
+    }
+  ]
+}

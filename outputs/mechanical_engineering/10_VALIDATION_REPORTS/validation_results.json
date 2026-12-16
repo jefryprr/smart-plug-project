@@ -1,0 +1,597 @@
+{
+  "status": "PASS",
+  "failures": [],
+  "pdf": {
+    "pages": 35,
+    "a3_pages": 16,
+    "a4_pages": 19,
+    "blank_pages": [],
+    "raster_images": 0,
+    "clipped_blocks": [],
+    "page_info": [
+      {
+        "page": 1,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 1029,
+        "drawings": 13,
+        "images": 0
+      },
+      {
+        "page": 2,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 1412,
+        "drawings": 18,
+        "images": 0
+      },
+      {
+        "page": 3,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 1246,
+        "drawings": 41,
+        "images": 0
+      },
+      {
+        "page": 4,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 2097,
+        "drawings": 17,
+        "images": 0
+      },
+      {
+        "page": 5,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 1315,
+        "drawings": 14,
+        "images": 0
+      },
+      {
+        "page": 6,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 1216,
+        "drawings": 20,
+        "images": 0
+      },
+      {
+        "page": 7,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 757,
+        "drawings": 1,
+        "images": 0
+      },
+      {
+        "page": 8,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 1463,
+        "images": 0
+      },
+      {
+        "page": 9,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 789,
+        "images": 0
+      },
+      {
+        "page": 10,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 997,
+        "images": 0
+      },
+      {
+        "page": 11,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 663,
+        "images": 0
+      },
+      {
+        "page": 12,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 641,
+        "images": 0
+      },
+      {
+        "page": 13,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 749,
+        "images": 0
+      },
+      {
+        "page": 14,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 717,
+        "images": 0
+      },
+      {
+        "page": 15,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 759,
+        "images": 0
+      },
+      {
+        "page": 16,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 723,
+        "images": 0
+      },
+      {
+        "page": 17,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 7153,
+        "images": 0
+      },
+      {
+        "page": 18,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 979,
+        "images": 0
+      },
+      {
+        "page": 19,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 1253,
+        "images": 0
+      },
+      {
+        "page": 20,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 719,
+        "images": 0
+      },
+      {
+        "page": 21,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 1412,
+        "images": 0
+      },
+      {
+        "page": 22,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 915,
+        "images": 0
+      },
+      {
+        "page": 23,
+        "width": 1190.55,
+        "height": 841.89,
+        "text_chars": 0,
+        "drawings": 3253,
+        "images": 0
+      },
+      {
+        "page": 24,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 2678,
+        "drawings": 34,
+        "images": 0
+      },
+      {
+        "page": 25,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 3205,
+        "drawings": 47,
+        "images": 0
+      },
+      {
+        "page": 26,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 1048,
+        "drawings": 20,
+        "images": 0
+      },
+      {
+        "page": 27,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 5288,
+        "drawings": 74,
+        "images": 0
+      },
+      {
+        "page": 28,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 3814,
+        "drawings": 62,
+        "images": 0
+      },
+      {
+        "page": 29,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 2346,
+        "drawings": 32,
+        "images": 0
+      },
+      {
+        "page": 30,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 3811,
+        "drawings": 1,
+        "images": 0
+      },
+      {
+        "page": 31,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 2028,
+        "drawings": 1,
+        "images": 0
+      },
+      {
+        "page": 32,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 1281,
+        "drawings": 20,
+        "images": 0
+      },
+      {
+        "page": 33,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 1269,
+        "drawings": 26,
+        "images": 0
+      },
+      {
+        "page": 34,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 1538,
+        "drawings": 1,
+        "images": 0
+      },
+      {
+        "page": 35,
+        "width": 595.28,
+        "height": 841.89,
+        "text_chars": 1461,
+        "drawings": 18,
+        "images": 0
+      }
+    ]
+  },
+  "drawings": [
+    {
+      "name": "GA-001_GENERAL_ASSEMBLY",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 42777,
+      "svg_bytes": 260726,
+      "png_bytes": 344516
+    },
+    {
+      "name": "TV-002_TOP_VIEW",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 38045,
+      "svg_bytes": 128779,
+      "png_bytes": 317743
+    },
+    {
+      "name": "BV-003_BOTTOM_VIEW",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 45705,
+      "svg_bytes": 184945,
+      "png_bytes": 416553
+    },
+    {
+      "name": "FV-004_FRONT_VIEW",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 34671,
+      "svg_bytes": 109905,
+      "png_bytes": 203071
+    },
+    {
+      "name": "RS-005_REAR_VIEW",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 34445,
+      "svg_bytes": 107341,
+      "png_bytes": 229583
+    },
+    {
+      "name": "LS-006_LEFT_SIDE",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 34715,
+      "svg_bytes": 115825,
+      "png_bytes": 240340
+    },
+    {
+      "name": "RS-007_RIGHT_SIDE",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 35824,
+      "svg_bytes": 115605,
+      "png_bytes": 270701
+    },
+    {
+      "name": "SA-008_SECTION_AA",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 35672,
+      "svg_bytes": 122422,
+      "png_bytes": 229105
+    },
+    {
+      "name": "SB-009_SECTION_BB",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 36193,
+      "svg_bytes": 121035,
+      "png_bytes": 329139
+    },
+    {
+      "name": "EX-010_EXPLODED",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 121733,
+      "svg_bytes": 1478438,
+      "png_bytes": 629583
+    },
+    {
+      "name": "PM-011_PCB_MOUNTING",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 38104,
+      "svg_bytes": 146730,
+      "png_bytes": 273776
+    },
+    {
+      "name": "OD-012_OLED_DEFERRED",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 39234,
+      "svg_bytes": 180442,
+      "png_bytes": 273356
+    },
+    {
+      "name": "CE-013_CABLE_ENTRY",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 34526,
+      "svg_bytes": 112511,
+      "png_bytes": 211376
+    },
+    {
+      "name": "FL-014_FASTENERS",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 43317,
+      "svg_bytes": 207789,
+      "png_bytes": 406285
+    },
+    {
+      "name": "CM-015_CLEARANCE",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 41390,
+      "svg_bytes": 142417,
+      "png_bytes": 360882
+    },
+    {
+      "name": "CS-016_COORDINATE_MASTER",
+      "files_ok": true,
+      "pdf_pages": 1,
+      "page_size_pt": [
+        1190.55,
+        841.89
+      ],
+      "pdf_bytes": 47785,
+      "svg_bytes": 370613,
+      "png_bytes": 487770
+    }
+  ],
+  "tables": {
+    "components_expected": 21,
+    "components_csv": 21,
+    "holes_expected": 32,
+    "holes_csv": 32,
+    "fasteners_expected": 9,
+    "fasteners_csv": 9,
+    "dimensions_expected": 21,
+    "dimensions_csv": 21
+  },
+  "stl": [
+    {
+      "file": "body_bottom_recommended.stl",
+      "watertight": true,
+      "vertices": 16918,
+      "faces": 33868,
+      "volume_mm3": 182477.91
+    },
+    {
+      "file": "body_top_recommended.stl",
+      "watertight": true,
+      "vertices": 3812,
+      "faces": 7644,
+      "volume_mm3": 84689.63
+    },
+    {
+      "file": "button_plunger.stl",
+      "watertight": true,
+      "vertices": 1197,
+      "faces": 2390,
+      "volume_mm3": 2125.99
+    },
+    {
+      "file": "devkit_key.stl",
+      "watertight": true,
+      "vertices": 520,
+      "faces": 1044,
+      "volume_mm3": 2676.84
+    },
+    {
+      "file": "gasket.stl",
+      "watertight": true,
+      "vertices": 528,
+      "faces": 1056,
+      "volume_mm3": 1973.12
+    },
+    {
+      "file": "m3_spacer.stl",
+      "watertight": true,
+      "vertices": 528,
+      "faces": 1056,
+      "volume_mm3": 30.76
+    },
+    {
+      "file": "psu_bracket.stl",
+      "watertight": true,
+      "vertices": 1028,
+      "faces": 2068,
+      "volume_mm3": 6384.89
+    },
+    {
+      "file": "pzem_bracket.stl",
+      "watertight": true,
+      "vertices": 1280,
+      "faces": 2576,
+      "volume_mm3": 5788.81
+    },
+    {
+      "file": "relay_shelf.stl",
+      "watertight": true,
+      "vertices": 696,
+      "faces": 1396,
+      "volume_mm3": 10670.95
+    },
+    {
+      "file": "rgb_light_pipe.stl",
+      "watertight": true,
+      "vertices": 756,
+      "faces": 1508,
+      "volume_mm3": 1339.6
+    },
+    {
+      "file": "socket_test_coupon.stl",
+      "watertight": true,
+      "vertices": 2036,
+      "faces": 4088,
+      "volume_mm3": 24779.84
+    },
+    {
+      "file": "usb_cover.stl",
+      "watertight": true,
+      "vertices": 1024,
+      "faces": 2052,
+      "volume_mm3": 4626.3
+    }
+  ],
+  "source_hashes": {
+    "parameters.yaml": "ec09da25d8617ca9ca7c91482b0ec7f986a1d87ca473cdd688d4f9b5e21438b2",
+    "components.py": "a87de13637afe8326219e17591a8adf57656e7c5066495db16594d64a63d2807",
+    "enclosure.py": "0545ac7f2d0b4e1eb8ba0568762ef18885693414e55c9361d178f039738b2a9d",
+    "bom_master.csv": "d7f66993845c62d1b458c8a7097a303d2937b1429ca1081958c5d2891182bce1",
+    "main_pdf": "c3797f9371280e2d77497711959c9e77c19565dec15f5b72313e18bcc09da3d7"
+  },
+  "limitations": [
+    "Digital checks only; no physical fit or mains safety validation.",
+    "Many module dimensions are ESTIMATED (socket, relay, PZEM, BLX-A, gland).",
+    "AABB clearance is not electrical clearance/creepage.",
+    "STL/STEP are in CadQuery centred coordinates; global transform X=x+110, Y=y+60."
+  ]
+}

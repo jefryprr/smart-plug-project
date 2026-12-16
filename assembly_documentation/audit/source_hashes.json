@@ -1,0 +1,12 @@
+{
+  "CARRIER": {
+    "file": "hardware\\kicad\\smartplug.kicad_pcb",
+    "sha256": "baeef30f1bf0ff1bb7ddfb49a8c64d37312be24931f3f63243361bbc8676befe",
+    "revision": "REV_D_CORE_ONLY / FAB_RULES_2026-11-28"
+  },
+  "PSU": {
+    "file": "hardware\\kicad\\psu_rev_d.kicad_pcb",
+    "sha256": "b02657feeb968879c1f470fd06be188e7b6bb1a174d19f154d1c0badc5f91f4e",
+    "revision": "REV_D_CORE_ONLY"
+  }
+}

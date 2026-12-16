@@ -1,0 +1,104 @@
+PRINT ORDER - SMART-PLUG-V2 enclosure (MECH_R2 minimal)
+================================================================
+
+FOR: 3D printing service
+PART SET: 5 enclosure parts + 1 socket test coupon
+UNITS: millimetres (STL is already in mm; do NOT scale)
+STATUS: mechanical prototype only - NOT FOR 230 VAC USE
+
+This is a plastic prototype. It is not a certified electrical enclosure.
+Do not install mains wiring or energize 230 VAC. The print shop is only
+responsible for printing the plastic parts to the STL dimensions.
+
+1. FILES AND QUANTITIES
+----------------------------------------------------------------
+
+  0  00_TEST_FIRST_socket_coupon.stl   1  flat, 70 x 70 face on bed, no supports
+  1  01_body_bottom.stl                1  open top up, tree supports for socket and gland
+  2  02_body_top.stl                   1  top face up, no supports
+  3  03_relay_shelf.stl                1  flat plate, tab up, no supports
+  4  04_button_plunger.stl             1  vertical, foot/cap on bed, no supports
+  5  05_devkit_key.stl                 1  flat, plate on bed, no supports
+
+PRINT THE TEST COUPON FIRST. Try the actual DV DSMS-2P-16A socket can through
+the 46.0 mm bore. If it does not pass, stop and report the measured diameter.
+Do not force it; do not ream the body before confirming the coupon.
+
+2. MATERIAL AND SETTINGS
+----------------------------------------------------------------
+
+  Material: ABS/ASA/PC-FR preferred (flame-retardant if available)
+  Mechanical fit only: PETG
+  Not recommended: PLA (low heat deflection)
+  Nozzle: 0.4 mm
+  Layer: 0.20 mm
+  Walls: 4-6 perimeters (at least 1.6 mm; body wall 2.5 mm)
+  Infill: 30-40%
+  Bed: 300 x 300 mm or larger
+  Supports: tree/organic only where listed
+  Post: remove supports, deburr holes, do not drill vent holes
+
+Tolerance target: +/-0.20 mm on holes. Socket bore is 46.0 mm. If the coupon
+is tight, report it. Do not enlarge the body bore beyond 46.2 mm without
+consulting the customer.
+
+3. PART NOTES
+----------------------------------------------------------------
+
+00 TEST COUPON
+   70 x 70 x 8 mm. 46.0 mm through-bore, 50 x 50 x 0.8 mm flange recess,
+   4 x 3.3 mm M4 pilots at 38 x 38, one 4.2 x 5.5 mm M3 insert test hole,
+   one 2.5 x 5.5 mm M3 pilot. Print first.
+
+01 BODY BOTTOM
+   220 x 120 x 60 mm, wall 2.5 mm, corner R4. Open top up.
+   Supports for socket bore (right wall, 46.0 mm) and M16 gland boss (back).
+   No USB opening in this minimal variant. Keep lid/carrier bosses clean;
+   insert holes are 4.2 mm.
+
+02 BODY TOP / LID
+   220 x 120 x 10 mm. Top face up. Gasket ring and button guide on underside.
+   No RGB port in this minimal variant. M3 counterbores 6.5 x 1.8 mm.
+
+03 RELAY SHELF
+   56 x 60.5 x 3 mm plate, front tab 30 x 2 x 16 mm. Print flat, tab up.
+   Four 3 x 8 mm cable-tie slots; two 3.2 mm screw holes.
+   Keep the 10.5 mm rear-right lid-boss relief open.
+
+04 BUTTON PLUNGER
+   56.9 mm overall: 8 x 3 mm foot, 6 mm shaft, 11.8 x 2.5 mm stem,
+   14 x 2 mm cap. Print vertical; use a brim if needed. Do not scale.
+
+05 DEVKIT KEY
+   2 mm plate, 63 mm wide, 18.5 mm tall; arm 2 x 63 x 3 mm.
+   Print flat; 2 mm arm overhang is acceptable. Two 3.2 mm holes.
+
+4. NOT IN THIS FOLDER
+----------------------------------------------------------------
+
+Gasket: cut from 1 mm silicone sheet (218 x 118 / 212 x 112, 3 mm wide).
+PZEM/PSU brackets: not printed; direct-mount with 2 mm insulating spacers.
+USB cover: not printed; USB opening removed, access by opening the lid.
+RGB light pipe: not printed; RGB port removed.
+M3 carrier spacers: not printed; use 1 mm M3 washers.
+
+Do not add these parts unless the customer asks for the full 11-part variant.
+
+REFERENCE/ contains the assembly STEP and verification JSON for the
+customer/engineer. It is NOT a print file; do not slice it.
+
+5. PACKAGING
+----------------------------------------------------------------
+
+Label each part with its number and name. Keep the coupon with the set.
+Ship flat; protect the lid and body faces. Do not install heat-set inserts
+unless separately agreed; holes are 4.2 mm. Include material batch/log if
+available.
+
+6. SAFETY
+----------------------------------------------------------------
+
+This is a mechanical prototype. It is not a certified electrical enclosure.
+Do not use it for 230 VAC, mains wiring, or a finished appliance. The customer
+is responsible for engineering review, material verification, PE continuity,
+hipot/leakage, thermal, IP, and all safety testing before any mains use.

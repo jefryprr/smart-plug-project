@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594.0mm" height="420.0mm" viewBox="0 0 594.0 420.0">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="18" y="24" font-family="Arial, Helvetica, sans-serif" font-size="4.6" font-weight="bold" fill="#000000" text-anchor="start">INDIVIDUAL CABLE ASSEMBLY DRAWINGS</text>
+<text x="18" y="31" font-family="Arial, Helvetica, sans-serif" font-size="2.3" font-weight="normal" fill="#000000" text-anchor="start">Design intent. Lengths are TO BE CONFIRMED FROM MECHANICAL DESIGN. Colours are PROPOSED.</text>
+<rect x="25" y="60" width="115" height="80" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="29" y="67" font-family="Arial, Helvetica, sans-serif" font-size="2.4" font-weight="bold" fill="#000000" text-anchor="start">W5V_CARRIER</text>
+<text x="29" y="73" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">PSU J5 -&gt; carrier J8</text>
+<text x="29" y="79" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">2 x 0.5 mm2, 0.20 m</text>
+<text x="29" y="85" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">Proposed colours: RD/BK</text>
+<line x1="33" y1="98" x2="80" y2="98" stroke="#000000" stroke-width="0.4"/>
+<text x="83" y="99" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">1 +5V -&gt; +5V_IN</text>
+<line x1="33" y1="106" x2="80" y2="106" stroke="#000000" stroke-width="0.4"/>
+<text x="83" y="107" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">2 GND -&gt; GND</text>
+<text x="29" y="130" font-family="Arial, Helvetica, sans-serif" font-size="1.7" font-weight="normal" fill="#800000" text-anchor="start">Status: DOCUMENTED-EXTERNAL / NOT BUILT</text>
+<rect x="155" y="60" width="115" height="80" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="159" y="67" font-family="Arial, Helvetica, sans-serif" font-size="2.4" font-weight="bold" fill="#000000" text-anchor="start">W5V_RELAY</text>
+<text x="159" y="73" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">PSU J6 -&gt; K1 VCC/GND</text>
+<text x="159" y="79" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">2 x 0.5 mm2, 0.20 m</text>
+<text x="159" y="85" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">Proposed colours: RD/BK</text>
+<line x1="163" y1="98" x2="210" y2="98" stroke="#000000" stroke-width="0.4"/>
+<text x="213" y="99" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">1 +5V -&gt; VCC</text>
+<line x1="163" y1="106" x2="210" y2="106" stroke="#000000" stroke-width="0.4"/>
+<text x="213" y="107" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">2 GND -&gt; GND</text>
+<text x="159" y="130" font-family="Arial, Helvetica, sans-serif" font-size="1.7" font-weight="normal" fill="#800000" text-anchor="start">Status: DOCUMENTED-EXTERNAL / NOT BUILT</text>
+<rect x="285" y="60" width="115" height="80" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="289" y="67" font-family="Arial, Helvetica, sans-serif" font-size="2.4" font-weight="bold" fill="#000000" text-anchor="start">WRELAY</text>
+<text x="289" y="73" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Carrier J3 -&gt; K1 IN1/IN2</text>
+<text x="289" y="79" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">2 x 0.25 mm2, 0.15 m</text>
+<text x="289" y="85" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">Proposed colours: WH/GN</text>
+<line x1="293" y1="98" x2="340" y2="98" stroke="#000000" stroke-width="0.4"/>
+<text x="343" y="99" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">3 RELAY_IN -&gt; IN1</text>
+<line x1="293" y1="106" x2="340" y2="106" stroke="#000000" stroke-width="0.4"/>
+<text x="343" y="107" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">4 RELAY_IN -&gt; IN2</text>
+<text x="289" y="130" font-family="Arial, Helvetica, sans-serif" font-size="1.7" font-weight="normal" fill="#800000" text-anchor="start">Status: DOCUMENTED-EXTERNAL / NOT BUILT</text>
+<rect x="25" y="160" width="115" height="80" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="29" y="167" font-family="Arial, Helvetica, sans-serif" font-size="2.4" font-weight="bold" fill="#000000" text-anchor="start">W_TTL</text>
+<text x="29" y="173" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">Carrier J2 -&gt; PZEM U2</text>
+<text x="29" y="179" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">2 x 0.25 mm2, 0.20 m</text>
+<text x="29" y="185" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">Proposed colours: WH/GN</text>
+<line x1="33" y1="198" x2="80" y2="198" stroke="#000000" stroke-width="0.4"/>
+<text x="83" y="199" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">2 PZEM_RX_5V -&gt; RX</text>
+<line x1="33" y1="206" x2="80" y2="206" stroke="#000000" stroke-width="0.4"/>
+<text x="83" y="207" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">3 PZEM_TX_5V -&gt; TX</text>
+<text x="29" y="230" font-family="Arial, Helvetica, sans-serif" font-size="1.7" font-weight="normal" fill="#800000" text-anchor="start">Status: DOCUMENTED-EXTERNAL / NOT BUILT</text>
+<rect x="155" y="160" width="115" height="80" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="159" y="167" font-family="Arial, Helvetica, sans-serif" font-size="2.4" font-weight="bold" fill="#000000" text-anchor="start">W_CT</text>
+<text x="159" y="173" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">CT1 -&gt; PZEM U2</text>
+<text x="159" y="179" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">2 x 0.25 mm2, 0.20 m</text>
+<text x="159" y="185" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">Proposed colours: WH/BK</text>
+<line x1="163" y1="198" x2="210" y2="198" stroke="#000000" stroke-width="0.4"/>
+<text x="213" y="199" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">1 CT_P -&gt; CT_P</text>
+<line x1="163" y1="206" x2="210" y2="206" stroke="#000000" stroke-width="0.4"/>
+<text x="213" y="207" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">2 CT_N -&gt; CT_N</text>
+<text x="159" y="230" font-family="Arial, Helvetica, sans-serif" font-size="1.7" font-weight="normal" fill="#800000" text-anchor="start">Status: DOCUMENTED-EXTERNAL / NOT BUILT</text>
+<rect x="285" y="160" width="115" height="80" fill="none" stroke="#000000" stroke-width="0.35"/>
+<text x="289" y="167" font-family="Arial, Helvetica, sans-serif" font-size="2.4" font-weight="bold" fill="#000000" text-anchor="start">W_PZEM_5V</text>
+<text x="289" y="173" font-family="Arial, Helvetica, sans-serif" font-size="1.9" font-weight="normal" fill="#000000" text-anchor="start">PSU J7 -&gt; PZEM U2</text>
+<text x="289" y="179" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">2 x 0.25 mm2, 0.20 m</text>
+<text x="289" y="185" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">Proposed colours: RD/BK</text>
+<line x1="293" y1="198" x2="340" y2="198" stroke="#000000" stroke-width="0.4"/>
+<text x="343" y="199" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">1 +5V -&gt; +5V</text>
+<line x1="293" y1="206" x2="340" y2="206" stroke="#000000" stroke-width="0.4"/>
+<text x="343" y="207" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#000000" text-anchor="start">2 GND -&gt; GND</text>
+<text x="289" y="230" font-family="Arial, Helvetica, sans-serif" font-size="1.7" font-weight="normal" fill="#800000" text-anchor="start">Status: DOCUMENTED-EXTERNAL / NOT BUILT</text>
+<text x="18" y="260" font-family="Arial, Helvetica, sans-serif" font-size="2.3" font-weight="bold" fill="#000000" text-anchor="start">NOTES</text>
+<text x="18" y="268" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">Mains cables WL/WN/WPE/WL_OUT/WN_OUT/WOUT_L/WOUT_N are 1.5 mm2 design intent; lengths 0.10-0.20 m.</text>
+<text x="18" y="274" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">Mains wire gauge, insulation, terminals and strain relief require a qualified review.</text>
+<text x="18" y="280" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">PE uses green/yellow only; never use green/yellow for another function.</text>
+<text x="18" y="286" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">Do not populate both the J2.4/J3.2 spare GND and the PSU GND wire without a ground-loop review.</text>
+<rect x="10" y="10" width="574.0" height="400.0" fill="none" stroke="#000000" stroke-width="0.6"/>
+<rect x="15" y="15" width="564.0" height="390.0" fill="none" stroke="#000000" stroke-width="0.25"/>
+<line x1="85.5" y1="10" x2="85.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="85.5" y1="405.0" x2="85.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="85.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">1</text>
+<line x1="156.0" y1="10" x2="156.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="156.0" y1="405.0" x2="156.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="156.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">2</text>
+<line x1="226.5" y1="10" x2="226.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="226.5" y1="405.0" x2="226.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="226.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">3</text>
+<line x1="297.0" y1="10" x2="297.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="297.0" y1="405.0" x2="297.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="297.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">4</text>
+<line x1="367.5" y1="10" x2="367.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="367.5" y1="405.0" x2="367.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="367.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">5</text>
+<line x1="438.0" y1="10" x2="438.0" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="438.0" y1="405.0" x2="438.0" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="438.0" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">6</text>
+<line x1="508.5" y1="10" x2="508.5" y2="15" stroke="#000000" stroke-width="0.25"/>
+<line x1="508.5" y1="405.0" x2="508.5" y2="410.0" stroke="#000000" stroke-width="0.25"/>
+<text x="508.5" y="12.5" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">7</text>
+<line x1="10" y1="112.5" x2="15" y2="112.5" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="112.5" x2="584.0" y2="112.5" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="113.3" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">A</text>
+<line x1="10" y1="210.0" x2="15" y2="210.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="210.0" x2="584.0" y2="210.0" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="210.8" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">B</text>
+<line x1="10" y1="307.5" x2="15" y2="307.5" stroke="#000000" stroke-width="0.25"/>
+<line x1="579.0" y1="307.5" x2="584.0" y2="307.5" stroke="#000000" stroke-width="0.25"/>
+<text x="12.5" y="308.3" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="middle">C</text>
+<rect x="399.0" y="367.0" width="180" height="38" fill="none" stroke="#000000" stroke-width="0.5"/>
+<line x1="399.0" y1="367.0" x2="579.0" y2="367.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="375.0" x2="579.0" y2="375.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="383.0" x2="579.0" y2="383.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="391.0" x2="579.0" y2="391.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="397.0" x2="579.0" y2="397.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="399.0" y1="405.0" x2="579.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="449.0" y1="367.0" x2="449.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<line x1="529.0" y1="367.0" x2="529.0" y2="405.0" stroke="#000000" stroke-width="0.25"/>
+<text x="401.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">PROJECT</text>
+<text x="451.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="bold" fill="#000000" text-anchor="start">SMART-PLUG-V2</text>
+<text x="531.0" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">DWG</text>
+<text x="531.0" y="395.0" font-family="Arial, Helvetica, sans-serif" font-size="2.2" font-weight="bold" fill="#000000" text-anchor="start">E15</text>
+<text x="401.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">TITLE</text>
+<text x="451.0" y="392.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="bold" fill="#000000" text-anchor="start">INDIVIDUAL_CABLE_ASSEMBLY_DRAWINGS</text>
+<text x="401.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">REV</text>
+<text x="451.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">A</text>
+<text x="531.0" y="384.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">SHEET 1/1</text>
+<text x="401.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">DATE</text>
+<text x="451.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">2026-12-06</text>
+<text x="531.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="2.0" font-weight="normal" fill="#000000" text-anchor="start">A3</text>
+<text x="401.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="bold" fill="#000000" text-anchor="start">STATUS</text>
+<text x="451.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.8" font-weight="normal" fill="#800000" text-anchor="start">PROVISIONAL / ENGINEERING HOLD</text>
+<text x="531.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="1.5" font-weight="bold" fill="#000000" text-anchor="start">PREPARED BY: automated</text>
+</svg>

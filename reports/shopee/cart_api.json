@@ -1,0 +1,4883 @@
+{
+  "url": "https://shopee.co.id/api/v4/cart/get",
+  "status": 200,
+  "json": {
+    "error": 0,
+    "error_message": "success",
+    "data": {
+      "cart_block_id_list": [
+        {
+          "block_id": "2798689",
+          "block_type": 0,
+          "shopids": [
+            2798689
+          ],
+          "item_briefs": [
+            {
+              "itemid": 41424439830,
+              "modelid": 281983707364,
+              "item_group_id": null,
+              "shopid": 2798689,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795705878
+        },
+        {
+          "block_id": "10027179",
+          "block_type": 0,
+          "shopids": [
+            10027179
+          ],
+          "item_briefs": [
+            {
+              "itemid": 146274095,
+              "modelid": 161991766669,
+              "item_group_id": null,
+              "shopid": 10027179,
+              "price": null,
+              "quantity": 15,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795705573
+        },
+        {
+          "block_id": "120599375",
+          "block_type": 0,
+          "shopids": [
+            120599375
+          ],
+          "item_briefs": [
+            {
+              "itemid": 23348439336,
+              "modelid": 39679081774,
+              "item_group_id": null,
+              "shopid": 120599375,
+              "price": null,
+              "quantity": 3,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795705072
+        },
+        {
+          "block_id": "1205136263",
+          "block_type": 0,
+          "shopids": [
+            1205136263
+          ],
+          "item_briefs": [
+            {
+              "itemid": 25323781459,
+              "modelid": 222679400604,
+              "item_group_id": "486570541195458",
+              "shopid": 1205136263,
+              "price": null,
+              "quantity": 4,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795705063
+        },
+        {
+          "block_id": "9011098",
+          "block_type": 0,
+          "shopids": [
+            9011098
+          ],
+          "item_briefs": [
+            {
+              "itemid": 5116010755,
+              "modelid": 281748328564,
+              "item_group_id": null,
+              "shopid": 9011098,
+              "price": null,
+              "quantity": 4,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 25536852916,
+              "modelid": 215445186725,
+              "item_group_id": null,
+              "shopid": 9011098,
+              "price": null,
+              "quantity": 75,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 40928813469,
+              "modelid": 410569394939,
+              "item_group_id": null,
+              "shopid": 9011098,
+              "price": null,
+              "quantity": 100,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 43520748054,
+              "modelid": 243938979030,
+              "item_group_id": null,
+              "shopid": 9011098,
+              "price": null,
+              "quantity": 100,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 43874361283,
+              "modelid": 296976311201,
+              "item_group_id": null,
+              "shopid": 9011098,
+              "price": null,
+              "quantity": 10,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 45700185815,
+              "modelid": 340014225462,
+              "item_group_id": null,
+              "shopid": 9011098,
+              "price": null,
+              "quantity": 10,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795705059
+        },
+        {
+          "block_id": "1404168650",
+          "block_type": 0,
+          "shopids": [
+            1404168650
+          ],
+          "item_briefs": [
+            {
+              "itemid": 29517974514,
+              "modelid": 247055520481,
+              "item_group_id": null,
+              "shopid": 1404168650,
+              "price": null,
+              "quantity": 20,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795704973
+        },
+        {
+          "block_id": "65450634",
+          "block_type": 0,
+          "shopids": [
+            65450634
+          ],
+          "item_briefs": [
+            {
+              "itemid": 26212982016,
+              "modelid": 246709267093,
+              "item_group_id": null,
+              "shopid": 65450634,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 26812843603,
+              "modelid": 241700106912,
+              "item_group_id": null,
+              "shopid": 65450634,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 43011801019,
+              "modelid": 305988698891,
+              "item_group_id": null,
+              "shopid": 65450634,
+              "price": null,
+              "quantity": 5,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 26463850078,
+              "modelid": 158829616637,
+              "item_group_id": null,
+              "shopid": 65450634,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 6712855562,
+              "modelid": 31163099479,
+              "item_group_id": null,
+              "shopid": 65450634,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795704944
+        },
+        {
+          "block_id": "1015397545",
+          "block_type": 0,
+          "shopids": [
+            1015397545
+          ],
+          "item_briefs": [
+            {
+              "itemid": 24192451358,
+              "modelid": 227485905879,
+              "item_group_id": null,
+              "shopid": 1015397545,
+              "price": null,
+              "quantity": 5,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 26528984171,
+              "modelid": 218291374531,
+              "item_group_id": null,
+              "shopid": 1015397545,
+              "price": null,
+              "quantity": 5,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 27728979146,
+              "modelid": 218291381843,
+              "item_group_id": null,
+              "shopid": 1015397545,
+              "price": null,
+              "quantity": 5,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 29087157845,
+              "modelid": 290247546445,
+              "item_group_id": null,
+              "shopid": 1015397545,
+              "price": null,
+              "quantity": 4,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 40802993107,
+              "modelid": 108694861841,
+              "item_group_id": null,
+              "shopid": 1015397545,
+              "price": null,
+              "quantity": 6,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 41552997947,
+              "modelid": 295247447729,
+              "item_group_id": null,
+              "shopid": 1015397545,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 28987157853,
+              "modelid": 290247551498,
+              "item_group_id": null,
+              "shopid": 1015397545,
+              "price": null,
+              "quantity": 6,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795704934
+        },
+        {
+          "block_id": "1201382",
+          "block_type": 0,
+          "shopids": [
+            1201382
+          ],
+          "item_briefs": [
+            {
+              "itemid": 29513958183,
+              "modelid": 223319369228,
+              "item_group_id": null,
+              "shopid": 1201382,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795702086
+        },
+        {
+          "block_id": "1925606545",
+          "block_type": 0,
+          "shopids": [
+            1925606545
+          ],
+          "item_briefs": [
+            {
+              "itemid": 28895681927,
+              "modelid": 282919242263,
+              "item_group_id": null,
+              "shopid": 1925606545,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795700774
+        },
+        {
+          "block_id": "1516257047",
+          "block_type": 0,
+          "shopids": [
+            1516257047
+          ],
+          "item_briefs": [
+            {
+              "itemid": 56521724885,
+              "modelid": 361745648490,
+              "item_group_id": null,
+              "shopid": 1516257047,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795700761
+        },
+        {
+          "block_id": "31343959",
+          "block_type": 0,
+          "shopids": [
+            31343959
+          ],
+          "item_briefs": [
+            {
+              "itemid": 20129412228,
+              "modelid": 181521097846,
+              "item_group_id": null,
+              "shopid": 31343959,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795700547
+        },
+        {
+          "block_id": "134242419",
+          "block_type": 0,
+          "shopids": [
+            134242419
+          ],
+          "item_briefs": [
+            {
+              "itemid": 6257848313,
+              "modelid": 22285536684,
+              "item_group_id": null,
+              "shopid": 134242419,
+              "price": null,
+              "quantity": 5,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795699126
+        },
+        {
+          "block_id": "1010960",
+          "block_type": 0,
+          "shopids": [
+            1010960
+          ],
+          "item_briefs": [
+            {
+              "itemid": 28073128912,
+              "modelid": 401518245634,
+              "item_group_id": null,
+              "shopid": 1010960,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795698914
+        },
+        {
+          "block_id": "1135641763",
+          "block_type": 0,
+          "shopids": [
+            1135641763
+          ],
+          "item_briefs": [
+            {
+              "itemid": 24460784699,
+              "modelid": 295731360096,
+              "item_group_id": null,
+              "shopid": 1135641763,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795698420
+        },
+        {
+          "block_id": "1863108264",
+          "block_type": 0,
+          "shopids": [
+            1863108264
+          ],
+          "item_briefs": [
+            {
+              "itemid": 41684326269,
+              "modelid": 401490026225,
+              "item_group_id": null,
+              "shopid": 1863108264,
+              "price": null,
+              "quantity": 10,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795698183
+        },
+        {
+          "block_id": "1256135134",
+          "block_type": 0,
+          "shopids": [
+            1256135134
+          ],
+          "item_briefs": [
+            {
+              "itemid": 42709912456,
+              "modelid": 280832345963,
+              "item_group_id": null,
+              "shopid": 1256135134,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 40609914166,
+              "modelid": 39575743859,
+              "item_group_id": null,
+              "shopid": 1256135134,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795697829
+        },
+        {
+          "block_id": "83275056",
+          "block_type": 0,
+          "shopids": [
+            83275056
+          ],
+          "item_briefs": [
+            {
+              "itemid": 4659955289,
+              "modelid": 250291590079,
+              "item_group_id": null,
+              "shopid": 83275056,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795697478
+        },
+        {
+          "block_id": "71510012",
+          "block_type": 0,
+          "shopids": [
+            71510012
+          ],
+          "item_briefs": [
+            {
+              "itemid": 42257876677,
+              "modelid": 275666947687,
+              "item_group_id": null,
+              "shopid": 71510012,
+              "price": null,
+              "quantity": 4,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795697445
+        },
+        {
+          "block_id": "7849796",
+          "block_type": 0,
+          "shopids": [
+            7849796
+          ],
+          "item_briefs": [
+            {
+              "itemid": 2234450857,
+              "modelid": 4237378754,
+              "item_group_id": null,
+              "shopid": 7849796,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 2234450857,
+              "modelid": 4237378753,
+              "item_group_id": null,
+              "shopid": 7849796,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795697045
+        },
+        {
+          "block_id": "43765942",
+          "block_type": 0,
+          "shopids": [
+            43765942
+          ],
+          "item_briefs": [
+            {
+              "itemid": 8344509400,
+              "modelid": 34964792470,
+              "item_group_id": null,
+              "shopid": 43765942,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795697005
+        },
+        {
+          "block_id": "70136393",
+          "block_type": 0,
+          "shopids": [
+            70136393
+          ],
+          "item_briefs": [
+            {
+              "itemid": 27944265252,
+              "modelid": 390568469511,
+              "item_group_id": null,
+              "shopid": 70136393,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795696805
+        },
+        {
+          "block_id": "49834414",
+          "block_type": 0,
+          "shopids": [
+            49834414
+          ],
+          "item_briefs": [
+            {
+              "itemid": 10800423849,
+              "modelid": 55178815439,
+              "item_group_id": null,
+              "shopid": 49834414,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795696762
+        },
+        {
+          "block_id": "88911101",
+          "block_type": 0,
+          "shopids": [
+            88911101
+          ],
+          "item_briefs": [
+            {
+              "itemid": 20111970400,
+              "modelid": 48871714966,
+              "item_group_id": null,
+              "shopid": 88911101,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795696750
+        },
+        {
+          "block_id": "62956347",
+          "block_type": 0,
+          "shopids": [
+            62956347
+          ],
+          "item_briefs": [
+            {
+              "itemid": 1060542269,
+              "modelid": 61159095054,
+              "item_group_id": null,
+              "shopid": 62956347,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 23700082559,
+              "modelid": 49121904954,
+              "item_group_id": null,
+              "shopid": 62956347,
+              "price": null,
+              "quantity": 4,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 41901420529,
+              "modelid": 186087885060,
+              "item_group_id": null,
+              "shopid": 62956347,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795696740
+        },
+        {
+          "block_id": "147804825",
+          "block_type": 0,
+          "shopids": [
+            147804825
+          ],
+          "item_briefs": [
+            {
+              "itemid": 23455158888,
+              "modelid": 194590526583,
+              "item_group_id": null,
+              "shopid": 147804825,
+              "price": null,
+              "quantity": 5,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 12393968788,
+              "modelid": 157021626243,
+              "item_group_id": null,
+              "shopid": 147804825,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            },
+            {
+              "itemid": 12393968788,
+              "modelid": 157021626241,
+              "item_group_id": null,
+              "shopid": 147804825,
+              "price": null,
+              "quantity": 5,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795695940
+        },
+        {
+          "block_id": "710946707",
+          "block_type": 0,
+          "shopids": [
+            710946707
+          ],
+          "item_briefs": [
+            {
+              "itemid": 29438739259,
+              "modelid": 275735688000,
+              "item_group_id": null,
+              "shopid": 710946707,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795695807
+        },
+        {
+          "block_id": "51364444",
+          "block_type": 0,
+          "shopids": [
+            51364444
+          ],
+          "item_briefs": [
+            {
+              "itemid": 16542509113,
+              "modelid": 215056826571,
+              "item_group_id": null,
+              "shopid": 51364444,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795695749
+        },
+        {
+          "block_id": "188895115",
+          "block_type": 0,
+          "shopids": [
+            188895115
+          ],
+          "item_briefs": [
+            {
+              "itemid": 42400057795,
+              "modelid": 258399161076,
+              "item_group_id": null,
+              "shopid": 188895115,
+              "price": null,
+              "quantity": 2,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795695727
+        },
+        {
+          "block_id": "1346118344",
+          "block_type": 0,
+          "shopids": [
+            1346118344
+          ],
+          "item_briefs": [
+            {
+              "itemid": 42560600997,
+              "modelid": 280890942869,
+              "item_group_id": null,
+              "shopid": 1346118344,
+              "price": null,
+              "quantity": 1,
+              "is_add_on_sub_item": null,
+              "add_on_deal_id": null,
+              "applied_promotion_id": null,
+              "membership_offer_id": null
+            }
+          ],
+          "last_updated_time": 1795695672
+        }
+      ],
+      "shop_order_id_list": null,
+      "cart_blocks": [
+        {
+          "block_id": "2798689",
+          "block_info": {
+            "block_id": "2798689",
+            "block_name": "",
+            "block_type": 0,
+            "shopids": [
+              2798689
+            ],
+            "redirect_url": "",
+            "shipping_promo_drawer_entries": [
+              {
+                "min_spend": 20000000000,
+                "shipping_discount": 3000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114918662444
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 20000000000,
+                "shipping_discount": 3000000000,
+                "shipping_options": [
+                  "SPX Ambil di Tempat"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114918666540
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 5000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114910273836
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 5000000000,
+                "shipping_options": [
+                  "SPX Ambil di Tempat"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114914467840
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              }
+            ],
+            "shipping_promo_entrance_text": [
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 20000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 3000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114918662444
+              },
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 30000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 5000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114910273836
+              }
+            ],
+            "shipping_promotion_icon_type": 1,
+            "shipping_promotion_icon_image": "sg-11134270-7rfid-m30kymxdm90kc6"
+          },
+          "item_briefs": null,
+          "shops": [
+            {
+              "shopname": "EELIC",
+              "holiday_mode_on": false,
+              "shopid": 2798689,
+              "username": "eelic",
+              "status": 1,
+              "cb_option": 0,
+              "show_official_shop_label": false,
+              "portrait": "bcc4b5d1aaf1a4f2ca8578940b6667bc",
+              "following_count": 9,
+              "userid": 2799971,
+              "is_shopee_verified": true,
+              "has_welcome_package_item": null,
+              "shop_tag": 2,
+              "addin_time": 1795705878,
+              "click_time": 0,
+              "entrance_text": null,
+              "drawer_entries": null,
+              "has_ongoing_live": false,
+              "live_session_id": null,
+              "shipping_promotion_icon_type": null,
+              "shipping_promotion_icon_image": null,
+              "hide_chat_entry_point": false,
+              "holiday_mode_type": 0,
+              "holiday_mode_end_timestamp": 0,
+              "shop_labels": null
+            }
+          ],
+          "items": [
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795705878,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134207-8224u-mfw7t661i4g92a",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 3864,
+              "itemid": 41424439830,
+              "model_name": "6X6X8",
+              "modelid": 281983707364,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "EELIC PBT-2PIN isi 5pcs Switch Push Button Terdapat Pilihan Type 6X6X4.3MM, 6X6X5MM, 6X6X6MM, 6X6X8MM Tombol Saklar Mini 2 Pin",
+              "origin_cart_item_price": 400000000,
+              "price": 400000000,
+              "quantity": 1,
+              "shopid": 2798689,
+              "status": 1,
+              "stock": 967,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 3864,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [
+                {
+                  "name": "TYPE ISI 5PCS",
+                  "options": [
+                    "6X6X4.3",
+                    "6X6X5",
+                    "6X6X6",
+                    "6X6X8"
+                  ],
+                  "images": [
+                    "id-11134207-8224y-mfw7t6628t8s7f",
+                    "id-11134207-8224o-mfw7t662a7t82f",
+                    "id-11134207-8224t-mfw7t662bmdo1b",
+                    "id-11134207-8224y-mfw7t662d0y4eb"
+                  ],
+                  "tier_property": null,
+                  "name_translation": null,
+                  "options_translation": null,
+                  "name_tr": "",
+                  "options_tr": [
+                    "",
+                    "",
+                    "",
+                    ""
+                  ],
+                  "properties": []
+                }
+              ],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": false,
+              "cart_item_change_time": 1795705878,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 967,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-8224p-mkvw0dxfvric8f",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100042,
+                100217
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 400000000,
+              "display_final_price": 400000000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": false,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": true,
+              "tms_tracker_item_info": null,
+              "model": {
+                "item_id": null,
+                "model_id": null,
+                "price": 400000000,
+                "price_before_discount": null,
+                "name": "6X6X8",
+                "tier_index": [
+                  3
+                ],
+                "exclusive_price_label": null,
+                "status": 1,
+                "normal_stock": 967,
+                "stock": 967,
+                "extinfo": {
+                  "image": "id-11134207-8224y-mfw7t662d0y4eb"
+                },
+                "name_translation": null,
+                "itemid": 41424439830,
+                "modelid": 281983707364
+              },
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            }
+          ]
+        },
+        {
+          "block_id": "10027179",
+          "block_info": {
+            "block_id": "10027179",
+            "block_name": "",
+            "block_type": 0,
+            "shopids": [
+              10027179
+            ],
+            "redirect_url": "",
+            "shipping_promo_drawer_entries": [
+              {
+                "min_spend": 20000000000,
+                "shipping_discount": 3000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114918662444
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 5000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114910273836
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              }
+            ],
+            "shipping_promo_entrance_text": [
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 20000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 3000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114918662444
+              },
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 30000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 5000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114910273836
+              }
+            ],
+            "shipping_promotion_icon_type": 1,
+            "shipping_promotion_icon_image": "sg-11134270-7rfid-m30kymxdm90kc6"
+          },
+          "item_briefs": null,
+          "shops": [
+            {
+              "shopname": "OSSERBA",
+              "holiday_mode_on": false,
+              "shopid": 10027179,
+              "username": "osserba",
+              "status": 1,
+              "cb_option": 0,
+              "show_official_shop_label": false,
+              "portrait": "ece30a7ec37c205c8ef0968c53894e26",
+              "following_count": 34,
+              "userid": 10028476,
+              "is_shopee_verified": true,
+              "has_welcome_package_item": null,
+              "shop_tag": 3,
+              "addin_time": 1795705553,
+              "click_time": 0,
+              "entrance_text": null,
+              "drawer_entries": null,
+              "has_ongoing_live": false,
+              "live_session_id": null,
+              "shipping_promotion_icon_type": null,
+              "shipping_promotion_icon_image": null,
+              "hide_chat_entry_point": false,
+              "holiday_mode_type": 0,
+              "holiday_mode_end_timestamp": 1790960399,
+              "shop_labels": null
+            }
+          ],
+          "items": [
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795705553,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "f0d2fbb4fa51239f4deaf68188cccee0",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 359,
+              "itemid": 146274095,
+              "model_name": "100uf 25v",
+              "modelid": 161991766669,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "Elco 100uf 10v 16v 25v 35v Electrolytic Capacitor",
+              "origin_cart_item_price": 25000000,
+              "price": 25000000,
+              "quantity": 15,
+              "shopid": 10027179,
+              "status": 1,
+              "stock": 231,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 359,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [
+                {
+                  "name": "Elco 100uf",
+                  "options": [
+                    "100uf 10v",
+                    "100uf 16v",
+                    "100uf 25v",
+                    "100uf 35v",
+                    "BIAYA PENGEMASAN"
+                  ],
+                  "images": [
+                    "30735400c204f6a6ea4c1cac7be7d288",
+                    "73b6dccffb15e591d83999bc9d793ad7",
+                    "c3b36d34dac55297d02d09adb5534bff",
+                    "1ea1be5ab065ef5011c9b370f121c722",
+                    "id-11134207-7ra0i-mdfpgjqope1kfe"
+                  ],
+                  "tier_property": null,
+                  "name_translation": null,
+                  "options_translation": null,
+                  "name_tr": "",
+                  "options_tr": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                  ],
+                  "properties": []
+                }
+              ],
+              "price_before_discount": null,
+              "flag": 196610,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": false,
+              "cart_item_change_time": 1795705573,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 231,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100042,
+                100220
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 25000000,
+              "display_final_price": 25000000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": false,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": true,
+              "tms_tracker_item_info": null,
+              "model": {
+                "item_id": null,
+                "model_id": null,
+                "price": 25000000,
+                "price_before_discount": null,
+                "name": "100uf 25v",
+                "tier_index": [
+                  2
+                ],
+                "exclusive_price_label": null,
+                "status": 1,
+                "normal_stock": 231,
+                "stock": 231,
+                "extinfo": {
+                  "image": "c3b36d34dac55297d02d09adb5534bff"
+                },
+                "name_translation": null,
+                "itemid": 146274095,
+                "modelid": 161991766669
+              },
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            }
+          ]
+        },
+        {
+          "block_id": "120599375",
+          "block_info": {
+            "block_id": "120599375",
+            "block_name": "",
+            "block_type": 0,
+            "shopids": [
+              120599375
+            ],
+            "redirect_url": "",
+            "shipping_promo_drawer_entries": [
+              {
+                "min_spend": 20000000000,
+                "shipping_discount": 3000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114918662444
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 20000000000,
+                "shipping_discount": 3000000000,
+                "shipping_options": [
+                  "SPX Ambil di Tempat"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114918666540
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 5000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114910273836
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 5000000000,
+                "shipping_options": [
+                  "SPX Ambil di Tempat"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114914467840
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              }
+            ],
+            "shipping_promo_entrance_text": [
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 20000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 3000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114918662444
+              },
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 30000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 5000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114910273836
+              }
+            ],
+            "shipping_promotion_icon_type": 1,
+            "shipping_promotion_icon_image": "sg-11134270-7rfid-m30kymxdm90kc6"
+          },
+          "item_briefs": null,
+          "shops": [
+            {
+              "shopname": "Joeragan Hardware",
+              "holiday_mode_on": false,
+              "shopid": 120599375,
+              "username": "joeraganhardware",
+              "status": 1,
+              "cb_option": 0,
+              "show_official_shop_label": false,
+              "portrait": "cbf8868da606620762fca2b39077e60c",
+              "following_count": 1,
+              "userid": 120601199,
+              "is_shopee_verified": true,
+              "has_welcome_package_item": null,
+              "shop_tag": 2,
+              "addin_time": 1795697077,
+              "click_time": 0,
+              "entrance_text": null,
+              "drawer_entries": null,
+              "has_ongoing_live": false,
+              "live_session_id": null,
+              "shipping_promotion_icon_type": null,
+              "shipping_promotion_icon_image": null,
+              "hide_chat_entry_point": false,
+              "holiday_mode_type": 0,
+              "holiday_mode_end_timestamp": 0,
+              "shop_labels": null
+            }
+          ],
+          "items": [
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795697077,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": true,
+              "catid": 100638,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134207-7rbk0-manjwfvl719ae1",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 35684,
+              "itemid": 23348439336,
+              "model_name": "HITAM",
+              "modelid": 39679081774,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "Kabel Ties 2.5x100mm isi 100pcs Nylon Cable Tie 10cm Insulock Tis 10 cm 2.5 x 100 mm Insulok pcs",
+              "origin_cart_item_price": 319900000,
+              "price": 319900000,
+              "quantity": 3,
+              "shopid": 120599375,
+              "status": 1,
+              "stock": 23271,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 35684,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [
+                {
+                  "name": "Warna",
+                  "options": [
+                    "PUTIH",
+                    "HITAM"
+                  ],
+                  "images": [
+                    "id-11134207-7qul4-ljb1qev06pgq40",
+                    "id-11134207-7qul1-ljb1qev0841685"
+                  ],
+                  "tier_property": null,
+                  "name_translation": null,
+                  "options_translation": null,
+                  "name_tr": "",
+                  "options_tr": [
+                    "",
+                    ""
+                  ],
+                  "properties": []
+                }
+              ],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": false,
+              "cart_item_change_time": 1795705072,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 23271,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100638,
+                100732,
+                101346
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 319900000,
+              "display_final_price": 319900000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": false,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": true,
+              "tms_tracker_item_info": null,
+              "model": {
+                "item_id": null,
+                "model_id": null,
+                "price": 319900000,
+                "price_before_discount": null,
+                "name": "HITAM",
+                "tier_index": [
+                  1
+                ],
+                "exclusive_price_label": null,
+                "status": 1,
+                "normal_stock": 23271,
+                "stock": 23271,
+                "extinfo": {
+                  "image": "id-11134207-7qul1-ljb1qev0841685"
+                },
+                "name_translation": null,
+                "itemid": 23348439336,
+                "modelid": 39679081774
+              },
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            }
+          ]
+        },
+        {
+          "block_id": "1205136263",
+          "block_info": {
+            "block_id": "1205136263",
+            "block_name": "",
+            "block_type": 0,
+            "shopids": [
+              1205136263
+            ],
+            "redirect_url": "",
+            "shipping_promo_drawer_entries": [
+              {
+                "min_spend": 20000000000,
+                "shipping_discount": 3000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114918662444
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 5000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114910273836
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              }
+            ],
+            "shipping_promo_entrance_text": [
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 20000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 3000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114918662444
+              },
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 30000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 5000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114910273836
+              }
+            ],
+            "shipping_promotion_icon_type": 1,
+            "shipping_promotion_icon_image": "sg-11134270-7rfid-m30kymxdm90kc6"
+          },
+          "item_briefs": null,
+          "shops": [
+            {
+              "shopname": "LaTinta",
+              "holiday_mode_on": false,
+              "shopid": 1205136263,
+              "username": "wondermlg",
+              "status": 1,
+              "cb_option": 0,
+              "show_official_shop_label": false,
+              "portrait": "id-11134216-8224u-mgs3odrg6tqj78",
+              "following_count": 3,
+              "userid": 1205516704,
+              "is_shopee_verified": true,
+              "has_welcome_package_item": null,
+              "shop_tag": 2,
+              "addin_time": 1795697098,
+              "click_time": 0,
+              "entrance_text": null,
+              "drawer_entries": null,
+              "has_ongoing_live": false,
+              "live_session_id": null,
+              "shipping_promotion_icon_type": null,
+              "shipping_promotion_icon_image": null,
+              "hide_chat_entry_point": false,
+              "holiday_mode_type": 0,
+              "holiday_mode_end_timestamp": 1774417996,
+              "shop_labels": null
+            }
+          ],
+          "items": [
+            {
+              "add_on_deal_id": 486570541195458,
+              "add_on_deal_info": {
+                "add_on_deal_id": 486570541195458,
+                "shop_id": null,
+                "start_time": 1785344340,
+                "end_time": 1801241940,
+                "create_time": 1785313078,
+                "update_time": 1789811181,
+                "status": 1,
+                "region": "ID",
+                "sub_item_limit": 1,
+                "sub_type": 1,
+                "image_hash": "ef095a7f737ef5293ab0a2520180f142",
+                "purchase_min_spend": 25000000000,
+                "per_gift_num": 1,
+                "total_gift_tier": 1,
+                "shopid": 1205136263
+              },
+              "addin_time": 1795697098,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100644,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134207-7rasg-m5ecfbyy3f6g98",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": "486570541195458",
+              "item_stock": 1385,
+              "itemid": 25323781459,
+              "model_name": "Black",
+              "modelid": 222679400604,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "Dymo Motex Cidy Tape Label Emboss 9mm x 3m Hitam Biru Merah Hijau Kuning",
+              "origin_cart_item_price": 1190000000,
+              "price": 1190000000,
+              "quantity": 4,
+              "shopid": 1205136263,
+              "status": 1,
+              "stock": 962,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 1385,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [
+                {
+                  "name": "Warna",
+                  "options": [
+                    "Black",
+                    "Blue",
+                    "Red",
+                    "Green",
+                    "Yellow",
+                    "Navy Blue",
+                    "Pink",
+                    "Maroon",
+                    "Lake Blue"
+                  ],
+                  "images": [
+                    "sg-11134201-7rd3v-lu0fu9n43s6b12",
+                    "sg-11134201-7rd46-lu0fuauoc1qxc4",
+                    "sg-11134201-7rd63-lu0fub2q09f8b7",
+                    "sg-11134201-7rd4i-lu0fub9xppnbb4",
+                    "sg-11134201-7rd5d-lu0fubl19gn69c",
+                    "sg-11134201-7rd6c-lu0fubql1chj9c",
+                    "id-11134207-7r98v-lv63wb8o1jd91d",
+                    "id-11134207-7r98t-lv63wb8o2xxp98",
+                    "id-11134207-7r98r-lv63wb8o4ci585"
+                  ],
+                  "tier_property": null,
+                  "name_translation": null,
+                  "options_translation": null,
+                  "name_tr": "",
+                  "options_tr": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                  ],
+                  "properties": []
+                }
+              ],
+              "price_before_discount": 2250000000,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 2,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": false,
+              "cart_item_change_time": 1795705063,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": 482979621388568,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 962,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-8224p-mkvw0dxfvric8f",
+              "cart_item_type": 4,
+              "sub_item_raw_quantity": null,
+              "package_type": 2,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100644,
+                101939,
+                101984
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 2250000000,
+              "display_final_price": 1190000000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": false,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": true,
+              "tms_tracker_item_info": {
+                "item_vouchers": [],
+                "discount_promotions": [
+                  {
+                    "discount_promotion_type": 301,
+                    "discount_promotion_id": 482979621388568
+                  }
+                ],
+                "pix_discounts": [],
+                "smart_bundle": null
+              },
+              "model": {
+                "item_id": null,
+                "model_id": null,
+                "price": 1190000000,
+                "price_before_discount": 2250000000,
+                "name": "Black",
+                "tier_index": [
+                  0
+                ],
+                "exclusive_price_label": null,
+                "status": 1,
+                "normal_stock": 962,
+                "stock": 962,
+                "extinfo": {
+                  "image": "sg-11134201-7rd3v-lu0fu9n43s6b12"
+                },
+                "name_translation": null,
+                "itemid": 25323781459,
+                "modelid": 222679400604
+              },
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            }
+          ]
+        },
+        {
+          "block_id": "9011098",
+          "block_info": {
+            "block_id": "9011098",
+            "block_name": "",
+            "block_type": 0,
+            "shopids": [
+              9011098
+            ],
+            "redirect_url": "",
+            "shipping_promo_drawer_entries": [
+              {
+                "min_spend": 20000000000,
+                "shipping_discount": 3000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114918662444
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 20000000000,
+                "shipping_discount": 3000000000,
+                "shipping_options": [
+                  "SPX Ambil di Tempat"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114918666540
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 5000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114910273836
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 5000000000,
+                "shipping_options": [
+                  "SPX Ambil di Tempat"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114914467840
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              }
+            ],
+            "shipping_promo_entrance_text": [
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 20000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 3000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114918662444
+              },
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 30000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 5000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114910273836
+              }
+            ],
+            "shipping_promotion_icon_type": 1,
+            "shipping_promotion_icon_image": "sg-11134270-7rfid-m30kymxdm90kc6"
+          },
+          "item_briefs": null,
+          "shops": [
+            {
+              "shopname": "Lisu Instrument",
+              "holiday_mode_on": false,
+              "shopid": 9011098,
+              "username": "lisuinstrument",
+              "status": 1,
+              "cb_option": 0,
+              "show_official_shop_label": false,
+              "portrait": "id-11134233-81ztg-mu6jdpx7j5z6ac",
+              "following_count": 52,
+              "userid": 9012394,
+              "is_shopee_verified": true,
+              "has_welcome_package_item": null,
+              "shop_tag": 2,
+              "addin_time": 1795695854,
+              "click_time": 0,
+              "entrance_text": null,
+              "drawer_entries": null,
+              "has_ongoing_live": false,
+              "live_session_id": null,
+              "shipping_promotion_icon_type": null,
+              "shipping_promotion_icon_image": null,
+              "hide_chat_entry_point": false,
+              "holiday_mode_type": 0,
+              "holiday_mode_end_timestamp": 1774349947,
+              "shop_labels": null
+            }
+          ],
+          "items": [
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795695854,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134207-8224y-mg8xzwwlrhu43d",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 1768,
+              "itemid": 45700185815,
+              "model_name": "",
+              "modelid": 340014225462,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "SMBJ5.0A 600W 5V Unidirectional TVS Diode KE Unipolar transient voltage suppressor power SMB CTK Elekronics",
+              "origin_cart_item_price": 92700000,
+              "price": 92700000,
+              "quantity": 10,
+              "shopid": 9011098,
+              "status": 1,
+              "stock": 1768,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 1768,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795705015,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 1768,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7ra0p-mbesrb14sq6029",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100042,
+                100220
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 92700000,
+              "display_final_price": 92700000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795696782,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134207-8224q-mfuxtakv9ma4ec",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 485,
+              "itemid": 43874361283,
+              "model_name": "",
+              "modelid": 296976311201,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "JK-nSMD100-6 6V 1A 1.8A 1206 JH PTC Resettable Fuse Jinrui",
+              "origin_cart_item_price": 93400000,
+              "price": 93400000,
+              "quantity": 10,
+              "shopid": 9011098,
+              "status": 1,
+              "stock": 485,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 485,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795705022,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 485,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7ra0p-mbesrb14sq6029",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100042,
+                100220
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 93400000,
+              "display_final_price": 93400000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795697130,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": true,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134207-81ztl-mezj547i9g5oad",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 6980,
+              "itemid": 43520748054,
+              "model_name": "",
+              "modelid": 243938979030,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "10k 0805 125mW ±1% SMD Thick Resistor 1002 10kΩ 0805W8F1002T5E UNI-ROYAL",
+              "origin_cart_item_price": 10700000,
+              "price": 10700000,
+              "quantity": 100,
+              "shopid": 9011098,
+              "status": 1,
+              "stock": 6980,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 6980,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795705048,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 6980,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7ra0p-mbesrb14sq6029",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100042,
+                100220
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 10700000,
+              "display_final_price": 10700000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795697146,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134207-82251-mkx9iqh17kea0a",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 4500,
+              "itemid": 40928813469,
+              "model_name": "",
+              "modelid": 410569394939,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "20k 0805 ±1% 125mW SMD Thick Film Resistor 20k 2002 FRC0805F2002TS FOJAN",
+              "origin_cart_item_price": 11400000,
+              "price": 11400000,
+              "quantity": 100,
+              "shopid": 9011098,
+              "status": 1,
+              "stock": 4500,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 4500,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795705051,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 4500,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7ra0p-mbesrb14sq6029",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100042,
+                100220
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 11400000,
+              "display_final_price": 11400000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795697114,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": true,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134207-7rasd-m13lsatxxsfcc8",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 18820,
+              "itemid": 25536852916,
+              "model_name": "",
+              "modelid": 215445186725,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "1k 0805 ±1% 125mW 150V ±100ppm Thick Film Resistors 1k 1K 1001  FRC0805F1001TS FOJAN",
+              "origin_cart_item_price": 12500000,
+              "price": 12500000,
+              "quantity": 75,
+              "shopid": 9011098,
+              "status": 1,
+              "stock": 18820,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 18820,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 131072,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795705055,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 18820,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7ra0p-mbesrb14sq6029",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100046
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 12500000,
+              "display_final_price": 12500000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795696831,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134253-81ztn-mvaa7p76n4e97d",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 2670,
+              "itemid": 5116010755,
+              "model_name": "",
+              "modelid": 281748328564,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "AO3400A 30V 5.7A N-Channel Mosfet X0 AO3400 3400 SOT-23 Alpha & Omega ORIGINAL",
+              "origin_cart_item_price": 259700000,
+              "price": 259700000,
+              "quantity": 4,
+              "shopid": 9011098,
+              "status": 1,
+              "stock": 2670,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 2670,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795705059,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 2670,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7ra0p-mbesrb14sq6029",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100042,
+                100220
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 259700000,
+              "display_final_price": 259700000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            }
+          ]
+        },
+        {
+          "block_id": "1404168650",
+          "block_info": {
+            "block_id": "1404168650",
+            "block_name": "",
+            "block_type": 0,
+            "shopids": [
+              1404168650
+            ],
+            "redirect_url": "",
+            "shipping_promo_drawer_entries": [
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 1000000000,
+                "shipping_options": [
+                  "Same Day",
+                  "Next Day",
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  269560435707904
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 50000000000,
+                "shipping_discount": 1500000000,
+                "shipping_options": [
+                  "Same Day",
+                  "Next Day",
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  269560435703808
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 200000000000,
+                "shipping_discount": 2500000000,
+                "shipping_options": [
+                  "Same Day",
+                  "Next Day",
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  269560435707905
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              }
+            ],
+            "shipping_promo_entrance_text": [
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 30000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 1000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 269560435707904
+              },
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 200000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 2500000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 269560435707905
+              }
+            ],
+            "shipping_promotion_icon_type": 1,
+            "shipping_promotion_icon_image": "sg-11134270-7rfid-m30kymxdm90kc6"
+          },
+          "item_briefs": null,
+          "shops": [
+            {
+              "shopname": "Sentral Alat",
+              "holiday_mode_on": false,
+              "shopid": 1404168650,
+              "username": "sentralalat",
+              "status": 1,
+              "cb_option": 0,
+              "show_official_shop_label": false,
+              "portrait": "id-11134216-7rasd-m2nmseoczetf1e",
+              "following_count": 5016,
+              "userid": 1404898172,
+              "is_shopee_verified": true,
+              "has_welcome_package_item": null,
+              "shop_tag": 2,
+              "addin_time": 1795698560,
+              "click_time": 0,
+              "entrance_text": null,
+              "drawer_entries": null,
+              "has_ongoing_live": false,
+              "live_session_id": null,
+              "shipping_promotion_icon_type": null,
+              "shipping_promotion_icon_image": null,
+              "hide_chat_entry_point": false,
+              "holiday_mode_type": 0,
+              "holiday_mode_end_timestamp": 1792826947,
+              "shop_labels": null
+            }
+          ],
+          "items": [
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795698560,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100636,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134207-7rasa-m2qvq0yrca00f4",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 196829,
+              "itemid": 29517974514,
+              "model_name": "C = 10 mm",
+              "modelid": 247055520481,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "GROMMET KARET SEAL 3-4-5-6-7-8-10-12-14-16-18-20-22-25 mm - HITAM",
+              "origin_cart_item_price": 56500000,
+              "price": 56500000,
+              "quantity": 20,
+              "shopid": 1404168650,
+              "status": 1,
+              "stock": 14842,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 196829,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [
+                {
+                  "name": "Ukuran",
+                  "options": [
+                    "C = 3 mm",
+                    "C = 4 mm",
+                    "C = 5 mm",
+                    "C = 6  mm",
+                    "C = 7 mm",
+                    "C = 8 mm",
+                    "C = 10 mm",
+                    "C = 12 mm",
+                    "C = 14 mm",
+                    "C = 16 mm",
+                    "C = 18 mm",
+                    "C = 20 mm",
+                    "C = 22 mm",
+                    "C = 25 mm"
+                  ],
+                  "images": null,
+                  "tier_property": null,
+                  "name_translation": null,
+                  "options_translation": null,
+                  "name_tr": "",
+                  "options_tr": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                  ],
+                  "properties": []
+                }
+              ],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": false,
+              "cart_item_change_time": 1795704973,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 14842,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7ra0h-mbetcsdd3wizb7",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100636,
+                100715,
+                101191,
+                101811
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 56500000,
+              "display_final_price": 56500000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": false,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": true,
+              "tms_tracker_item_info": null,
+              "model": {
+                "item_id": null,
+                "model_id": null,
+                "price": 56500000,
+                "price_before_discount": null,
+                "name": "C = 10 mm",
+                "tier_index": [
+                  6
+                ],
+                "exclusive_price_label": null,
+                "status": 1,
+                "normal_stock": 14842,
+                "stock": 14842,
+                "extinfo": {
+                  "image": null
+                },
+                "name_translation": null,
+                "itemid": 29517974514,
+                "modelid": 247055520481
+              },
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            }
+          ]
+        },
+        {
+          "block_id": "65450634",
+          "block_info": {
+            "block_id": "65450634",
+            "block_name": "",
+            "block_type": 0,
+            "shopids": [
+              65450634
+            ],
+            "redirect_url": "",
+            "shipping_promo_drawer_entries": [
+              {
+                "min_spend": 20000000000,
+                "shipping_discount": 3000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114918662444
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 20000000000,
+                "shipping_discount": 3000000000,
+                "shipping_options": [
+                  "SPX Ambil di Tempat"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114918666540
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 5000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114910273836
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 5000000000,
+                "shipping_options": [
+                  "SPX Ambil di Tempat"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114914467840
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              }
+            ],
+            "shipping_promo_entrance_text": [
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 20000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 3000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114918662444
+              },
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 30000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 5000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114910273836
+              }
+            ],
+            "shipping_promotion_icon_type": 1,
+            "shipping_promotion_icon_image": "sg-11134270-7rfid-m30kymxdm90kc6"
+          },
+          "item_briefs": null,
+          "shops": [
+            {
+              "shopname": "EasyWare Electronics",
+              "holiday_mode_on": false,
+              "shopid": 65450634,
+              "username": "easyware.id",
+              "status": 1,
+              "cb_option": 0,
+              "show_official_shop_label": false,
+              "portrait": "id-11134216-7rbk0-mb0nxrlytv1nf9",
+              "following_count": 0,
+              "userid": 65452088,
+              "is_shopee_verified": true,
+              "has_welcome_package_item": null,
+              "shop_tag": 2,
+              "addin_time": 1795696715,
+              "click_time": 0,
+              "entrance_text": null,
+              "drawer_entries": null,
+              "has_ongoing_live": false,
+              "live_session_id": null,
+              "shipping_promotion_icon_type": null,
+              "shipping_promotion_icon_image": null,
+              "hide_chat_entry_point": false,
+              "holiday_mode_type": 0,
+              "holiday_mode_end_timestamp": 1774285199,
+              "shop_labels": null
+            }
+          ],
+          "items": [
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795697065,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "sg-11134201-8258p-mvh7bit5d7gi0d",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 1624,
+              "itemid": 43011801019,
+              "model_name": "BLACK",
+              "modelid": 305988698891,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "Heat Shrink Tube 5mm Rasio 2:1 Selongsong Bakar Kabel Per Meter Merah Hijau Biru Kuning Hitam Polyolefin",
+              "origin_cart_item_price": 200000000,
+              "price": 200000000,
+              "quantity": 5,
+              "shopid": 65450634,
+              "status": 1,
+              "stock": 1085,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 1624,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [
+                {
+                  "name": "warna",
+                  "options": [
+                    "Yellow",
+                    "BLACK",
+                    "RED",
+                    "GREEN",
+                    "Blue"
+                  ],
+                  "images": [
+                    "sg-11134201-8257w-mvh7bidwufwq5c",
+                    "sg-11134201-8258j-mvh7bies3mde08",
+                    "sg-11134201-8258v-mvh7bidwhssq51",
+                    "sg-11134201-8258y-mvh7bifc0003ae",
+                    "sg-11134201-825an-mvh7big5yqkp4e"
+                  ],
+                  "tier_property": null,
+                  "name_translation": null,
+                  "options_translation": null,
+                  "name_tr": "",
+                  "options_tr": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                  ],
+                  "properties": []
+                }
+              ],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": false,
+              "cart_item_change_time": 1795704937,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 1085,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100042,
+                100220
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 200000000,
+              "display_final_price": 200000000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": false,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": true,
+              "tms_tracker_item_info": null,
+              "model": {
+                "item_id": null,
+                "model_id": null,
+                "price": 200000000,
+                "price_before_discount": null,
+                "name": "BLACK",
+                "tier_index": [
+                  1
+                ],
+                "exclusive_price_label": null,
+                "status": 1,
+                "normal_stock": 1085,
+                "stock": 1085,
+                "extinfo": {
+                  "image": "sg-11134201-8258j-mvh7bies3mde08"
+                },
+                "name_translation": null,
+                "itemid": 43011801019,
+                "modelid": 305988698891
+              },
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795700426,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "sg-11134201-8258c-mvo360tumjut12",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 1874,
+              "itemid": 26812843603,
+              "model_name": "100K",
+              "modelid": 241700106912,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "[25 PCS] Resistor SMD 0805 1% YAGEO Original RC0805 2K2 4K7 5K1 10K 15K 27K 47K 100K Chip Resistor",
+              "origin_cart_item_price": 375000000,
+              "price": 375000000,
+              "quantity": 2,
+              "shopid": 65450634,
+              "status": 1,
+              "stock": 221,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 1874,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [
+                {
+                  "name": "Resistance",
+                  "options": [
+                    "15K",
+                    "27K",
+                    "47K",
+                    "100K",
+                    "5K1",
+                    "2K2",
+                    "4K7",
+                    "10K"
+                  ],
+                  "images": [
+                    "sg-11134201-825ar-mvo3608m6f4368",
+                    "sg-11134201-8257w-mvo3609qd81w3a",
+                    "sg-11134201-82583-mvo3608bokcla0",
+                    "sg-11134201-8258g-mvo360aivzm08e",
+                    "sg-11134201-8258l-mvo3609mfb4365",
+                    "sg-11134201-8258t-mvo3609vr2fb13",
+                    "sg-11134201-825a8-mvo3609l7t3ec3",
+                    "sg-11134201-825b6-mvo3607ygdu100"
+                  ],
+                  "tier_property": null,
+                  "name_translation": null,
+                  "options_translation": null,
+                  "name_tr": "",
+                  "options_tr": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                  ],
+                  "properties": []
+                }
+              ],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": false,
+              "cart_item_change_time": 1795704940,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 221,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100042,
+                100220
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 375000000,
+              "display_final_price": 375000000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": false,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": true,
+              "tms_tracker_item_info": null,
+              "model": {
+                "item_id": null,
+                "model_id": null,
+                "price": 375000000,
+                "price_before_discount": null,
+                "name": "100K",
+                "tier_index": [
+                  3
+                ],
+                "exclusive_price_label": null,
+                "status": 1,
+                "normal_stock": 221,
+                "stock": 221,
+                "extinfo": {
+                  "image": "sg-11134201-8258g-mvo360aivzm08e"
+                },
+                "name_translation": null,
+                "itemid": 26812843603,
+                "modelid": 241700106912
+              },
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795697410,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134207-7rask-m1c54renyyqb7f",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 785,
+              "itemid": 26463850078,
+              "model_name": "100nF X7R",
+              "modelid": 158829616637,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "[20 PCS] YAGEO 0805 Capacitor 50V ±5% ±10% X5R X7R NP0 C0G 8pF 330pF 4.7nF 10nF 100nF 10uF Multilayer Ceramic Kapasitor SMD SMT MLCC",
+              "origin_cart_item_price": 800000000,
+              "price": 800000000,
+              "quantity": 1,
+              "shopid": 65450634,
+              "status": 1,
+              "stock": 588,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 785,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [
+                {
+                  "name": "Kapasitansi",
+                  "options": [
+                    "8pF NP0",
+                    "330pF X7R",
+                    "4.7nF X7R",
+                    "10pcs 10uF X5R",
+                    "100nF X7R"
+                  ],
+                  "images": [
+                    "id-11134207-81ztq-mrpb5h8kuxae26",
+                    "id-11134207-7rasb-m19mg0e2hy3nb5",
+                    "id-11134207-7rasl-m19mg0e2jco39b",
+                    "id-11134207-7rasf-m5jpw3zu0sjmae",
+                    "id-11134207-81ztn-mr6ykwmq7sw0e3"
+                  ],
+                  "tier_property": null,
+                  "name_translation": null,
+                  "options_translation": null,
+                  "name_tr": "",
+                  "options_tr": [
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                  ],
+                  "properties": []
+                }
+              ],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": false,
+              "cart_item_change_time": 1795697410,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 588,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100042,
+                100220
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 800000000,
+              "display_final_price": 800000000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": false,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": true,
+              "tms_tracker_item_info": null,
+              "model": {
+                "item_id": null,
+                "model_id": null,
+                "price": 800000000,
+                "price_before_discount": null,
+                "name": "100nF X7R",
+                "tier_index": [
+                  4
+                ],
+                "exclusive_price_label": null,
+                "status": 1,
+                "normal_stock": 588,
+                "stock": 588,
+                "extinfo": {
+                  "image": "id-11134207-81ztn-mr6ykwmq7sw0e3"
+                },
+                "name_translation": null,
+                "itemid": 26463850078,
+                "modelid": 158829616637
+              },
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795697210,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134207-81ztc-mrb2xghck5c573",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 145,
+              "itemid": 26212982016,
+              "model_name": "",
+              "modelid": 246709267093,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "[20 PCS] DIODE 1A 1N4007 DO-41 MIC Diodes Dioda 1N4007 1N 4007",
+              "origin_cart_item_price": 400000000,
+              "price": 400000000,
+              "quantity": 2,
+              "shopid": 65450634,
+              "status": 1,
+              "stock": 145,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 145,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795704944,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 145,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100042,
+                100220
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 400000000,
+              "display_final_price": 400000000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795696715,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100010,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "sg-11134201-825b2-mvzgpn402i2occ",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 6,
+              "itemid": 6712855562,
+              "model_name": "",
+              "modelid": 31163099479,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "Modul Relay 2 Channel 5V HW-383 Optocoupler 10A 250VAC Arduino ESP32 Raspberry Pi Low Level Trigger",
+              "origin_cart_item_price": 1800000000,
+              "price": 1800000000,
+              "quantity": 1,
+              "shopid": 65450634,
+              "status": 1,
+              "stock": 6,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 6,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 196608,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795696715,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 6,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100010,
+                100042,
+                100220
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 1800000000,
+              "display_final_price": 1800000000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            }
+          ]
+        },
+        {
+          "block_id": "1015397545",
+          "block_info": {
+            "block_id": "1015397545",
+            "block_name": "",
+            "block_type": 0,
+            "shopids": [
+              1015397545
+            ],
+            "redirect_url": "",
+            "shipping_promo_drawer_entries": [
+              {
+                "min_spend": 20000000000,
+                "shipping_discount": 3000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114918662444
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 20000000000,
+                "shipping_discount": 3000000000,
+                "shipping_options": [
+                  "SPX Ambil di Tempat"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114918666540
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 5000000000,
+                "shipping_options": [
+                  "Reguler",
+                  "Hemat Kargo"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114910273836
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              },
+              {
+                "min_spend": 30000000000,
+                "shipping_discount": 5000000000,
+                "shipping_options": [
+                  "SPX Ambil di Tempat"
+                ],
+                "labels": [],
+                "shipping_discount_formatted": null,
+                "rule_ids": [
+                  377114914467840
+                ],
+                "shipping_promotion_icon_type": null,
+                "shipping_promotion_icon_image": null
+              }
+            ],
+            "shipping_promo_entrance_text": [
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 20000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 3000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114918662444
+              },
+              {
+                "description": "Gratis Ongkir s/d {{delta}} dengan min. belanja {{minOrderTotal}}",
+                "attributes": [
+                  {
+                    "key": "minOrderTotal",
+                    "value": 30000000000,
+                    "format_currency": true
+                  },
+                  {
+                    "key": "delta",
+                    "value": 5000000000,
+                    "format_currency": true
+                  }
+                ],
+                "rule_id": 377114910273836
+              }
+            ],
+            "shipping_promotion_icon_type": 1,
+            "shipping_promotion_icon_image": "sg-11134270-7rfid-m30kymxdm90kc6"
+          },
+          "item_briefs": null,
+          "shops": [
+            {
+              "shopname": "ABD MANDIRI",
+              "holiday_mode_on": false,
+              "shopid": 1015397545,
+              "username": "abdmandiri",
+              "status": 1,
+              "cb_option": 0,
+              "show_official_shop_label": false,
+              "portrait": "id-11134216-81ztg-meyf2k1xw5c32d",
+              "following_count": 0,
+              "userid": 1015588145,
+              "is_shopee_verified": true,
+              "has_welcome_package_item": null,
+              "shop_tag": 3,
+              "addin_time": 1795696889,
+              "click_time": 0,
+              "entrance_text": null,
+              "drawer_entries": null,
+              "has_ongoing_live": false,
+              "live_session_id": null,
+              "shipping_promotion_icon_type": null,
+              "shipping_promotion_icon_image": null,
+              "hide_chat_entry_point": false,
+              "holiday_mode_type": 0,
+              "holiday_mode_end_timestamp": 1774330521,
+              "shop_labels": null
+            }
+          ],
+          "items": [
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795696963,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100636,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134275-7rbk4-maiqqvg43zp4a9",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 993392,
+              "itemid": 41552997947,
+              "model_name": "",
+              "modelid": 295247447729,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "SS304 Button L Stainless  M3 X 8 ( SUS304 A2-70 Socket Button Head ) M3x8 / 3x8 / L Button 3 x 8",
+              "origin_cart_item_price": 52000000,
+              "price": 52000000,
+              "quantity": 2,
+              "shopid": 1015397545,
+              "status": 1,
+              "stock": 993392,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 993392,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 131072,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795696963,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 993392,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100636,
+                100715,
+                101191,
+                101799
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 52000000,
+              "display_final_price": 52000000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795700354,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100636,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134275-7rbk9-mairo9p8bseq16",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 999380,
+              "itemid": 40802993107,
+              "model_name": "",
+              "modelid": 108694861841,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "SS304 Baut JP Stainless M3 X 16 ( SUS304 A2-70 Pan Head Machine Screw ) M3x16 / 3x16 / Baut JP 3 x 16",
+              "origin_cart_item_price": 22600000,
+              "price": 22600000,
+              "quantity": 6,
+              "shopid": 1015397545,
+              "status": 1,
+              "stock": 999380,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 999380,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 131072,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795700354,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 999380,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100636,
+                100715,
+                101191,
+                101799
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 22600000,
+              "display_final_price": 22600000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795700665,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100636,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134275-7rbke-mairr6ap9isr5d",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 998829,
+              "itemid": 29087157845,
+              "model_name": "",
+              "modelid": 290247546445,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "SS304 Baut JT Stainless M4 X 12 ( SUS304 A2-70 Truss Head Machine Screw ) M4x12 / 4x12 / Baut JT 4 x 12",
+              "origin_cart_item_price": 54300000,
+              "price": 54300000,
+              "quantity": 4,
+              "shopid": 1015397545,
+              "status": 1,
+              "stock": 998829,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 998829,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 131072,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795701152,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 998829,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100636,
+                100715,
+                101191,
+                101799
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 54300000,
+              "display_final_price": 54300000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795696889,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100636,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134275-7rbke-mairr6ap9isr5d",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 999202,
+              "itemid": 28987157853,
+              "model_name": "",
+              "modelid": 290247551498,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "SS304 Baut JT Stainless M4 X 16 ( SUS304 A2-70 Truss Head Machine Screw ) M4x16 / 4x16 / Baut JT 4 x 16",
+              "origin_cart_item_price": 62200000,
+              "price": 62200000,
+              "quantity": 6,
+              "shopid": 1015397545,
+              "status": 1,
+              "stock": 999202,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 999202,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 131072,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795696889,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 999202,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100636,
+                100715,
+                101191,
+                101799
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 62200000,
+              "display_final_price": 62200000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795696912,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100636,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134201-7rbk0-m75d92xs5hv10c",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 991907,
+              "itemid": 27728979146,
+              "model_name": "",
+              "modelid": 218291381843,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "SS304 Ring Per Ver Stainless M4 ( SUS304 Spring Washer ) M 4",
+              "origin_cart_item_price": 11300000,
+              "price": 11300000,
+              "quantity": 5,
+              "shopid": 1015397545,
+              "status": 1,
+              "stock": 991907,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 991907,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 131072,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795704930,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": 10000017690,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 991907,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100636,
+                100715,
+                101191,
+                101799
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 11300000,
+              "display_final_price": 11300000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": {
+                "item_vouchers": [],
+                "discount_promotions": [
+                  {
+                    "discount_promotion_type": 324,
+                    "discount_promotion_id": 10000017690
+                  }
+                ],
+                "pix_discounts": [],
+                "smart_bundle": null
+              },
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795698762,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100636,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134201-7rbk8-m75d94io5go7e5",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 993788,
+              "itemid": 26528984171,
+              "model_name": "",
+              "modelid": 218291374531,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "SS304 Ring Plat WP Stainless M4 ( SUS304 Flat Washer ) M 4",
+              "origin_cart_item_price": 11300000,
+              "price": 11300000,
+              "quantity": 5,
+              "shopid": 1015397545,
+              "status": 1,
+              "stock": 993788,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 993788,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 131072,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795704932,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": 10000017690,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 993788,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100636,
+                100715,
+                101191,
+                101799
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 11300000,
+              "display_final_price": 11300000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": {
+                "item_vouchers": [],
+                "discount_promotions": [
+                  {
+                    "discount_promotion_type": 324,
+                    "discount_promotion_id": 10000017690
+                  }
+                ],
+                "pix_discounts": [],
+                "smart_bundle": null
+              },
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            },
+            {
+              "add_on_deal_id": 0,
+              "add_on_deal_info": null,
+              "addin_time": 1795696900,
+              "bundle_deal_id": null,
+              "bundle_deal_info": null,
+              "can_use_wholesale": false,
+              "catid": 100636,
+              "condition": 1,
+              "free_return_day": 0,
+              "image": "id-11134201-7rbk7-m75d5y21calpba",
+              "is_add_on_sub_item": false,
+              "is_wp_item": false,
+              "item_group_id": null,
+              "item_stock": 980428,
+              "itemid": 24192451358,
+              "model_name": "",
+              "modelid": 227485905879,
+              "models": [],
+              "msg_updated_new_value": null,
+              "msg_updated_old_value": null,
+              "name": "SS304 Mur Hexagon Stainless M4 ( SUS304 A2-70 Hex Nut ) M 4 - 0.7",
+              "origin_cart_item_price": 15600000,
+              "price": 15600000,
+              "quantity": 5,
+              "shopid": 1015397545,
+              "status": 1,
+              "stock": 980428,
+              "updated_field": null,
+              "current_promotion_reserved_stock": 0,
+              "normal_stock": 980428,
+              "current_promotion_has_reserve_stock": false,
+              "is_free_gift": false,
+              "tier_variations": [],
+              "price_before_discount": null,
+              "flag": 131072,
+              "welcome_package_type": 0,
+              "can_use_bundle_deal": false,
+              "currency": "IDR",
+              "promotion_type": 0,
+              "deep_discount_campaign_period": null,
+              "deep_discount_campaign_text_pc": null,
+              "deep_discount_campaign_text_mobile": null,
+              "deep_discount_campaign_start_time": null,
+              "is_in_preview": false,
+              "exclusive_price_label": null,
+              "is_default_model_item": true,
+              "cart_item_change_time": 1795704934,
+              "item_discount_real": null,
+              "is_pre_order": null,
+              "applied_promotion_id": null,
+              "is_wholesale_price": false,
+              "checkout": false,
+              "need_refresh_update_item": null,
+              "total_can_buy_quantity": 980428,
+              "extra_discount_label": null,
+              "is_streaming_price": null,
+              "campaign_image": "id-11134258-7r98r-lws3wdngpurhea",
+              "cart_item_type": 1,
+              "sub_item_raw_quantity": null,
+              "package_type": null,
+              "membership_offer_id": null,
+              "is_spaylater_item": null,
+              "is_prescription_item": null,
+              "channel_exclusive_flag": 0,
+              "show_channel_exclusive_label": null,
+              "is_free_return": false,
+              "item_category_ids": [
+                100636,
+                100715,
+                101191,
+                101799
+              ],
+              "live_streaming_price_label": null,
+              "show_add_from_live_label": null,
+              "show_add_from_video_label": null,
+              "campaign_image_description": null,
+              "stream_info": {
+                "streamer_id_live_stream": null,
+                "streamer_id_short_video": null
+              },
+              "cart_item_labels": [],
+              "display_old_price": 15600000,
+              "display_final_price": 15600000,
+              "cart_item_label": {
+                "cart_custom_label": {
+                  "price_discount_icon": 0
+                }
+              },
+              "spaylater_label_text": null,
+              "show_free_return_label": false,
+              "show_change_of_mind_label": false,
+              "virtual_sku_info": null,
+              "should_hide_variation_dropdown": true,
+              "model_name_tr": "",
+              "name_tr": "",
+              "user_path": 1,
+              "item_quantity": null,
+              "has_multiple_models": false,
+              "tms_tracker_item_info": null,
+              "model": null,
+              "is_restricted_item": null,
+              "wholesale_tier_list": null
+            }
+          ]
+        }
+      ],
+      "shop_orders": null,
+      "packaged_item_infos": [
+        {
+          "avail_sub_amount": 0,
+          "package_id": "486570541195458",
+          "meet_min_spend": false,
+          "show_promo_bar": true,
+          "purchase_type": 1,
+          "package_type": 2,
+          "next_tier": {
+            "min_purchase": 25000000000,
+            "avail_sub_amount": 1
+          },
+          "banner_text": {
+            "description": "Tambah {{min_spend}} untuk dapat Hadiah Gratis",
+            "attributes": [
+              {
+                "key": "min_spend",
+                "value": 25000000000,
+                "format_currency": 1,
+                "format": 6,
+                "text": null,
+                "attributes": null
+              }
+            ],
+            "banner_type": 1
+          },
+          "shop_id": 1205136263
+        }
+      ],
+      "packaged_bundle_deal_infos": null,
+      "coin_min_redeem": 1,
+      "top_banner": {
+        "banner_message": "",
+        "banner_type": 0,
+        "banner_ext": {
+          "fsv_url": "",
+          "free_shipping_quota_setting": null
+        }
+      },
+      "clean_up_panel_entrance": null,
+      "rn_toggle": 1,
+      "pagination_info": {
+        "item_limit": 20
+      },
+      "translation_status": 0,
+      "cart_state": {
+        "similar_cheaper_cart_items": null,
+        "is_subsequent_load": true,
+        "session_id": "1795706076_14885430525184908028",
+        "shipping_orders": [],
+        "shipment_group_infos": [],
+        "order_id": null,
+        "initial_session_timestamp": 1795706076,
+        "block_ids_with_threshold_hit": null,
+        "teleconsult_order_id": null,
+        "bds_with_smart_bundle": []
+      },
+      "cart_session_id": "1795706076_14885430525184908028",
+      "session_cart_info": {
+        "cart_session_expiry_time": 0
+      },
+      "should_hide_sensitive_fields": false,
+      "banner_text": null
+    }
+  }
+}

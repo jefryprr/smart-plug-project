@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.0 297.0">
+<rect x="0" y="0" width="420.0" height="297.0" fill="#ffffff" />
+<rect x="8.0000" y="8.0000" width="404.0000" height="281.0000" stroke="#000000" stroke-width="0.4" fill="none" />
+<line x1="12.0000" y1="8.0000" x2="12.0000" y2="289.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<line x1="8.0000" y1="285.0000" x2="412.0000" y2="285.0000" stroke="#000000" stroke-width="0.15" fill="none" />
+<text x="15.0000" y="20.0000" font-family="Helvetica, Arial, sans-serif" font-size="4.0" fill="#000000" text-anchor="start" font-weight="bold">SMART-PLUG-V2  |  PSU REV D — COMPONENT PLACEMENT TABLE</text>
+<text x="15.0000" y="26.0000" font-family="Helvetica, Arial, sans-serif" font-size="2.4" fill="#000000" text-anchor="start">Item numbers match the placement diagram balloons.</text>
+<text x="15.0000" y="292.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#000000" text-anchor="start" font-weight="bold">PROVISIONAL — MAINS HAZARD  |  NOT FOR FABRICATION WITHOUT ENGINEERING REVIEW</text>
+<rect x="15.0000" y="45.0000" width="245.0000" height="6.0000" stroke="#000000" stroke-width="0.2" fill="#e8e8e8" />
+<text x="16.0000" y="49.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start" font-weight="bold">#</text>
+<line x1="27.0000" y1="45.0000" x2="27.0000" y2="51.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="49.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start" font-weight="bold">REF</text>
+<line x1="55.0000" y1="45.0000" x2="55.0000" y2="51.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="49.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start" font-weight="bold">VALUE</text>
+<line x1="125.0000" y1="45.0000" x2="125.0000" y2="51.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="49.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start" font-weight="bold">PACKAGE</text>
+<line x1="215.0000" y1="45.0000" x2="215.0000" y2="51.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="49.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start" font-weight="bold">CLASS</text>
+<rect x="15.0000" y="51.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="55.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">1</text>
+<line x1="27.0000" y1="51.0000" x2="27.0000" y2="57.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="55.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">C1</text>
+<line x1="55.0000" y1="51.0000" x2="55.0000" y2="57.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="55.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">100uF</text>
+<line x1="125.0000" y1="51.0000" x2="125.0000" y2="57.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="55.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">CP_Radial_D6.3mm_P2.50mm</text>
+<line x1="215.0000" y1="51.0000" x2="215.0000" y2="57.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="55.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">THT_COMPONENT</text>
+<rect x="15.0000" y="57.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="61.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">2</text>
+<line x1="27.0000" y1="57.0000" x2="27.0000" y2="63.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="61.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">C2</text>
+<line x1="55.0000" y1="57.0000" x2="55.0000" y2="63.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="61.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">100nF</text>
+<line x1="125.0000" y1="57.0000" x2="125.0000" y2="63.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="61.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">C_0805_2012Metric</text>
+<line x1="215.0000" y1="57.0000" x2="215.0000" y2="63.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="61.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">SMD_COMPONENT</text>
+<rect x="15.0000" y="63.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="67.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">3</text>
+<line x1="27.0000" y1="63.0000" x2="27.0000" y2="69.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="67.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">D1</text>
+<line x1="55.0000" y1="63.0000" x2="55.0000" y2="69.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="67.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">SMBJ5.0A</text>
+<line x1="125.0000" y1="63.0000" x2="125.0000" y2="69.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="67.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">D_SMB</text>
+<line x1="215.0000" y1="63.0000" x2="215.0000" y2="69.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="67.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">SMD_COMPONENT</text>
+<rect x="15.0000" y="69.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="73.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">4</text>
+<line x1="27.0000" y1="69.0000" x2="27.0000" y2="75.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="73.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">F1</text>
+<line x1="55.0000" y1="69.0000" x2="55.0000" y2="75.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="73.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">BLX-A 5x20 6.3A</text>
+<line x1="125.0000" y1="69.0000" x2="125.0000" y2="75.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="73.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">Fuseholder_BLX-A_5x20mm</text>
+<line x1="215.0000" y1="69.0000" x2="215.0000" y2="75.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="73.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">THT_COMPONENT</text>
+<rect x="15.0000" y="75.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="79.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">5</text>
+<line x1="27.0000" y1="75.0000" x2="27.0000" y2="81.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="79.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">F2</text>
+<line x1="55.0000" y1="75.0000" x2="55.0000" y2="81.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="79.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">1.0A PTC</text>
+<line x1="125.0000" y1="75.0000" x2="125.0000" y2="81.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="79.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">Fuse_1206_3216Metric</text>
+<line x1="215.0000" y1="75.0000" x2="215.0000" y2="81.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="79.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">SMD_COMPONENT</text>
+<rect x="15.0000" y="81.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="85.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">6</text>
+<line x1="27.0000" y1="81.0000" x2="27.0000" y2="87.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="85.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">FID1</text>
+<line x1="55.0000" y1="81.0000" x2="55.0000" y2="87.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="85.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">FID</text>
+<line x1="125.0000" y1="81.0000" x2="125.0000" y2="87.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="85.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">Fiducial_1mm_Mask2mm</text>
+<line x1="215.0000" y1="81.0000" x2="215.0000" y2="87.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="85.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">FIDUCIAL</text>
+<rect x="15.0000" y="87.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="91.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">7</text>
+<line x1="27.0000" y1="87.0000" x2="27.0000" y2="93.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="91.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">FID2</text>
+<line x1="55.0000" y1="87.0000" x2="55.0000" y2="93.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="91.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">FID</text>
+<line x1="125.0000" y1="87.0000" x2="125.0000" y2="93.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="91.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">Fiducial_1mm_Mask2mm</text>
+<line x1="215.0000" y1="87.0000" x2="215.0000" y2="93.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="91.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">FIDUCIAL</text>
+<rect x="15.0000" y="93.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="97.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">8</text>
+<line x1="27.0000" y1="93.0000" x2="27.0000" y2="99.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="97.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">FID3</text>
+<line x1="55.0000" y1="93.0000" x2="55.0000" y2="99.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="97.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">FID</text>
+<line x1="125.0000" y1="93.0000" x2="125.0000" y2="99.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="97.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">Fiducial_1mm_Mask2mm</text>
+<line x1="215.0000" y1="93.0000" x2="215.0000" y2="99.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="97.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">FIDUCIAL</text>
+<rect x="15.0000" y="99.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="103.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">9</text>
+<line x1="27.0000" y1="99.0000" x2="27.0000" y2="105.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="103.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">H1</text>
+<line x1="55.0000" y1="99.0000" x2="55.0000" y2="105.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="103.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">M3</text>
+<line x1="125.0000" y1="99.0000" x2="125.0000" y2="105.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="103.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">MountingHole_3.2mm_M3</text>
+<line x1="215.0000" y1="99.0000" x2="215.0000" y2="105.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="103.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">MOUNTING_HOLE</text>
+<rect x="15.0000" y="105.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="109.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">10</text>
+<line x1="27.0000" y1="105.0000" x2="27.0000" y2="111.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="109.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">H3</text>
+<line x1="55.0000" y1="105.0000" x2="55.0000" y2="111.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="109.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">M3</text>
+<line x1="125.0000" y1="105.0000" x2="125.0000" y2="111.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="109.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">MountingHole_3.2mm_M3</text>
+<line x1="215.0000" y1="105.0000" x2="215.0000" y2="111.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="109.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">MOUNTING_HOLE</text>
+<rect x="15.0000" y="111.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="115.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">11</text>
+<line x1="27.0000" y1="111.0000" x2="27.0000" y2="117.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="115.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">H4</text>
+<line x1="55.0000" y1="111.0000" x2="55.0000" y2="117.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="115.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">M3</text>
+<line x1="125.0000" y1="111.0000" x2="125.0000" y2="117.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="115.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">MountingHole_3.2mm_M3</text>
+<line x1="215.0000" y1="111.0000" x2="215.0000" y2="117.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="115.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">MOUNTING_HOLE</text>
+<rect x="15.0000" y="117.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="121.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">12</text>
+<line x1="27.0000" y1="117.0000" x2="27.0000" y2="123.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="121.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">J5</text>
+<line x1="55.0000" y1="117.0000" x2="55.0000" y2="123.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="121.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">OUT1 CARRIER</text>
+<line x1="125.0000" y1="117.0000" x2="125.0000" y2="123.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="121.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</text>
+<line x1="215.0000" y1="117.0000" x2="215.0000" y2="123.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="121.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">CONNECTOR</text>
+<rect x="15.0000" y="123.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="127.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">13</text>
+<line x1="27.0000" y1="123.0000" x2="27.0000" y2="129.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="127.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">J6</text>
+<line x1="55.0000" y1="123.0000" x2="55.0000" y2="129.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="127.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">OUT2 RELAY</text>
+<line x1="125.0000" y1="123.0000" x2="125.0000" y2="129.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="127.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</text>
+<line x1="215.0000" y1="123.0000" x2="215.0000" y2="129.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="127.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">CONNECTOR</text>
+<rect x="15.0000" y="129.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="133.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">14</text>
+<line x1="27.0000" y1="129.0000" x2="27.0000" y2="135.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="133.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">J7</text>
+<line x1="55.0000" y1="129.0000" x2="55.0000" y2="135.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="133.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">OUT3 PZEM</text>
+<line x1="125.0000" y1="129.0000" x2="125.0000" y2="135.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="133.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</text>
+<line x1="215.0000" y1="129.0000" x2="215.0000" y2="135.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="133.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">CONNECTOR</text>
+<rect x="15.0000" y="135.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="139.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">15</text>
+<line x1="27.0000" y1="135.0000" x2="27.0000" y2="141.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="139.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">MOV1</text>
+<line x1="55.0000" y1="135.0000" x2="55.0000" y2="141.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="139.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">10D271K</text>
+<line x1="125.0000" y1="135.0000" x2="125.0000" y2="141.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="139.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">RV_Disc_D12mm_W5mm_P7.5mm</text>
+<line x1="215.0000" y1="135.0000" x2="215.0000" y2="141.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="139.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">THT_COMPONENT</text>
+<rect x="15.0000" y="141.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="145.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">16</text>
+<line x1="27.0000" y1="141.0000" x2="27.0000" y2="147.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="145.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">PS1</text>
+<line x1="55.0000" y1="141.0000" x2="55.0000" y2="147.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="145.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">HLK-5M05</text>
+<line x1="125.0000" y1="141.0000" x2="125.0000" y2="147.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="145.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start"></text>
+<line x1="215.0000" y1="141.0000" x2="215.0000" y2="147.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="145.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">THT_COMPONENT</text>
+<rect x="15.0000" y="147.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="151.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">17</text>
+<line x1="27.0000" y1="147.0000" x2="27.0000" y2="153.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="151.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">TB1</text>
+<line x1="55.0000" y1="147.0000" x2="55.0000" y2="153.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="151.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">KF129-2P 25A IN</text>
+<line x1="125.0000" y1="147.0000" x2="125.0000" y2="153.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="151.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</text>
+<line x1="215.0000" y1="147.0000" x2="215.0000" y2="153.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="151.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">CONNECTOR</text>
+<rect x="15.0000" y="153.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="157.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">18</text>
+<line x1="27.0000" y1="153.0000" x2="27.0000" y2="159.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="157.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">TB2</text>
+<line x1="55.0000" y1="153.0000" x2="55.0000" y2="159.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="157.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">KF129-2P 25A OUT</text>
+<line x1="125.0000" y1="153.0000" x2="125.0000" y2="159.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="157.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal</text>
+<line x1="215.0000" y1="153.0000" x2="215.0000" y2="159.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="157.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">CONNECTOR</text>
+<rect x="15.0000" y="159.0000" width="245.0000" height="6.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="16.0000" y="163.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">19</text>
+<line x1="27.0000" y1="159.0000" x2="27.0000" y2="165.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="28.0000" y="163.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">TF1</text>
+<line x1="55.0000" y1="159.0000" x2="55.0000" y2="165.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="56.0000" y="163.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">TCO 96C 10A</text>
+<line x1="125.0000" y1="159.0000" x2="125.0000" y2="165.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="126.0000" y="163.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start"></text>
+<line x1="215.0000" y1="159.0000" x2="215.0000" y2="165.0000" stroke="#888888" stroke-width="0.12" fill="none" />
+<text x="216.0000" y="163.0200" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#000000" text-anchor="start">THT_COMPONENT</text>
+<rect x="280.0000" y="260.0000" width="125.0000" height="27.0000" stroke="#000000" stroke-width="0.35" fill="none" />
+<line x1="300.0000" y1="260.0000" x2="300.0000" y2="263.8571" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="260.0000" x2="355.0000" y2="263.8571" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="262.5071" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">PROJECT</text>
+<text x="301.2500" y="262.5071" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">SMART-PLUG-V2</text>
+<text x="356.2500" y="262.5071" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">BOARD</text>
+<text x="373.7500" y="262.5071" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">SMART-PLUG-V2 PSU 50x65</text>
+<line x1="280.0000" y1="263.8571" x2="405.0000" y2="263.8571" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="263.8571" x2="300.0000" y2="267.7143" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="263.8571" x2="355.0000" y2="267.7143" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="266.3643" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">DRAWING</text>
+<text x="301.2500" y="266.3643" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">COMPONENT PLACEMENT TABLE</text>
+<text x="356.2500" y="266.3643" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">DWG NO.</text>
+<text x="373.7500" y="266.3643" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">PSU-02-T</text>
+<line x1="280.0000" y1="267.7143" x2="405.0000" y2="267.7143" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="267.7143" x2="300.0000" y2="271.5714" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="267.7143" x2="355.0000" y2="271.5714" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="270.2214" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">PCB REV</text>
+<text x="301.2500" y="270.2214" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">REV_D_CORE_ONLY</text>
+<text x="356.2500" y="270.2214" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">DOC REV</text>
+<text x="373.7500" y="270.2214" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">A</text>
+<line x1="280.0000" y1="271.5714" x2="405.0000" y2="271.5714" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="271.5714" x2="300.0000" y2="275.4286" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="271.5714" x2="355.0000" y2="275.4286" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="274.0786" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">DATE</text>
+<text x="301.2500" y="274.0786" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">2026-12-04</text>
+<text x="356.2500" y="274.0786" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SCALE</text>
+<text x="373.7500" y="274.0786" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">NTS</text>
+<line x1="280.0000" y1="275.4286" x2="405.0000" y2="275.4286" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="275.4286" x2="300.0000" y2="279.2857" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="275.4286" x2="355.0000" y2="279.2857" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="277.9357" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SHEET</text>
+<text x="301.2500" y="277.9357" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">1 / 1</text>
+<text x="356.2500" y="277.9357" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SIZE</text>
+<text x="373.7500" y="277.9357" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">A3</text>
+<line x1="280.0000" y1="279.2857" x2="405.0000" y2="279.2857" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="279.2857" x2="300.0000" y2="283.1429" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="279.2857" x2="355.0000" y2="283.1429" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="281.7929" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SOURCE</text>
+<text x="301.2500" y="281.7929" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">hardware/kicad/psu_rev_d.kicad_pcb</text>
+<text x="356.2500" y="281.7929" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">SHA-256</text>
+<text x="373.7500" y="281.7929" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">b02657feeb968879…</text>
+<line x1="280.0000" y1="283.1429" x2="405.0000" y2="283.1429" stroke="#888888" stroke-width="0.12" fill="none" />
+<line x1="300.0000" y1="283.1429" x2="300.0000" y2="287.0000" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<line x1="355.0000" y1="283.1429" x2="355.0000" y2="287.0000" stroke="#aaaaaa" stroke-width="0.1" fill="none" />
+<text x="281.0000" y="285.6500" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">STATUS</text>
+<text x="301.2500" y="285.6500" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">PROVISIONAL — MAINS HAZARD</text>
+<text x="356.2500" y="285.6500" font-family="Helvetica, Arial, sans-serif" font-size="1.6" fill="#000000" text-anchor="start" font-weight="bold">UNIT</text>
+<text x="373.7500" y="285.6500" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#000000" text-anchor="start">mm</text>
+<text x="15.0000" y="287.0000" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#000000" text-anchor="start">Use this table with the separate placement diagram; do not use the table alone to infer polarity.</text>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-11-27",
+  "design_revision": "REV_D_CORE_ONLY",
+  "rows": 54,
+  "beli_lines": 45,
+  "komponen_subtotal_idr": 659038,
+  "jasa_pcb_carrier_idr": 311328,
+  "total_wajib_idr": 970366,
+  "opsional_idr": 13500,
+  "dimiliki_lines": 1,
+  "tidak_dipakai_lines": 3,
+  "belum_ada_harga_lines": 1,
+  "jasa_lines": 1,
+  "status": "PROCUREMENT_DRAFT / ENGINEERING_REVIEW_REQUIRED / NOT_FOR_FABRICATION"
+}

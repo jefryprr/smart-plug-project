@@ -66,7 +66,7 @@ def render_view(name: str, elev: float, azim: float, exploded: bool = False, cut
     add_mesh(ax, top, COLOR_TOP, top_alpha, top_offset)
     set_view(ax, [bottom, top], elev, azim)
     ax.set_title(
-        f"Smart Plug enclosure — {name}\nREV_D_CORE_ONLY · {preset} · APPROXIMATE DIMENSIONS · NOT FOR MAINS",
+        f"Smart Plug enclosure - {name}\nREV_D_CORE_ONLY / MECH_R2 · {preset} · APPROXIMATE DIMENSIONS · NOT FOR MAINS",
         fontsize=11,
     )
     fig.tight_layout()
@@ -99,14 +99,15 @@ def mounting_plan_svg() -> None:
     ax.add_patch(Rectangle((-110, -60), 220, 120, fill=False, linewidth=1.5))
     ax.add_patch(Rectangle((-105, -35), 100, 70, fill=False, linewidth=1, linestyle="--", color="#0f6b5c"))
     ax.text(-104, 37, "Carrier PCB 100x70", fontsize=8, color="#0f6b5c")
-    ax.add_patch(Rectangle((9.5, -40), 37, 80, fill=False, linewidth=1, linestyle="--", color="#b42318"))
-    ax.text(10, 42, "PZEM V4 74x31 + bracket 37x80", fontsize=8, color="#b42318")
-    ax.add_patch(Rectangle((55, -16), 50, 26, fill=False, linewidth=1, linestyle="--", color="#b42318"))
-    ax.text(56, 12, "2CH relay 50x26", fontsize=8, color="#b42318")
-    ax.add_patch(Rectangle((62, -39.5), 38, 23, fill=False, linewidth=1, linestyle="--", color="#b42318"))
-    ax.text(62, -42, "HLK-5M05", fontsize=8, color="#b42318")
-    ax.add_patch(Rectangle((67.5, 14.9), 40, 40, fill=False, linewidth=1, linestyle="--", color="#b42318"))
-    ax.text(67, 58, "DV socket body 40x40; flange 50x50; cutout 45.6", fontsize=8, color="#b42318")
+    ax.add_patch(Rectangle((1.5, -40), 37, 80, fill=False, linewidth=1, linestyle="--", color="#b42318"))
+    ax.text(2, 42, "PZEM V4 74x31 + bracket 37x80", fontsize=8, color="#b42318")
+    ax.add_patch(Rectangle((50, -28.5), 50, 41, fill=False, linewidth=1, linestyle="--", color="#b42318"))
+    ax.text(51, 14, "2CH relay 50x41 at y=-10", fontsize=8, color="#b42318")
+    ax.add_patch(Rectangle((54, -45), 38, 23, fill=False, linewidth=1, linestyle="--", color="#b42318"))
+    ax.text(55, -48, "HLK-5M05 38x23", fontsize=8, color="#b42318")
+    ax.add_patch(Circle((87.5, 34.5), 22.7, fill=False, linewidth=1, linestyle="--", color="#b42318"))
+    ax.add_patch(Rectangle((62.5, 9.6), 50, 50, fill=False, linewidth=0.8, linestyle=":", color="#b42318"))
+    ax.text(60, 61, "DV round can 45.4; flange 50x50; cutout 46.0", fontsize=8, color="#b42318")
     ax.add_patch(Rectangle((65, -55), 20, 10, fill=False, linewidth=1, linestyle="--", color="#b42318"))
     ax.text(66, -58, "Fuse/MOV", fontsize=8, color="#b42318")
     ax.add_patch(Rectangle((85, -56), 20, 12, fill=False, linewidth=1, linestyle="--", color="#b42318"))
@@ -138,15 +139,13 @@ def service_access_svg() -> None:
     ax.set_aspect("equal")
     ax.add_patch(Rectangle((-110, 60), 220, 10, fill=False, linewidth=1.5))
     ax.text(-108, 72, "Lid top view (z=70)", fontsize=9)
-    ax.add_patch(Rectangle((-106, 61), 28, 14, fill=False, linewidth=1, color="#175cd3"))
-    ax.text(-106, 62, "BTN 12", fontsize=8, color="#175cd3")
-    ax.add_patch(Circle((-62, 68), 6, fill=False, linewidth=1, color="#175cd3"))
-    ax.text(-74, 62, "Button 12", fontsize=8, color="#175cd3")
-    ax.add_patch(Circle((-49, 68), 3, fill=False, linewidth=1, color="#175cd3"))
-    ax.text(-47, 62, "RGB LEFT WALL 5", fontsize=8, color="#175cd3")
-    ax.add_patch(Rectangle((-57, -60), 30, 20, fill=False, linewidth=1.2, color="#9a5b00"))
-    ax.text(-56, -56, "USB service cover 30x20", fontsize=8, color="#9a5b00")
-    ax.text(-108, -5, "Right wall: socket round 45.6 at y=34.9, z=35; flange 50x50, fixing 38x38", fontsize=8, color="#b42318")
+    ax.add_patch(Circle((-62, 28), 6, fill=False, linewidth=1, color="#175cd3"))
+    ax.text(-74, 32, "Button 12 + plunger", fontsize=8, color="#175cd3")
+    ax.add_patch(Circle((-61.4, -19.2), 3, fill=False, linewidth=1, color="#175cd3"))
+    ax.text(-55, -25, "RGB lid light pipe 6", fontsize=8, color="#175cd3")
+    ax.add_patch(Rectangle((-54, -67), 24, 14, fill=False, linewidth=1.2, color="#9a5b00"))
+    ax.text(-53, -63, "USB service cover 24x14", fontsize=8, color="#9a5b00")
+    ax.text(-108, -5, "Right wall: socket round can 45.4 at y=34.5, z=35; flange 50x50, fixing 38x38, cutout 46.0", fontsize=8, color="#b42318")
     ax.text(-108, -12, "Back wall: M16 gland at x=20, z=18; no vent hole (M12 deferred)", fontsize=8, color="#b42318")
     ax.text(-108, -19, "No USB while mains energized; remove cover only with mains OFF", fontsize=8, color="#9a5b00")
     ax.set_xlim(-120, 120)
@@ -178,7 +177,7 @@ def assembly_pdf() -> None:
         ax.text(
             0.05, 0.95,
             "Smart Plug enclosure assembly\n"
-            "REV_D_CORE_ONLY\n\n"
+            "REV_D_CORE_ONLY / MECH_R2\n\n"
             "This drawing is a mechanical concept generated from CadQuery source.\n"
             "Module dimensions are approximate; no physical fit validation exists.\n"
             "3D printed enclosure is prototype-only and not a certified electrical enclosure.\n"
@@ -196,7 +195,7 @@ def write_fit_reports() -> None:
     report = {"recommended": fit_report()}
     (ROOT / "hardware" / "mechanical" / "CLASH_REPORT.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
 
-    lines = ["# Fit Analysis - REV_D_CORE_ONLY", ""]
+    lines = ["# Fit Analysis - REV_D_CORE_ONLY / MECH_R2", ""]
     lines.append("**Status:** coarse digital fit check only. Dimensions are approximate; no physical fit validation.")
     lines.append("")
     data = report["recommended"]
@@ -227,41 +226,48 @@ def write_fit_reports() -> None:
     lines.append("- Only the confirmed 220 x 120 x 70 preset is generated; 150 x 100 and 180 x 120 are rejected.")
     lines.append("- Physical fit requires measured samples, tolerance stack, cable bend, and assembly trial.")
     lines.append("")
-    lines.append("## PCB change impact (2026-11-25)")
-    lines.append("- PSU board outline (50 x 65 mm) and mounting holes H1/H3/H4 are unchanged; `psu_bracket` and the three enclosure bosses do not need to move.")
-    lines.append("- Carrier outline (100 x 70 mm) and its four mounting holes are unchanged; carrier bosses do not need to move.")
-    lines.append("- HLK body shifted 1.5 mm in board Y; still inside the 50 x 65 mm PSU envelope and below the 30 mm component envelope. No body/lid change.")
-    lines.append("- BLX-A fuse holder: closed height worst-case 18 mm above the board (board top ~11.6 mm -> top ~29.6 mm). Relay shelf bottom is z=40.0, so closed clearance is ~10.4 mm. The cover swing is NOT modeled and the holder sits under the relay shelf (x 93.75..104.25, y -14.75..8.25). Treat fuse service access as `REVIEW REQUIRED`; measure the sample and add a shelf cutout or relocate the holder if the cover cannot open.")
-    lines.append("- TCO (x 94.5..104.5, y -21..-16) is mostly outside the relay shelf; MOV (x 80.5..93, y -16.65..-11.15) is partly under it. Their heights (~5 mm and ~12 mm) are below the shelf; no collision, but sample dimensions are unverified.")
-    lines.append("- KF129 terminal body height (~10 mm) stays below the shelf; TB1 wire entry at y~11.6 is at the shelf edge. Check cable bend/strain relief.")
-    lines.append("- Carrier additions C4, JP1, TP1/TP2/TP4/TP5 are low-profile and inside the existing carrier envelope. JP1 is accessible with the lid off; no panel feature is needed.")
-    lines.append("- Enclosure body, lid, socket, gland, barrier, and gasket are unchanged by the PCB edits. No STL/STEP regeneration was required for the PCB outline; the relay-shelf service question remains open.")
+    lines.append("## MECH_R2 changes (2026-11-27)")
+    lines.append("- Carrier outline (100 x 70 mm) and four mounting holes are unchanged; four 1.0 mm printed spacers are added under the M3x8 carrier screws so they do not bottom in the 5 mm inserts.")
+    lines.append("- PSU board outline (50 x 65 mm), H1/H3/H4, HLK, BLX-A F1, TCO, MOV, and terminals are unchanged. The board is shifted left to origin (44,-55) so the rear-right lid boss at (100,-50) clears the PCB; PZEM is shifted to x=20. BLX-A body y=-13.75..8.25 vs socket can y=11.8 gives ~3.55 mm clearance. No PSU electrical change.")
+    lines.append("- Relay shelf is now an L-bracket on the front wall: plate x=50..106, y=-49.5..11.0, z=34..37; tab x=64.5..94.5, y=-49.5..-47.5, z=34..50; two M3x8 at x=70/90, z=44. The rear-right lid boss at (100,-50) is relieved. The relay is cable-tie retained; module hole spacing is not required.")
+    lines.append("- USB cover is 40x26x3 mm with a 23.6x13.6x5 mm lip; opening 24x14; two M3x8 into M3x5 inserts at x=-58/-26. The old 30x20 opening and vertical boss are removed.")
+    lines.append("- Gasket is 3.0 mm wide (218x118 / 212x112) in a 3.2x0.6 mm groove on a 5 mm body land. Lid pressure ring remains 10 mm wide. Leak test is still required.")
+    lines.append("- PE stud is a through-floor M4 metal path: 12 mm boss, 9x2.5 mm recessed head, ring terminal + star/flat washer + M4 nut inside. PE is never switched or fused.")
+    lines.append("- DevKit key is a left-wall L-bracket on two M3x8 bosses; the arm at z=20..23 sits above the antenna end. The carrier inserts are no longer used for the key.")
+    lines.append("- Button plunger is 56.9 mm long, running in a 16/6.4 mm lid guide boss; the purchased 15 mm cap is a spare.")
+    lines.append("- Onboard RGB is visible through a 6 mm lid port at (-61.4,-19.2) with an 8.2x2 mm recess; the optional 5.8x47 mm light pipe reaches z=21 above the LED.")
+    lines.append("- Socket is modeled as a 45.4 mm round can in a 46.0 mm printed cutout at y=34.5; the old 40x40 square body and left-wall RGB window are removed.")
+    lines.append("- Open items: socket can diameter/depth, relay height, BLX-A cover swing, gasket leak, material/flame/thermal/IP, PE continuity, creepage, hipot. No safety claim.")
+
     (ROOT / "hardware" / "mechanical" / "FIT_ANALYSIS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def write_mechanical_bom() -> None:
     rows = [
-        ("M-001", "Enclosure body + lid", "220x120x70, 60 mm body + 10 mm lid, ABS/PC FR target", "1 set", "BLOCKED"),
+        ("M-001", "Enclosure body + lid", "220x120x70, 60 mm body + 10 mm lid, ABS/PC FR target; MECH_R2", "1 set", "PROVISIONAL"),
         ("M-002", "M3x16 lid screws", "Stainless steel, pan head, 4 pcs", "4 pcs", "PROVISIONAL"),
-        ("M-003", "M3 heat-set inserts", "M3x5 mm brass, OD 4.2 mm, 8 pcs (4 lid + 4 carrier)", "8 pcs", "PROVISIONAL"),
-        ("M-004", "M3x8 module screws", "Stainless steel, pan head, 13 pcs", "13 pcs", "PROVISIONAL"),
-        ("M-005", "M16 cable gland", "IP68, PA66, M16x1.5, 16.3 mm cutout", "1 pcs", "PROVISIONAL"),
-        ("M-006", "DV DSMS-2P-16A Schuko socket", "Surface mounting, 16A/250V IP44, flange 50x50, fixing 38x38, cutout 45.6x45.6", "1 pcs", "PROVISIONAL"),
-        ("M-007", "Type F cord plug", "DV DIP-2P-16A, 16 A / 250 V, schuko, IP44", "1 pcs", "PROVISIONAL"),
-        ("M-008", "PE stud/screw/lock washer", "Dedicated protective earth bond, M4", "1 set", "BLOCKED"),
+        ("M-003", "M3 heat-set inserts", "M3x5 mm brass, OD 4.2 mm, 10 pcs (4 lid + 4 carrier + 2 USB cover)", "10 pcs", "PROVISIONAL"),
+        ("M-004", "M3x8 module screws", "Stainless steel, button/pan head, 17 pcs (4 carrier + 3 PSU + 4 PZEM + 2 shelf + 2 USB + 2 key)", "17 pcs", "PROVISIONAL"),
+        ("M-005", "M16 cable gland", "IP68, PA66, M16x1.5, 16.3 mm cutout, 5-10 mm cable", "1 pcs", "PROVISIONAL"),
+        ("M-006", "DV DSMS-2P-16A Schuko socket", "Surface mounting, 16A/250V IP44, round can, flange 50x50, fixing 38x38, cutout 45.6 nominal / 46.0 printed", "1 pcs", "PROVISIONAL"),
+        ("M-007", "Type F cord plug", "DV DIP-2P+E-16A, 16 A / 250 V, schuko, IP44", "1 pcs", "PROVISIONAL"),
+        ("M-008", "PE stud/screw/lock washer", "Through-floor M4x12 truss preferred + M4 nut + star/flat washer + M4 ring terminal; 9x2.5 mm recessed head; M4x16 fallback only if stack >1.3 mm thicker", "1 set", "PROVISIONAL"),
         ("M-009", "Thermal pad / barrier", "Flame-retardant, placement TBD", "1 pcs", "PROVISIONAL"),
         ("M-010", "Safety/rating label", "Content TBD after rating chain", "1 pcs", "BLOCKED"),
         ("M-011", "PZEM mounting plate", "Printed/FR plate, 37x80x2 mm, 4xM3, holes 65x23", "1 pcs", "PROVISIONAL"),
-        ("M-012", "Relay module mounting plate (optional)", "Printed/FR plate, 52x26x2 mm, 4xM3", "1 pcs", "PROVISIONAL"),
+        ("M-012", "Relay module mounting plate (optional)", "Not needed with the L-shelf; retained as optional", "0 pcs", "DEFERRED"),
         ("M-013", "PSU mounting plate", "Printed/FR plate, 50x65x2 mm, 3xM3 at board holes", "1 pcs", "PROVISIONAL"),
-        ("M-014", "Lid gasket", "Silicone/EPDM 1.0 mm, 216x116 frame; flat land, leak test required", "1 pcs", "PROVISIONAL"),
+        ("M-014", "Lid gasket", "Silicone/EPDM 1.0 mm, 3.0 mm wide frame 218x118 / 212x112, in 3.2x0.6 mm groove; leak test required", "1 pcs", "PROVISIONAL"),
         ("M-015", "M12 ePTFE pressure vent", "DEFERRED; no through-hole in body; no blind knockout in final model", "0 pcs", "DEFERRED"),
-        ("M-016", "USB service cover", "Printed, 36x26x3 mm, gasket lip", "1 pcs", "PROVISIONAL"),
-        ("M-017", "DevKit reverse-insertion key", "Printed bracket, 2xM3", "1 pcs", "PROVISIONAL"),
-        ("M-018", "Cable ties / anchors", "PA66, 100 mm", "8 pcs", "PROVISIONAL"),
-        ("M-019", "Relay cantilever shelf", "Printed, 55x28x3 mm, 2 wall bosses, 2x M3x8", "1 pcs", "PROVISIONAL"),
-        ("M-020", "Socket M4x16 screws", "Stainless, pan head, 4 pcs for DV flange 38x38", "4 pcs", "PROVISIONAL"),
+        ("M-016", "USB service cover", "Printed, 40x26x3 mm plate + 23.6x13.6x5 mm lip, 2x M3x8", "1 pcs", "PROVISIONAL"),
+        ("M-017", "DevKit reverse-insertion key", "Printed left-wall L-bracket, 2x M3x8 into wall bosses", "1 pcs", "PROVISIONAL"),
+        ("M-018", "Cable ties / anchors", "PA66, 100 mm; 4 for relay shelf + spares", "8 pcs", "PROVISIONAL"),
+        ("M-019", "Relay L-shelf", "Printed, 56x60.5x3 mm plate, front-wall tab 30x2x16 mm, 2x M3x8, 4 cable-tie slots", "1 pcs", "PROVISIONAL"),
+        ("M-020", "Socket M4x16 screws", "Stainless, truss head, 4 pcs for DV flange 38x38", "4 pcs", "PROVISIONAL"),
         ("M-021", "M3 nylon standoff", "Optional/spare; direct insert mounting preferred", "0 pcs", "DEFERRED"),
+        ("M-022", "Button plunger", "Printed, 14 mm cap + 11.8 mm stem + 6 mm shaft + 8 mm foot, 56.9 mm overall", "1 pcs", "PROVISIONAL"),
+        ("M-023", "RGB light pipe", "Printed clear/translucent, 5.8 mm shaft x 47 mm + 8 mm flange, lid port at (-61.4,-19.2)", "1 pcs", "PROVISIONAL"),
+        ("M-024", "M3 carrier spacer", "Printed, 7 mm OD x 3.2 mm ID x 1.0 mm; prevents M3x8 bottoming in the 5 mm insert", "4 pcs", "PROVISIONAL"),
     ]
     path = ROOT / "hardware" / "mechanical" / "MECHANICAL_BOM.csv"
     with path.open("w", newline="", encoding="utf-8") as handle:

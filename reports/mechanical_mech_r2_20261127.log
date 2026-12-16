@@ -1,0 +1,73 @@
+# Mechanical MECH_R2 verification log — 2026-11-27
+
+All commands run from `C:\Users\JEFRY PRATAMA\Zed\SMART-PLUG-V2` with
+`.venv\Scripts\python.exe` (CadQuery 2.8.0, trimesh 5.2.1) unless noted.
+
+| # | Command | Exit | Result |
+|---:|---|---:|---|
+| 1 | `python hardware/mechanical/source/enclosure.py --preset recommended` | 0 | body, lid, gasket, USB cover, key, plunger, light pipe, spacer, assembly STEP exported |
+| 2 | `python hardware/mechanical/source/brackets.py` | 0 | PZEM, PSU, optional relay bracket exported |
+| 3 | `python hardware/mechanical/source/relay_shelf.py` | 0 | 56x61 L-shelf exported |
+| 4 | `python hardware/mechanical/source/render.py` | 0 | renders, drawings, fit report, mechanical BOM |
+| 5 | `python hardware/mechanical/verify_bom_fit.py` | 0 | status PASS, 0 issues, 0 blockers |
+| 6 | `tools/kicad/bin/kicad-cli.exe pcb drc ... psu_rev_d.kicad_pcb` | 0 | 0 violations, 0 unconnected |
+
+## Fit evidence (from BOM_FIT_CHECK.json)
+
+- body/socket can: 0.0 mm3
+- body/relay shelf: 0.0 mm3
+- body/USB cover: 0.0 mm3
+- body/DevKit key: 0.0 mm3
+- top/button plunger: 0.0 mm3
+- top/RGB light pipe: 0.0 mm3
+- body/gasket: 0.0 mm3
+- lid/gasket compression: ~787 mm3 (0.4 mm target)
+- socket/BLX-A F1 body: 0.0 mm3; box clearance ~3.65 mm
+
+## Mesh report
+
+All 11 exported print parts are watertight, single-body meshes:
+body, lid, gasket, USB cover, DevKit key, button plunger, RGB light pipe,
+M3 spacer, PZEM bracket, PSU bracket, relay L-shelf.
+
+## PSU board note
+
+The PSU board was reviewed for the socket/F1 clearance. F1 and its L_IN/L_FUSED
+route are unchanged. Only the B.Silkscreen text size/order differs from the
+pre-review file; DRC is 0/0. No PSU electrical change is claimed.
+
+## Limitations
+
+Digital checks only. No physical fit, thermal, IP, PE continuity, hipot,
+creepage, flammability, or certification test. Not for mains use.
+
+
+## 9. Final print-ready folder (2026-11-27)
+
+- Folder: `hardware/mechanical/export/FINAL_PRINT_READY/`
+- Zip: `hardware/mechanical/export/FINAL_PRINT_READY.zip`
+- Print set: 5 enclosure parts + 1 socket test coupon.
+- STLs: 00_TEST_FIRST_socket_coupon, 01_body_bottom, 02_body_top,
+  03_relay_shelf, 04_button_plunger, 05_devkit_key.
+- All 6 STLs watertight; bounds:
+  - coupon 70 x 70 x 8
+  - body 220 x 120 x 60
+  - lid 220 x 120 x 10
+  - shelf 56 x 60.5 x 16
+  - plunger 14 x 14 x 56.9
+  - key 4 x 63 x 18.5
+- `PRINT_ORDER.md/.txt/.pdf`, `DIMENSION_BASIS.md`, `CHECKSUMS.sha256`.
+- `REFERENCE/` contains assembly STEP and verification JSON; not print files.
+
+## 10. Final repeated checks
+
+- `verify_bom_fit.py`: PASS, 0 issues, 0 blockers.
+- `verify_minimal.py`: PASS, 0 issues.
+- `verify_placements.py`: PASS, 0 issues.
+- `kicad-cli pcb drc`: 0 violations, 0 unconnected.
+- Checksums verified.
+- Corrected the relay shelf label/size from 56 x 61 to the actual 56 x 60.5
+  (Y=-49.5..11.0) in all docs.
+- PE screw: M4 x 12 preferred; M4 x 16 is too long for the 6 mm boss.
+- PSU origin (44,-55), PZEM x=20; hole patterns unchanged; rear-right lid boss
+  at (100,-50) clears the PCB by 2.0 mm.

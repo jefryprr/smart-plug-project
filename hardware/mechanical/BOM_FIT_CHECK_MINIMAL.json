@@ -1,0 +1,252 @@
+{
+  "artifact": "hardware/mechanical/BOM_FIT_CHECK_MINIMAL.json",
+  "variant": "minimal_print",
+  "mechanical_revision": "MECH_R2_2026-11-27",
+  "status": "PASS",
+  "issues": [],
+  "notes": [
+    "pzem_direct: M3x8 engages 4.4 mm; marginal but does not bottom.",
+    "psu_direct: M3x8 engages 4.4 mm; marginal but does not bottom.",
+    "PE: M4x12 leaves 1.3 mm thread; M4x16 would leave 5.3 mm (too long)."
+  ],
+  "body_feature_checks": {
+    "usb_wall_solid": true,
+    "usb_boss_left_solid": true,
+    "usb_boss_right_solid": true,
+    "socket_bore_void": true,
+    "pe_bore_void": true,
+    "gland_bore_void": true,
+    "gasket_groove_void": true,
+    "relay_shelf_pilot_void": true,
+    "devkit_key_pilot_void": true
+  },
+  "lid_feature_checks": {
+    "button_guide_bore_void": true,
+    "button_guide_ring_solid": true,
+    "button_top_hole_void": true,
+    "rgb_port_solid": true,
+    "rgb_recess_solid": true,
+    "lid_screw_hole_void": true,
+    "lid_counterbore_void": true
+  },
+  "intersections_mm3": {
+    "body_socket_can": 0.0,
+    "body_relay_shelf": 0.0,
+    "body_devkit_key": 0.0,
+    "top_button_plunger": 0.0,
+    "body_gasket": 0.2,
+    "body_f1": 0.0,
+    "body_pzem": 0.0,
+    "body_psu": 0.0,
+    "body_relay": 0.0,
+    "shelf_socket_can": 0.0,
+    "shelf_relay": 0.0
+  },
+  "lid_gasket_compression_mm3": 789.3,
+  "clearances_mm": {
+    "socket_back_wall": 0.3,
+    "socket_relay_shelf": 0.8,
+    "socket_f1": 3.55,
+    "relay_socket": 1.3,
+    "relay_lid_ring": 4.5,
+    "socket_gasket_ledge": 0.8
+  },
+  "screw_stacks": {
+    "carrier": {
+      "stack_mm": 7.6,
+      "screw_mm": 8.0,
+      "delta_mm": 0.4
+    },
+    "pzem_direct": {
+      "stack_mm": 9.1,
+      "screw_mm": 8.0,
+      "delta_mm": -1.1
+    },
+    "psu_direct": {
+      "stack_mm": 9.1,
+      "screw_mm": 8.0,
+      "delta_mm": -1.1
+    },
+    "relay_shelf": {
+      "stack_mm": 7.5,
+      "screw_mm": 8.0,
+      "delta_mm": 0.5
+    },
+    "devkit_key": {
+      "stack_mm": 7.5,
+      "screw_mm": 8.0,
+      "delta_mm": 0.5
+    },
+    "lid": {
+      "stack_mm": 15.0,
+      "screw_mm": 16.0,
+      "delta_mm": 1.0
+    },
+    "socket": {
+      "stack_mm": 16.0,
+      "screw_mm": 16.0,
+      "delta_mm": 0.0
+    },
+    "pe": {
+      "stack_mm": 10.7,
+      "screw_mm": 12.0,
+      "delta_mm": 1.3
+    }
+  },
+  "placement": {
+    "carrier_holes": [
+      [
+        -101.5,
+        -31.5
+      ],
+      [
+        -101.5,
+        31.5
+      ],
+      [
+        -8.5,
+        -31.5
+      ],
+      [
+        -8.5,
+        31.5
+      ]
+    ],
+    "psu_holes": [
+      [
+        47.0,
+        -52.0
+      ],
+      [
+        60.0,
+        -13.0
+      ],
+      [
+        91.0,
+        -52.0
+      ]
+    ],
+    "pzem_bosses": [
+      [
+        8.5,
+        -32.5
+      ],
+      [
+        31.5,
+        -32.5
+      ],
+      [
+        8.5,
+        32.5
+      ],
+      [
+        31.5,
+        32.5
+      ]
+    ],
+    "button_xy": [
+      -62.0,
+      28.0
+    ]
+  },
+  "mesh": {
+    "body_bottom_minimal.stl": {
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -110.0,
+          -60.0,
+          0.0
+        ],
+        [
+          110.0,
+          60.0,
+          60.0
+        ]
+      ]
+    },
+    "body_top_minimal.stl": {
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -110.0,
+          -60.0,
+          60.0
+        ],
+        [
+          110.0,
+          60.0,
+          70.0
+        ]
+      ]
+    },
+    "relay_shelf.stl": {
+      "watertight": true,
+      "bounds_mm": [
+        [
+          50.0,
+          -49.5,
+          34.0
+        ],
+        [
+          106.0,
+          11.0,
+          50.0
+        ]
+      ]
+    },
+    "button_plunger.stl": {
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -7.0,
+          -7.0,
+          0.0
+        ],
+        [
+          7.0,
+          7.0,
+          56.9
+        ]
+      ]
+    },
+    "devkit_key.stl": {
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -98.5,
+          -31.5,
+          19.5
+        ],
+        [
+          -94.5,
+          31.5,
+          38.0
+        ]
+      ]
+    },
+    "socket_test_coupon.stl": {
+      "watertight": true,
+      "bounds_mm": [
+        [
+          -35.0,
+          -35.0,
+          0.0
+        ],
+        [
+          35.0,
+          35.0,
+          8.0
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "Digital checks only; no physical fit.",
+    "PZEM/PSU direct mount uses 2 mm insulating spacers; PSU board flex/creepage still needs review.",
+    "M3x8 engagement in PZEM/PSU pilots is ~4.4 mm; M3x10 would be better if available.",
+    "Socket can/flange, relay height, BLX-A cover swing, gland, and PZEM holes must be measured.",
+    "No thermal, IP, PE continuity, hipot, creepage, or flammability test.",
+    "Not for mains use."
+  ]
+}

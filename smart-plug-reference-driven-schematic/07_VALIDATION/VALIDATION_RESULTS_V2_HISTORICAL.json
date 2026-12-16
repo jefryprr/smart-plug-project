@@ -1,0 +1,96 @@
+{
+  "status": "DIGITAL_COMPLETE / ENGINEERING_REVIEW_REQUIRED / HARDWARE_VALIDATION_REQUIRED / SAFETY HOLD",
+  "design_revision": "REV_D / DIRECT-V2",
+  "coverage": {
+    "design_revision": "REV_D / DIRECT-V2",
+    "schematic_document": "DIRECT_WIRED",
+    "schematic_sheet": "SHEET_1",
+    "components": 46,
+    "total_pins": 225,
+    "mapped_pins": 134,
+    "mapped_pins_with_exact_wire_endpoint": 134,
+    "mapped_pin_direct_coverage_percent": 100.0,
+    "external_pins": 32,
+    "external_pins_with_exact_wire_endpoint": 32,
+    "external_direct_coverage_percent": 100.0,
+    "nets": 23,
+    "netlist_mismatches": 0,
+    "netlist_missing": 0,
+    "netlist_extra": 0,
+    "cross_net_geometric_conflicts": 0,
+    "wire_groups": 193,
+    "wire_segments": 359,
+    "power_ground_symbols": 12,
+    "drc_errors": 0,
+    "drc_warnings": 5,
+    "drc_warning_rules": [
+      "ATTRMATCHCODE",
+      "CHECKFLOATPIN x4"
+    ],
+    "schematic_documents_count": 1,
+    "schematic_sheets_count": 1,
+    "pdf_pages": 1,
+    "page_size_units": {
+      "width": 3100,
+      "height": 1750
+    },
+    "page_size_mm": {
+      "width": 787.4,
+      "height": 444.5
+    },
+    "pdf_mediabox_mm": {
+      "width": 789.69,
+      "height": 447.21
+    },
+    "reopen_pass": true,
+    "deliverable_reopen_pass": true,
+    "netlist_prereopen_postreopen_identical": true,
+    "source_pcb_sha256": {
+      "carrier_smartplug_kicad_pcb": "baeef30f1bf0ff1bb7ddfb49a8c64d37312be24931f3f63243361bbc8676befe",
+      "psu_rev_d_kicad_pcb": "b02657feeb968879c1f470fd06be188e7b6bb1a174d19f154d1c0badc5f91f4e"
+    },
+    "source_pcb_unchanged": true,
+    "firmware_unchanged": true,
+    "status": "DIGITAL_COMPLETE",
+    "engineering_review": "ENGINEERING_REVIEW_REQUIRED",
+    "safety": "HARDWARE_VALIDATION_REQUIRED / HOLD"
+  },
+  "artifacts": {
+    "pdf": {
+      "path": "smart-plug-reference-driven-schematic/01_MASTER_ENGINEERING_DRAWING/DIRECT_WIRED_V2/SMART_PLUG_DIRECT_WIRED_V2.pdf",
+      "sha256": "dbd6c27f8143f4bee77b3c2bdbd8f5018f3a3478aa9e8ae28efe0a2770b35837"
+    },
+    "svg": {
+      "path": "smart-plug-reference-driven-schematic/01_MASTER_ENGINEERING_DRAWING/DIRECT_WIRED_V2/SMART_PLUG_DIRECT_WIRED_V2.svg",
+      "sha256": "46a144d72ad3872d73b04ca196690f3f6910d261fbf9ae92c0e4bf2bc13655c9"
+    },
+    "png": {
+      "path": "smart-plug-reference-driven-schematic/01_MASTER_ENGINEERING_DRAWING/DIRECT_WIRED_V2/SMART_PLUG_DIRECT_WIRED_V2.png",
+      "sha256": "f9c18f0a7c1314abb7a18a3dc21e14113d1d5f7d08e469c026076e7c57ba3bcf"
+    },
+    "native_project": {
+      "path": "smart-plug-reference-driven-schematic/02_NATIVE_EASYEDA/SMART_PLUG_DIRECT_WIRED_V2/SMART_PLUG_DIRECT_WIRED_V2.eprj3",
+      "sha256": "47394b46a696eeeb18103ad737b8822531d6b857d8adf085f61daa2e72c02b9b"
+    },
+    "native_sheet_esch2": {
+      "path": "smart-plug-reference-driven-schematic/02_NATIVE_EASYEDA/SMART_PLUG_DIRECT_WIRED_V2/sch/DIRECT_WIRED/SHEET_1.esch2",
+      "sha256": "7568df125f7c95490dafe08cad607ee06a8f654940f49170c15a96d71be3706b"
+    }
+  },
+  "scorecard": {
+    "reference_study": "PASS (retained from prior study)",
+    "native_record_writer": "PASS",
+    "net_aware_router": "PASS",
+    "mapped_pin_direct_coverage": "PASS (134/134)",
+    "external_direct_coverage": "PASS (32/32)",
+    "netlist_equivalence": "PASS (0 mismatch)",
+    "cross_net_geometric_conflicts": "PASS (0)",
+    "functional_poc": "PASS (sandbox RA/RB/RC/JX T-junction + crossing test)",
+    "subsystem_poc": "PASS (full 46-component project integration)",
+    "native_reopen": "PASS",
+    "one_schematic_one_sheet": "PASS",
+    "one_page_vector_pdf": "PASS",
+    "visual_readability": "PASS WITH NOTES (dense U1 pin names; engineering review required)",
+    "safety": "HOLD"
+  }
+}

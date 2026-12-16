@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
 """Generate the REV_D_CORE_ONLY SELV carrier PCB with pcbnew.
 
+HISTORICAL NOTE (2026-11-28): the checked-in
+`hardware/kicad/smartplug.kicad_pcb` is the FAB_RULES_2026-11-28 source
+(0.50 mm clearance, 0.80 mm drill, 0.40/0.60 mm tracks, via 1.10/0.80).
+This generator still describes the earlier 0.15 mm / 0.4 mm-via flow; do not
+run it over the checked-in board without porting the new rules and rerouting.
+
 The carrier is deliberately low-voltage only. Mains modules (PZEM, relay,
 HLK-5M05) remain off-board. REV_D_CORE_ONLY removes the TMP102 and the external
 ADuM1201/B0505S barrier; PZEM's internal optocouplers are the galvanic

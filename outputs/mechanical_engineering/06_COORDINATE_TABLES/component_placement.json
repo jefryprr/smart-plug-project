@@ -1,0 +1,912 @@
+{
+  "design_revision": "REV_D_CORE_ONLY",
+  "mechanical_revision": "MECH_R2_2026-11-27",
+  "coordinate_system": "global mm, origin at left-bottom-front outer corner",
+  "components": [
+    {
+      "id": "ENC-BOT",
+      "ref": "ENC1",
+      "name": "Enclosure body, 220 x 120 x 60 mm",
+      "category": "Enclosure",
+      "qty": 1,
+      "size_mm": [
+        220,
+        120,
+        60
+      ],
+      "center_cad_mm": [
+        0,
+        0,
+        30
+      ],
+      "center_global_mm": [
+        110.0,
+        60.0,
+        30.0
+      ],
+      "bbox_global_mm": [
+        0.0,
+        0.0,
+        0.0,
+        220.0,
+        120.0,
+        60.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MECHANICAL",
+      "status": "DESIGN_DEFINED",
+      "source": "parameters.yaml + enclosure.py build_bottom",
+      "mounting": "4 lid inserts, 4 carrier inserts, module bosses, socket, gland, USB cover, PE stud, barrier",
+      "note": "Prototype FDM body; not a certified electrical enclosure."
+    },
+    {
+      "id": "ENC-LID",
+      "ref": "LID1",
+      "name": "Enclosure lid, 220 x 120 x 10 mm",
+      "category": "Enclosure",
+      "qty": 1,
+      "size_mm": [
+        220,
+        120,
+        10
+      ],
+      "center_cad_mm": [
+        0,
+        0,
+        65
+      ],
+      "center_global_mm": [
+        110.0,
+        60.0,
+        65.0
+      ],
+      "bbox_global_mm": [
+        0.0,
+        0.0,
+        60.0,
+        220.0,
+        120.0,
+        70.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MECHANICAL",
+      "status": "DESIGN_DEFINED",
+      "source": "parameters.yaml + enclosure.py build_top",
+      "mounting": "4 x M3x16 into M3x5 inserts",
+      "note": "Prototype FDM lid; gasket compression unverified."
+    },
+    {
+      "id": "GSK-01",
+      "ref": "GSK1",
+      "name": "Silicone gasket 218 x 118 x 1.0 mm",
+      "category": "Sealing",
+      "qty": 1,
+      "size_mm": [
+        218,
+        118,
+        1.0
+      ],
+      "center_cad_mm": [
+        0,
+        0,
+        59.5
+      ],
+      "center_global_mm": [
+        110.0,
+        60.0,
+        59.5
+      ],
+      "bbox_global_mm": [
+        1.0,
+        1.0,
+        59.0,
+        219.0,
+        119.0,
+        60.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MECHANICAL",
+      "status": "DESIGN_DEFINED",
+      "source": "parameters.yaml gasket_*",
+      "mounting": "3.2 x 0.6 mm groove on 5 mm land; target 0.4 mm compression",
+      "note": "1.0 mm silicone sheet; leak/IP unverified."
+    },
+    {
+      "id": "PCB-CAR",
+      "ref": "PCB1",
+      "name": "SELV carrier PCB 100 x 70 x 1.6 mm",
+      "category": "PCB",
+      "qty": 1,
+      "size_mm": [
+        100,
+        70,
+        1.6
+      ],
+      "center_cad_mm": [
+        -55,
+        0,
+        8.8
+      ],
+      "center_global_mm": [
+        55.0,
+        60.0,
+        8.8
+      ],
+      "bbox_global_mm": [
+        5.0,
+        25.0,
+        8.0,
+        105.0,
+        95.0,
+        9.6
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "SELV",
+      "status": "DESIGN_DEFINED",
+      "source": "parameters.yaml pcb_outline + pcb_origin",
+      "mounting": "4 x M3x8 + 1 mm spacer into M3x5 inserts",
+      "note": "Four M3 mounting holes; 1 mm printed spacer under each screw."
+    },
+    {
+      "id": "U1",
+      "ref": "U1",
+      "name": "ESP32-S3-DevKitC-1 v1.1 (62.7 x 25.4 board)",
+      "category": "Controller",
+      "qty": 1,
+      "size_mm": [
+        62.7,
+        25.4,
+        5.0
+      ],
+      "center_cad_mm": [
+        -68.33,
+        -13.57,
+        19.8
+      ],
+      "center_global_mm": [
+        41.67,
+        46.43,
+        19.8
+      ],
+      "bbox_global_mm": [
+        10.32,
+        33.73,
+        17.3,
+        73.02,
+        59.13,
+        22.3
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "SELV",
+      "status": "DATASHEET",
+      "source": "Espressif DXF v1.1 + components.py",
+      "mounting": "Plugged into carrier J1A/J1B (schematic-only revision may remove sockets)",
+      "note": "Board outline/header rows from official DXF; component height is estimated."
+    },
+    {
+      "id": "SW1",
+      "ref": "SW1",
+      "name": "Tactile switch + printed 56.9 mm plunger",
+      "category": "UI",
+      "qty": 1,
+      "size_mm": [
+        14,
+        14,
+        52.4
+      ],
+      "center_cad_mm": [
+        -62,
+        28,
+        41.3
+      ],
+      "center_global_mm": [
+        48.0,
+        88.0,
+        41.3
+      ],
+      "bbox_global_mm": [
+        41.0,
+        81.0,
+        15.1,
+        55.0,
+        95.0,
+        67.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "SELV",
+      "status": "ENGINEERING_CALCULATION",
+      "source": "parameters.yaml button_* + COMPONENT_DIMENSION_RESEARCH.md",
+      "mounting": "Printed plunger in 16/6.4 mm lid guide boss; 12 mm lid hole",
+      "note": "Actuator height estimated; measure switch."
+    },
+    {
+      "id": "KEY-01",
+      "ref": "KEY1",
+      "name": "DevKit reverse-insertion key, left wall",
+      "category": "Mechanical",
+      "qty": 1,
+      "size_mm": [
+        5,
+        63,
+        18.5
+      ],
+      "center_cad_mm": [
+        -96,
+        0,
+        28.75
+      ],
+      "center_global_mm": [
+        14.0,
+        60.0,
+        28.75
+      ],
+      "bbox_global_mm": [
+        11.5,
+        28.5,
+        19.5,
+        16.5,
+        91.5,
+        38.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MECHANICAL",
+      "status": "DESIGN_DEFINED",
+      "source": "parameters.yaml devkit_key_* + enclosure.py build_devkit_key",
+      "mounting": "2 x M3x8 into left-wall pilots",
+      "note": "Prototype printed key; strength unverified."
+    },
+    {
+      "id": "RGB-01",
+      "ref": "RGB1",
+      "name": "Onboard RGB lid light pipe",
+      "category": "UI",
+      "qty": 1,
+      "size_mm": [
+        5.8,
+        5.8,
+        46.5
+      ],
+      "center_cad_mm": [
+        -61.4,
+        -19.2,
+        44.25
+      ],
+      "center_global_mm": [
+        48.6,
+        40.8,
+        44.25
+      ],
+      "bbox_global_mm": [
+        45.7,
+        37.9,
+        21.0,
+        51.5,
+        43.7,
+        67.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MECHANICAL",
+      "status": "DESIGN_DEFINED",
+      "source": "parameters.yaml rgb_*",
+      "mounting": "6 mm lid port + 8.2 x 2 mm recess",
+      "note": "Optional clear PETG/PLA pipe; optical performance unverified."
+    },
+    {
+      "id": "PZEM",
+      "ref": "U2",
+      "name": "PZEM-004T V4 energy meter PCB",
+      "category": "Sensing",
+      "qty": 1,
+      "size_mm": [
+        31,
+        74,
+        18
+      ],
+      "center_cad_mm": [
+        20.0,
+        0,
+        19.0
+      ],
+      "center_global_mm": [
+        130.0,
+        60.0,
+        19.0
+      ],
+      "bbox_global_mm": [
+        114.5,
+        23.0,
+        10.0,
+        145.5,
+        97.0,
+        28.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MAINS",
+      "status": "ESTIMATED",
+      "source": "COMPONENT_DIMENSION_RESEARCH.md 2.3",
+      "mounting": "PZEM bracket + 4 x M3x8",
+      "note": "Body 31 x 74 x 18 mm; hole spacing ~65 x 23 mm. Measure sample."
+    },
+    {
+      "id": "PZEM-BRK",
+      "ref": "BRK2",
+      "name": "PZEM mounting bracket 37 x 80 x 2 mm",
+      "category": "Mechanical",
+      "qty": 1,
+      "size_mm": [
+        37,
+        80,
+        2
+      ],
+      "center_cad_mm": [
+        20.0,
+        0,
+        9.0
+      ],
+      "center_global_mm": [
+        130.0,
+        60.0,
+        9.0
+      ],
+      "bbox_global_mm": [
+        111.5,
+        20.0,
+        8.0,
+        148.5,
+        100.0,
+        10.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MAINS",
+      "status": "DESIGN_DEFINED",
+      "source": "source/brackets.py",
+      "mounting": "4 x M3x8 into enclosure pilots",
+      "note": "Printed bracket; hole pattern from estimated PZEM."
+    },
+    {
+      "id": "CT1",
+      "ref": "CT1",
+      "name": "100 A split/closed CT clamp",
+      "category": "Sensing",
+      "qty": 1,
+      "size_mm": [
+        30,
+        30,
+        15
+      ],
+      "center_cad_mm": [
+        20,
+        42,
+        40.0
+      ],
+      "center_global_mm": [
+        130.0,
+        102.0,
+        40.0
+      ],
+      "bbox_global_mm": [
+        115.0,
+        87.0,
+        32.5,
+        145.0,
+        117.0,
+        47.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MAINS",
+      "status": "ESTIMATED",
+      "source": "components.py + COMPONENT_DIMENSION_RESEARCH.md",
+      "mounting": "Clamps L only; cable routing to PZEM",
+      "note": "Envelope only; orientation/ratio unverified."
+    },
+    {
+      "id": "PSU-BOARD",
+      "ref": "PS1",
+      "name": "PSU board 50 x 65 mm + HLK-5M05/terminals",
+      "category": "Power",
+      "qty": 1,
+      "size_mm": [
+        50,
+        65,
+        30
+      ],
+      "center_cad_mm": [
+        69.0,
+        -22.5,
+        25.0
+      ],
+      "center_global_mm": [
+        179.0,
+        37.5,
+        25.0
+      ],
+      "bbox_global_mm": [
+        154.0,
+        5.0,
+        10.0,
+        204.0,
+        70.0,
+        40.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MAINS",
+      "status": "ESTIMATED",
+      "source": "components.py + COMPONENT_DIMENSION_RESEARCH.md 2.4/2.8",
+      "mounting": "3 x M3x8 into PSU bracket/enclosure pilots",
+      "note": "30 mm lumped envelope; HLK-5M05 38x23x18 datasheet. Component heights not individually modelled."
+    },
+    {
+      "id": "PSU-BRK",
+      "ref": "BRK1",
+      "name": "PSU mounting plate 50 x 65 x 2 mm",
+      "category": "Mechanical",
+      "qty": 1,
+      "size_mm": [
+        50,
+        65,
+        2
+      ],
+      "center_cad_mm": [
+        69.0,
+        -22.5,
+        9.0
+      ],
+      "center_global_mm": [
+        179.0,
+        37.5,
+        9.0
+      ],
+      "bbox_global_mm": [
+        154.0,
+        5.0,
+        8.0,
+        204.0,
+        70.0,
+        10.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MAINS",
+      "status": "DESIGN_DEFINED",
+      "source": "source/brackets.py",
+      "mounting": "3 x M3x8",
+      "note": "Printed plate; board holes at (3,3),(47,3),(16,42)."
+    },
+    {
+      "id": "RLY-SHELF",
+      "ref": "SHELF1",
+      "name": "Relay L-shelf 56 x 60.5 x 3 mm",
+      "category": "Mechanical",
+      "qty": 1,
+      "size_mm": [
+        56,
+        60.5,
+        3
+      ],
+      "center_cad_mm": [
+        78,
+        -19,
+        35.5
+      ],
+      "center_global_mm": [
+        188.0,
+        41.0,
+        35.5
+      ],
+      "bbox_global_mm": [
+        160.0,
+        10.75,
+        34.0,
+        216.0,
+        71.25,
+        37.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MECHANICAL",
+      "status": "DESIGN_DEFINED",
+      "source": "parameters.yaml relay_shelf_* + source/relay_shelf.py",
+      "mounting": "2 x M3x8 at x=180/200 global, z=44",
+      "note": "Front-wall L-bracket; cable-tie retention."
+    },
+    {
+      "id": "K1",
+      "ref": "K1",
+      "name": "2-channel 5 V optocoupler relay module",
+      "category": "Actuator",
+      "qty": 1,
+      "size_mm": [
+        50,
+        41,
+        18.5
+      ],
+      "center_cad_mm": [
+        79,
+        -10,
+        46.25
+      ],
+      "center_global_mm": [
+        189.0,
+        50.0,
+        46.25
+      ],
+      "bbox_global_mm": [
+        164.0,
+        29.5,
+        37.0,
+        214.0,
+        70.5,
+        55.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MAINS",
+      "status": "ESTIMATED",
+      "source": "COMPONENT_DIMENSION_RESEARCH.md 2.2",
+      "mounting": "Cable ties through 4 shelf slots; module hole pattern not used",
+      "note": "HW-383 class; body/terminal height estimated. Measure sample."
+    },
+    {
+      "id": "PE1",
+      "ref": "PE1",
+      "name": "PE stud / M4 bonding point",
+      "category": "Safety",
+      "qty": 1,
+      "size_mm": [
+        12,
+        12,
+        6
+      ],
+      "center_cad_mm": [
+        45,
+        50,
+        5.5
+      ],
+      "center_global_mm": [
+        155.0,
+        110.0,
+        5.5
+      ],
+      "bbox_global_mm": [
+        149.0,
+        104.0,
+        2.5,
+        161.0,
+        116.0,
+        8.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MAINS",
+      "status": "DESIGN_DEFINED",
+      "source": "parameters.yaml pe_stud_*",
+      "mounting": "M4x12 + ring terminal + star washer + M4 nut; silicone washer seal",
+      "note": "Through-floor metal path; PE continuity/fault current unverified."
+    },
+    {
+      "id": "X1",
+      "ref": "X1",
+      "name": "DV DSMS-2P-16A Schuko surface socket",
+      "category": "Connector",
+      "qty": 1,
+      "size_mm": [
+        42.5,
+        45.4,
+        45.4
+      ],
+      "center_cad_mm": [
+        86.25,
+        34.5,
+        35.0
+      ],
+      "center_global_mm": [
+        196.25,
+        94.5,
+        35.0
+      ],
+      "bbox_global_mm": [
+        175.0,
+        71.8,
+        12.3,
+        217.5,
+        117.2,
+        57.7
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MAINS",
+      "status": "ESTIMATED",
+      "source": "COMPONENT_DIMENSION_RESEARCH.md 2.1 + user-confirmed flange/fixing",
+      "mounting": "46.0 mm round cutout; 50x50 flange; 4 x M4x16 at 38x38",
+      "note": "Round can 45.4 dia x 45 deep; depth/flange thickness estimated. Measure sample."
+    },
+    {
+      "id": "G1",
+      "ref": "G1",
+      "name": "M16 cable gland, 5-10 mm cable",
+      "category": "Connector",
+      "qty": 1,
+      "size_mm": [
+        22,
+        22,
+        12
+      ],
+      "center_cad_mm": [
+        20,
+        56,
+        18.0
+      ],
+      "center_global_mm": [
+        130.0,
+        116.0,
+        18.0
+      ],
+      "bbox_global_mm": [
+        119.0,
+        105.0,
+        12.0,
+        141.0,
+        127.0,
+        24.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MAINS",
+      "status": "DATASHEET",
+      "source": "parameters.yaml cable_gland_* + KSS AG-16 cart",
+      "mounting": "Back wall, x=130 global, z=18; strain relief required",
+      "note": "Thread 16.3 mm; boss 22 x 4 mm; cable range 5-10 mm."
+    },
+    {
+      "id": "BAR-01",
+      "ref": "BAR1",
+      "name": "Internal mechanical barrier 2 x 100 x 50 mm",
+      "category": "Safety",
+      "qty": 1,
+      "size_mm": [
+        2,
+        100,
+        50
+      ],
+      "center_cad_mm": [
+        -4,
+        0,
+        27.5
+      ],
+      "center_global_mm": [
+        106.0,
+        60.0,
+        27.5
+      ],
+      "bbox_global_mm": [
+        105.0,
+        10.0,
+        2.5,
+        107.0,
+        110.0,
+        52.5
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MECHANICAL",
+      "status": "DESIGN_DEFINED",
+      "source": "parameters.yaml barrier_* + enclosure.py",
+      "mounting": "2 x 10 mm grommet holes at y=40/75 global, z=20",
+      "note": "Mechanical only; NOT a creepage/clearance calculation."
+    },
+    {
+      "id": "USB-COVER",
+      "ref": "USBC1",
+      "name": "USB service cover 40 x 26 x 3 mm + lip",
+      "category": "Mechanical",
+      "qty": 1,
+      "size_mm": [
+        40,
+        8,
+        26
+      ],
+      "center_cad_mm": [
+        -42,
+        -60,
+        30
+      ],
+      "center_global_mm": [
+        68.0,
+        0.0,
+        30.0
+      ],
+      "bbox_global_mm": [
+        48.0,
+        -4.0,
+        17.0,
+        88.0,
+        4.0,
+        43.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MECHANICAL",
+      "status": "DESIGN_DEFINED",
+      "source": "parameters.yaml usb_cover_* + enclosure.py build_usb_cover",
+      "mounting": "2 x M3x8 into M3x5 inserts at x=52/84 global",
+      "note": "Front wall; mains OFF only. Sealing unverified."
+    },
+    {
+      "id": "SPACER-M3",
+      "ref": "SP1-SP4",
+      "name": "Printed M3 x 1.0 mm carrier spacer",
+      "category": "Mechanical",
+      "qty": 4,
+      "size_mm": [
+        7,
+        7,
+        1.0
+      ],
+      "center_cad_mm": [
+        -101.5,
+        -31.5,
+        7.5
+      ],
+      "center_global_mm": [
+        8.5,
+        28.5,
+        7.5
+      ],
+      "bbox_global_mm": [
+        5.0,
+        25.0,
+        7.0,
+        12.0,
+        32.0,
+        8.0
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "domain": "MECHANICAL",
+      "status": "DESIGN_DEFINED",
+      "source": "parameters.yaml carrier_spacer_* + enclosure.py",
+      "mounting": "Between insert top and PCB",
+      "note": "Four spacers under carrier screws. Coordinates are for SP1; SP2-SP4 follow carrier holes."
+    }
+  ],
+  "deferred": [
+    {
+      "id": "DS1",
+      "name": "OLED 0.96 inch SSD1306 I2C",
+      "status": "DEFERRED",
+      "source": "bom/BOM_MASTER.csv E-021",
+      "reason": "Deferred to FULL UI; not fitted in REV_D_CORE_ONLY. No OLED window or bracket is defined in MECH_R2."
+    },
+    {
+      "id": "U5",
+      "name": "DS3231MZ+ RTC",
+      "status": "DEFERRED",
+      "source": "bom/BOM_MASTER.csv E-005",
+      "reason": "Deferred to FULL UI; no placement in REV_D."
+    },
+    {
+      "id": "LED1",
+      "name": "External WS2812B panel LED",
+      "status": "DEFERRED",
+      "source": "bom/BOM_MASTER.csv E-022",
+      "reason": "External panel LED deferred; onboard DevKit RGB is used with a lid light pipe."
+    },
+    {
+      "id": "HLW8012",
+      "name": "HLW8012 energy metering module",
+      "status": "NOT_IN_CURRENT_BOM",
+      "source": "generic prompt checklist",
+      "reason": "Current REV_D uses PZEM-004T V4, not HLW8012. No HLW8012 placement exists."
+    },
+    {
+      "id": "PS2",
+      "name": "HLK-10M05 isolated AC-DC",
+      "status": "NOT_IN_CURRENT_BOM",
+      "source": "generic prompt checklist",
+      "reason": "Current REV_D uses HLK-5M05 (5 V/1 A), not HLK-10M05."
+    },
+    {
+      "id": "U7",
+      "name": "ISO7742 digital isolator",
+      "status": "NOT_IN_CURRENT_BOM",
+      "source": "generic prompt checklist",
+      "reason": "No ISO7742 in the current REV_D BOM; isolation architecture is not represented by this part."
+    },
+    {
+      "id": "NTC1",
+      "name": "Internal NTC temperature sensor",
+      "status": "NOT_IN_CURRENT_BOM",
+      "source": "generic prompt checklist",
+      "reason": "Current BOM uses DS18B20 off-board 1-Wire probe; no internal NTC placement."
+    },
+    {
+      "id": "DS18B20",
+      "name": "DS18B20 temperature probe",
+      "status": "OFF_BOARD",
+      "source": "bom/BOM_MASTER.csv E-060",
+      "reason": "Off-board cable/probe; no fixed enclosure coordinate. Cable route must avoid mains."
+    },
+    {
+      "id": "J4/J5/J7",
+      "name": "OLED/RTC/RGB connectors",
+      "status": "DEFERRED",
+      "source": "bom/BOM_MASTER.csv E-027/E-028/E-048",
+      "reason": "Associated with deferred FULL UI."
+    }
+  ]
+}

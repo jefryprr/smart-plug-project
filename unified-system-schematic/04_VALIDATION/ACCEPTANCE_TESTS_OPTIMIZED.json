@@ -1,0 +1,189 @@
+{
+  "summary": {
+    "pass": 26,
+    "fail": 0,
+    "hold": 4
+  },
+  "results": [
+    {
+      "id": "TEST-001",
+      "name": "PDF page count",
+      "status": "PASS",
+      "detail": "1 page"
+    },
+    {
+      "id": "TEST-002",
+      "name": "EasyEDA schematic sheet count",
+      "status": "PASS",
+      "detail": "1 sheet"
+    },
+    {
+      "id": "TEST-003",
+      "name": "EasyEDA schematic document count",
+      "status": "PASS",
+      "detail": "1 document"
+    },
+    {
+      "id": "TEST-004",
+      "name": "Component coverage",
+      "status": "PASS",
+      "detail": "46/46"
+    },
+    {
+      "id": "TEST-005",
+      "name": "Pin coverage",
+      "status": "PASS",
+      "detail": "225 pins, 134 mapped"
+    },
+    {
+      "id": "TEST-006",
+      "name": "Internal connectivity",
+      "status": "PASS",
+      "detail": "0 mismatch"
+    },
+    {
+      "id": "TEST-007",
+      "name": "External wiring coverage",
+      "status": "HOLD",
+      "detail": "16 cables documented; PZEM/relay/TypeF/CT holds"
+    },
+    {
+      "id": "TEST-008",
+      "name": "Component identity",
+      "status": "PASS",
+      "detail": "original refs retained"
+    },
+    {
+      "id": "TEST-009",
+      "name": "Duplicate components",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "id": "TEST-010",
+      "name": "Missing verified connections",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "id": "TEST-011",
+      "name": "Unexpected connections",
+      "status": "PASS",
+      "detail": "23 nets exact"
+    },
+    {
+      "id": "TEST-012",
+      "name": "Domain merge",
+      "status": "PASS",
+      "detail": "no mains/SELV/PE merge"
+    },
+    {
+      "id": "TEST-013",
+      "name": "Native electrical objects",
+      "status": "PASS",
+      "detail": "134 labels + 7 direct links"
+    },
+    {
+      "id": "TEST-014",
+      "name": "Project reopen",
+      "status": "PASS",
+      "detail": "1 doc / 1 sheet / 46 components"
+    },
+    {
+      "id": "TEST-015",
+      "name": "Netlist after reopen",
+      "status": "PASS",
+      "detail": "0 diff"
+    },
+    {
+      "id": "TEST-016",
+      "name": "PDF drawing coverage",
+      "status": "PASS",
+      "detail": "46/46 refs"
+    },
+    {
+      "id": "TEST-017",
+      "name": "Visual readability",
+      "status": "HOLD",
+      "detail": "4.42 pt = 1.56 mm; print not verified"
+    },
+    {
+      "id": "TEST-018",
+      "name": "Drawing clipping",
+      "status": "PASS",
+      "detail": "text inside page"
+    },
+    {
+      "id": "TEST-019",
+      "name": "SVG integrity",
+      "status": "PASS",
+      "detail": "valid XML"
+    },
+    {
+      "id": "TEST-020",
+      "name": "PNG integrity",
+      "status": "PASS",
+      "detail": "14055 x 5732"
+    },
+    {
+      "id": "TEST-021",
+      "name": "Source integrity",
+      "status": "PASS",
+      "detail": "PCB hashes unchanged"
+    },
+    {
+      "id": "TEST-022",
+      "name": "Safety transparency",
+      "status": "PASS",
+      "detail": "9 HOLDs on sheet + register"
+    },
+    {
+      "id": "TEST-023",
+      "name": "PDF/EasyEDA equivalence",
+      "status": "PASS",
+      "detail": "same netlist, direct export"
+    },
+    {
+      "id": "TEST-024",
+      "name": "No visual collage",
+      "status": "PASS",
+      "detail": "one native sheet, no imported background"
+    },
+    {
+      "id": "TEST-025",
+      "name": "Canvas area reduction",
+      "status": "PASS",
+      "detail": "42.5%"
+    },
+    {
+      "id": "TEST-026",
+      "name": "Component density increase",
+      "status": "PASS",
+      "detail": "73.9%"
+    },
+    {
+      "id": "TEST-027",
+      "name": "Stub wire reduction",
+      "status": "PASS",
+      "detail": "31.2%"
+    },
+    {
+      "id": "TEST-028",
+      "name": "Direct links preserved",
+      "status": "PASS",
+      "detail": "7"
+    },
+    {
+      "id": "TEST-029",
+      "name": "Typography target 2.5 mm",
+      "status": "HOLD",
+      "detail": "1.56 mm measured"
+    },
+    {
+      "id": "TEST-030",
+      "name": "Utilization 75-90%",
+      "status": "HOLD",
+      "detail": "ref bbox 52.0%"
+    }
+  ]
+}

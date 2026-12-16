@@ -1,0 +1,9 @@
+board,net,code,pad_count
+PSU,,0,0
+PSU,+5V,1,0
+PSU,+5V_PRE,7,0
+PSU,GND,2,0
+PSU,L_FUSED,5,0
+PSU,L_IN,6,0
+PSU,L_LOAD,4,0
+PSU,N_MAINS,3,0

@@ -1,0 +1,772 @@
+lompat ke konten utama
+Seller Centre
+Download
+Ikuti kami di
+9+
+Notifikasi
+Bantuan
+Bahasa Indonesia
+jefrypr_
+Microsoft Visio 2024
+Colokan Listrik 16 Ampere
+Resistor 20k 0805
+Tactile Switch 6x6
+74hct125d
+Resistor 10k 0805
+Terminal Kabel Jst
+Baut M3x16 Stainless
+Kabel 24 AWG
+Sop14 To Dip
+Dymo Motex Cidy Tape
+Ao3400a
+Thermofuse Magic Com
+Holder Fuse 12mm
+Shopping Cart number of items in cart 54
+54
+Shopee
+Komputer & Aksesoris
+Komponen Desktop & Laptop
+Komponen Desktop & Laptop Lainnya
+ESP32-S3-DevKit C ESP32 S3 N16R8 Development Board WiFi + Bluetooth
+Share:
+Favorit (331)
+ESP32-S3-DevKit C ESP32 S3 N16R8 Development Board WiFi + Bluetooth
+4.9
+314
+Penilaian
+1RB+ Terjual
+Laporkan
+Rp110.000 - Rp113.000
+Pengiriman
+29 Nov
+Dapatkan Voucher s/d Rp10.000 jika pesanan terlambat.
+Jaminan Shopee
+Bebas Pengembalian
+Port Antena
+Dengan Port Antena
+Tanpa Port Antena
+Kaki Pin
+Disolder
+Belum Disolder
+Kuantitas
+TERSEDIA
+Masukkan Keranjang
+Beli Sekarang
+Gery Super Shop
+Aktif 1 Jam Lalu
+Chat Sekarang
+Kunjungi Toko
+Penilaian
+4,2RB
+Persentase Chat Dibalas
+94%
+Bergabung
+18 bulan lalu
+Produk
+94
+Waktu Chat Dibalas
+hitungan jam
+Pengikut
+412
+Spesifikasi Produk
+Kategori
+Shopee
+Komputer & Aksesoris
+Komponen Desktop & Laptop
+Komponen Desktop & Laptop Lainnya
+Stok
+TERSEDIA
+Merek
+-
+Masa Garansi
+Tidak Garansi
+Jenis Garansi
+Tidak Garansi
+Produk Custom
+Tidak
+Asal Produk
+-
+Dikirim Dari
+KOTA JAKARTA TIMUR
+Deskripsi Produk
+
+Technical Specifications:
+
+Module: ESP32-S3-WROOM-1-N16R8
+
+Flash Memory: 16MB
+
+PSRAM: 8MB
+
+USB to Serial Chip: CH343P
+
+Integrated LED: WS2812 RGB LED
+
+Bluetooth 5.0 Low Energy (BLE)
+
+High-Performance Wi-Fi
+
+
+
+
+Key Features:
+
+Integrated ESP32-S3-WROOM-1-N16R8 Module: Experience reliable performance with 16MB Flash and 8MB PSRAM.
+
+Dual USB Type-C Ports: Includes one for USB-to-serial communication (powered by CH343P) and another for USB-OTG, offering flexible connectivity options.
+
+Ready-to-Use: Pins are pre-soldered, saving you time and effort on setup.
+
+User-Friendly Controls: Equipped with dedicated RST (Reset) and BOOT buttons for easy programming and debugging.
+
+Visual Indicators: Features a vibrant integrated RGB LED Module (WS2812) for visual feedback, plus PWR, TX, and RX LED lights for status monitoring.
+
+ESP32-S3 N16R8 WiFi Bluetooth 5.0 Dev Board (Soldered Pins)
+
+Penilaian Produk
+4.9 dari 5
+Semua5 Bintang (302)4 Bintang (10)3 Bintang (1)2 Bintang (0)1 Bintang (1)Dengan Komentar (67)Dengan Media (49)
+t*****6
+2026-09-02 19:17 | Variasi: Dengan Port Antena,Belum Disolder
+Fungsi: berfungsi
+Konektivitas: bisa otg dan hid
+Cocok buat proyek diy, langsung terdeteksi di arduino. Upload juga gk pernah error bisa cek serial dan upload sekaligus. Ada antena luar jadi cocok untuk diy wifi dan bluetooth
+5
+arip_jamaludin
+2026-07-27 10:09 | Variasi: Tanpa Port Antena,Belum Disolder
+Sepadan dengan Harga: sepadan
+Fitur Terbaik: USB OTG dan RGB LED
+Mantap ESP32 S3 untuk project IOT.
+1
+r*****u
+2026-09-05 15:38 | Variasi: Dengan Port Antena,Belum Disolder
+Fungsi: berfungsi sesuai harapan
+Board esp32 s3 n16r8 berfungsi dengan baik, pelayanan penjual juga baik. Mudah-mudahan awet untuk proyekan yang butuh memori besar.
+Terimakasih atas kerjasamanya dan tingkatkan terus pelayanan yang baik terhadap konsumen.
+0:16
+1
+8arjunkhan8
+2026-10-19 19:22 | Variasi: Dengan Port Antena,Disolder
+kemampuan diprogram: no problem
+memori: bgs cuma di arduino ide, agak susah cari yg cocok
+port USB OTG: blm coba tpi kyk nya aman aja
+Family Esp32 paling big bro and gahar ram, cocok buat projek yg butuh ai dan penyimpanan besar
+0:11
+1
+jakabudisantosa
+2026-07-20 15:56 | Variasi: Tanpa Port Antena,Disolder
+Fitur Terbaik: harga bagus bisa diprogram sesuai dengan fungsinya mantap pengiriman cepat
+0:04
+1
+a*****s
+2026-06-17 00:55 | Variasi: Dengan Port Antena,Belum Disolder
+Fitur Terbaik: memori banyak proses datanya bagus
+Sepadan dengan Harga: persebaran dengan harga yang kita bayar kualitas juga kita dapat
+Sudah disetel walau on untuk sekedar ke LED dan RGB saja tapi itu bagus ini
+0:05
+1
+1
+2
+3
+4
+5
+...
+PRODUK LAIN DARI TOKO INI
+Lihat Semua 
+Kabel data USB Type-C untuk Arduinoo ESP8266 ESP32 Nodemcu Wemos USB C
+Rp
+8.822
+4.9
+737 terjual
+Spicer M3 Kaki PCB 0.5cm 1cm 1.5cm 2cm 2.5cm 3cm murah ecer Spacer Gold M3 + mur dan baut
+Rp
+450
+5.0
+157 terjual
+MERAH - Saklar Sentuh Touch Sensor Capacitive TTP223 Switch Arduino
+Rp
+2.212
+5.0
+496 terjual
+PCB Lubang Double Layer Trough Hole 8x12 cm FR4 High Quality 8x12 5x7
+Rp
+7.397
+5.0
+270 terjual
+Passive Buzzer 3-12V 16 Ohm BAGUS 12X8.5 mm Pasive Buzer Pasif Buser
+Rp
+999
+4.9
+2RB+ terjual
+Tactile Button Switch dengan Tutup / Cap 4p Tombol untuk Arduino
+Rp
+1.063
+5.0
+2RB+ terjual
+ESP32-S3 Super Mini Development Board Dual Core WiFi BLE 5.0 AI IoT
+Rp
+92.000
+5.0
+357 terjual
+Antena IPEX 2.4G WiFi Bluetooth Wireless External to SMA Female
+Rp
+14.900
+4.9
+284 terjual
+Layar OLED 0.96 Inch I2C Kuning Biru Putih - Tampilan Jernih, Konsumsi Daya Rendah, Kompatibel dengan Arduino
+Rp
+31.117
+5.0
+808 terjual
+Push Button Switch 12mm Push On Push Off DS427 Red Green Blue Yellow White Black
+Rp
+2.121
+5.0
+3 terjual
+ESP32-C3 Super Mini Development Board Wifi Bluetooth BLE 5.0 RISC-V 32-bit ESP32
+Rp
+41.923
+5.0
+894 terjual
+MODUL SI5351 SI5351A SIGNAL CLOCK GENERATOR OSCILLATOR DDS 8KHZ-160MHZ
+Rp
+33.000
+4.7
+40 terjual
+Modul Joystik 5 Arah 5-Way 5 Channel Joystick Tactile Switch Module Converter for Arduino
+Rp
+16.897
+5.0
+31 terjual
+DFPLAYER DF PLAYER MINI MP3 PLAYER MODULE FOR ARDUINO MP3-TF-16P
+Rp
+18.800
+5.0
+263 terjual
+TFT LCD 1.3" IPS ST7789 / ST7786 240x240 pixel Full Color Arduino 3.3V
+Rp
+59.900
+5.0
+226 terjual
+Male Header 40 PIN Single Row 2.54mm PITCH 11mm PIN Lurus
+Rp
+980
+5.0
+446 terjual
+LAMPU LED DIODA 5MM DIODE 5 MM WARNA MERAH KUNING HIJAU BIRU PUTIH
+Rp
+399
+4.9
+2RB+ terjual
+ESP32 DEVKITC V4 WROOM-32U 32D 38Pin CP2102
+Rp
+79.900
+4.8
+679 terjual
+Micro SD Card Module Reader Writer Arduino Modul Pembaca MicroSD
+Rp
+6.137
+4.9
+87 terjual
+Japan Chip Ultra Small Lithium Battery Charging 1A 4.2V With Protection Module Type C Black
+Rp
+8.900
+5.0
+113 terjual
+DHT22 Modul Sensor Suhu & Kelembapan + Kabel
+Rp
+19.663
+4.8
+107 terjual
+ESP32 Cam ESP32-cam OV3660 wifi bluetooth module development board 5V
+Rp
+175.299
+4.8
+213 terjual
+SPEAKER LCD TV 3070 WITH CABLE 3W 8R 3 WATT 8 OHM
+Rp
+25.900
+5.0
+88 terjual
+ESP32 S3 N16R8 CAM Development Board with OV3660 / OV5640 Camera
+Rp
+184.560
+4.9
+157 terjual
+KAMU MUNGKIN JUGA SUKA
+ESP32 S3 DevKitC N16R8 Development Board WiFi Bluetooth PSRAM ESP32S3
+Rp
+140.000
+4.9
+916 terjual
+KOTA SEMARANG
+Produk Serupa
+ESP32 S3 DevKitC-1 N8R2 N16R8 WiFi + Bluetooth Development Board with Expansion Board
+Rp
+84.000
+4.9
+1RB+ terjual
+KOTA SURABAYA
+Produk Serupa
+-1%
+ESP32 - S3 N16R8 – Modul IoT Dual Core, Support WiFi + Bluetooth, AI & USB-C
+Rp
+214.800
+5.0
+125 terjual
+KAB. KUDUS
+Produk Serupa
+ESP32 S3 DevKitC-1 N16R8 WiFi + Bluetooth Dev Board Espressif Original Chip
+Rp
+199.500
+5.0
+160 terjual
+KOTA SURABAYA
+Produk Serupa
+ESP32 Esp-32 Devkitc V4 Wroom-32U 38 Pin WiFi Bluetooth With Cable – Papan kontrol elektronik (otak proyek)
+Rp
+104.500
+4.9
+5RB+ terjual
+KOTA BANDUNG
+Produk Serupa
+KYWARE Arduino Nano Compatible Board V3 ATMEGA328PB CH340 Atmega 328 PB Solder Unsolder Mini Micro USB Type C FT232
+Rp
+8.950
+5.0
+334 terjual
+KAB. BOGOR
+Produk Serupa
+-36%
+ESP32 ESP-32 Wifi Bluetooth IOT ESP-32S Development Board 38 Pin CP2102 / ESP32 Wifi Bluetooth Micro USB Development Kit CP 2102
+Rp
+76.700
+4.9
+654 terjual
+KOTA TANGERANG
+Produk Serupa
+ESP32 Esp-32 Devkitc V4 Wroom-32U 38 Pin WiFi Bluetooth With Cable – Papan kontrol elektronik (otak proyek)
+Garansi Harga Terbaik
+Rp
+93.930
+4.9
+665 terjual
+KOTA BANDUNG
+Produk Serupa
+-36%
+ESP32 ESP-32 Wifi Bluetooth IOT ESP-32S Development Board 38 Pin CP2102 / ESP32 Wifi Bluetooth TYPE C Development Kit CP 2102
+Garansi Harga Terbaik
+Rp
+76.700
+4.9
+2RB+ terjual
+KOTA TANGERANG
+Produk Serupa
+MKS DLC32 V2.1 CNC Controller Board GRBL ESP32 Laser Engraver 3 Axis Makerbase
+Rp
+390.000
+5.0
+42 terjual
+KAB. TEMANGGUNG
+Produk Serupa
+KYWARE STM32F103C8T6 Arm STM32 Blue Pill Development Board Module STM 32
+Rp
+21.900
+4.9
+932 terjual
+KAB. BOGOR
+Produk Serupa
+ESP32-S3 N16R8 ESP32-S3-DevKitC-1 type-C ESP32-S3-WROOM PSRAM
+Rp
+172.000
+4.9
+205 terjual
+KOTA SURABAYA
+Produk Serupa
+ESP32-C6 Development Board with 1.47" LCD 172×320 – WiFi 6 Bluetooth, RGB Light, SD Slot, Compatible with Arduino & IoT Projects
+Rp
+321.500
+5.0
+22 terjual
+KOTA BANDUNG
+Produk Serupa
+ESP32 C3 OLED Development Board with Wifi Bluetooth 0.42 Inch OLED Display
+Rp
+71.500
+5.0
+154 terjual
+KAB. SLEMAN
+Produk Serupa
+Raspberry Pi Pico RP2040 USB-C Dual-Core 133MHz
+Rp
+43.500
+4.9
+1RB+ terjual
+KOTA JAKARTA TIMUR
+Produk Serupa
+ESP32 ESP-32 DOIT WIFI BLUETOOTH IOT DEVELOPMENT BOARD WITH EXPANSION I O BASE PLATE EXTENSION
+Rp
+125.000
+4.9
+4RB+ terjual
+KOTA BANDUNG
+Produk Serupa
+Semir Ban Dan Pengkilap Body Mobil Isi 250
+Garansi Harga Terbaik
+Rp
+5.000
+4.8
+10RB+ terjual
+KOTA BANDUNG
+Produk Serupa
+-89%
+(A14) KELAS TEKNISI SMARTPHONE: Panduan Lengkap Jadi Ahli Servis HP dari Nol
+Garansi Harga Terbaik
+Rp
+1.998
+4.8
+10RB+ terjual
+KOTA TANGERANG
+Produk Serupa
+-1%
+ESP32-S3 N16R8 Chip ESP32 S3 16 Mb AIoT Flash 8Mb with without IPEX Dual Core Module
+Produk Baru
+Rp
+80.550
+5.0
+5 terjual
+KOTA SURABAYA
+Produk Serupa
+-45%
+5 Pasang Konektor XT60 Batere Lipo Male Female
+Garansi Harga Terbaik
+Rp
+3.880
+4.9
+3RB+ terjual
+KOTA CIMAHI
+Produk Serupa
+-38%
+Kabel Ties 2.5x100mm isi 100pcs Nylon Cable Tie 10cm Insulock Tis 10 cm 2.5 x 100 mm Insulok pcs
+Garansi Harga Terbaik
+Rp
+1.999
+4.8
+10RB+ terjual
+KOTA TANGERANG SELATAN
+Produk Serupa
+Module Micro SD card mini TF card reader SPI interfaces
+Rp
+10.989
+5.0
+95 terjual
+KOTA BANDUNG
+Produk Serupa
+-19%
+Modul ESP32 Devkit V1 Bluetooth Wifi 30 Pin CP2102 Micro Usb
+Rp
+76.900
+5.0
+5 terjual
+KOTA BEKASI
+Produk Serupa
+-62%
+Tenda Kucing Ukuran Besar Dengan Bantal Empuk, Mudah Dibersihkan
+Garansi Harga Terbaik
+Rp
+30.645
+4.9
+2RB+ terjual
+KAB. BANDUNG
+Produk Serupa
+-30%
+ESP32 ESP-32 Wifi Bluetooth IOT ESP-32S Development Board 30 Pin CP2102 / ESP32 Wifi Bluetooth Micro USB Development Kit CP 2102
+Garansi Harga Terbaik
+Rp
+70.498
+4.9
+2RB+ terjual
+KOTA TANGERANG
+Produk Serupa
+-2%
+Kabel Tis 10cm 15cm 20cm 25cm 30cm Tebal / Cable Ties Isi 100 Pcs
+Garansi Harga Terbaik
+Pilih Lokal
+Rp
+4.590
+4.9
+10RB+ terjual
+KAB. BANDUNG BARAT
+Produk Serupa
+Arduino Nano V3.0 USB Type C ATMEGA328P or ATMEGA328PB Development Board Core Board CH340 FT232
+Rp
+48.000
+4.9
+706 terjual
+KAB. TANGERANG
+Produk Serupa
+-48%
+TENDA KUCING PORTABLE RUMAH KUCING KARAKTER LUCU DENGAN ALAS KASUR EMPUK
+Garansi Harga Terbaik
+Rp
+30.686
+4.8
+1RB+ terjual
+KAB. BANDUNG
+Produk Serupa
+-30%
+Expansion Shield Board ESP32 30P Prototype Board Base Plate Extension
+Rp
+18.900
+5.0
+13 terjual
+KOTA BEKASI
+Produk Serupa
+-2%
+Headset Kabel Murah Full Bass Obral
+Garansi Harga Terbaik
+Rp
+4.920
+4.5
+10RB+ terjual
+KOTA JAKARTA TIMUR
+Produk Serupa
+-6%
+ESP 32 Board dev IoT 30 Pin ESP 32 Wifi Bluetooth
+Rp
+78.200
+5.0
+48 terjual
+KOTA BEKASI
+Produk Serupa
+-54%
+TENDA KUCING BESAR MOTIF & POLOS FREE BANTAL JUMBO TEMPAT TIDUR KUCING
+Garansi Harga Terbaik
+Rp
+34.458
+4.8
+2RB+ terjual
+KAB. BANDUNG
+Produk Serupa
+ESP32 ESP-32 DOIT WIFI BLUETOOTH IOT ESP-32S DEVELOPMENT BOARD 38 PIN
+Rp
+76.500
+4.9
+90 terjual
+KOTA BANDUNG
+Produk Serupa
+BELI 1 GRATIS 1 PARFUM 35 ml BUBBLE GUM TERLARIS PARFUM TAHAN LAMA 24JAM Wangi Perfume Pria WANITA Wangi - BUBBLEGUM
+Rp
+12.750
+4.6
+10RB+ terjual
+KAB. BANDUNG
+Produk Serupa
+-3%
+Kampas Rem Cakram Dispad Vario Scoopy Beat Merk MAX HOT53
+Garansi Harga Terbaik
+Rp
+6.500
+4.8
+10RB+ terjual
+KOTA SEMARANG
+Produk Serupa
+ESP32 ESP-32 DOIT WIFI BLUETOOTH IOT DEVELOPMENT BOARD WITH EXPANSION I O BASE PLATE EXTENSION
+Rp
+98.000
+4.9
+183 terjual
+KOTA BANDUNG
+Produk Serupa
+-68%
+ESP32 ESP-32 ESP32S Expansion Module Extension Shield Board Adapter 30 Pin / Base Board ESP32 Expansion Board / Board Extension
+Garansi Harga Terbaik
+Rp
+19.295
+4.9
+1RB+ terjual
+KOTA TANGERANG
+Produk Serupa
+-5%
+Parfum Dunhill Blue 60ml
+Garansi Harga Terbaik
+Rp
+10.900
+4.5
+10RB+ terjual
+KOTA SURABAYA
+Produk Serupa
+-48%
+TENDA KUCING // RUMAH HEWAN // Tenda kucing Set Tempat Tidur Ukuran Besar 45 cm // Rumah Tenda
+Garansi Harga Terbaik
+Rp
+14.803
+4.7
+4RB+ terjual
+Produk Serupa
+-21%
+Breadboard Besar Solderless MB-102 MB102 830 Titik
+Garansi Harga Terbaik
+Rp
+15.000
+4.9
+823 terjual
+KOTA SEMARANG
+Produk Serupa
+-1%
+JBL Headset Handsfree PM02 Baru Suara Jernih Bass Kuat Mikrofon Sensitif
+Garansi Harga Terbaik
+Rp
+11.921
+4.7
+10RB+ terjual
+KOTA TANGERANG SELATAN
+Produk Serupa
+ESP32 C3 ESP32-C3 SuperMini WiFi 2.4GHz Bluetooth 5.0 USB Type C Development Board Modul
+Rp
+47.000
+4.9
+690 terjual
+KAB. TANGERANG
+Produk Serupa
+SHT31-D Temperature AND Humidity Breakout Weather I2C Protocol Sensor
+Rp
+52.490
+5.0
+386 terjual
+KOTA BANDUNG
+Produk Serupa
+-42%
+Celana Pendek Olahraga Unisex Bahan Lotto Sport
+Garansi Harga Terbaik
+Rp
+13.050
+4.6
+872 terjual
+KAB. JEPARA
+Produk Serupa
+-1%
+Development Board ESP32-S3 SuperMini Expansion Board Super Mini ESP32 S3 Module
+Produk Baru
+Rp
+88.150
+5.0
+18 terjual
+KOTA SURABAYA
+Produk Serupa
+Modul Sensor Suhu dan Kelembapan DHT22 AM2302 Digital 3 Pin dengan Kabel Jumper
+Rp
+24.000
+5.0
+106 terjual
+KAB. TANGERANG
+Produk Serupa
+ESP32 NodeMCU ESP-32 ESP32S 32S Wifi Module Devkit Dev 38 Pin
+Rp
+93.000
+4.8
+80 terjual
+KOTA SEMARANG
+Produk Serupa
+-56%
+CorelDR4W X5/X7/2022/2023/2024/2025 Full Version
+Rp
+10.998
+4.9
+51 terjual
+KOTA JAKARTA TIMUR
+Produk Serupa
+Lihat Lainnya
+Rekomendasi Produk Terkait
+1.Speaker Spiker Asus A409 X409 A409U X409U A415 A416 X415 X416 M415 F415 A409FJ A409UF M409U M409 M409DA 4 pin
+Rp165.000
+2.Timer DH48S-S Relay Twin Counter Digital Precision Delay Time PD37
+Rp74.868
+3.VL53L0X V2 LASER RANGING MODULE TOF TIME OF FLIGHT AIRCRAFT SENSOR JARAK LASER
+Rp36.100
+4.Speaker Asus TUF Gaming FX86 FX86S FX86F FX86SM FX63 FX63VD FX80GM FX503 FX503VD FX504G FX504 FX505 FX505G
+Rp140.000
+5.Lcd Led Dell Chromebook Dell 3100 11.6 Inchi 40 pin Touchscreen
+Rp825.000
+6.Soket USB paket port laptop Asus A4564
+Rp17.899
+7.Modul LED Lampu Lalu Lintas Traffic Light 5V 8mm RYG – Kompatibel Arduino
+Rp15.500
+8.POWER SUPPLY 5V 40A / 5V 60A SLIM RUNNING TEXT SWITCHING ADAPTOR SMPS PSU 40A 5V / 60A 5V/ 80A+kipas TRAVO HIGH QUALITY
+Rp212.760
+9.komik bleach 46,48,56,61,65,66 langkah segel preloved
+Rp36.000
+10.PIN HEADER MALE STRIP SINGLE ROW 1X40 2.54MM YELLOW KUNING
+Rp1.000
+11.Corner Clamp Klem Sudut Siku Penjepit 90 Derajat untuk Frame Kayu/Kaca
+Rp18.650
+12.NYK HC6 HC5 HDMI Video Capture USB 3.0 Type-C 4K UHD Live Streaming Record Camera
+Rp140.000
+13.NANO-ESP32-C6 Core Board ESP32-C6-DEVKITC-1 – WiFi6, BLE, Zigbee N16 N8 untuk Proyek IoT
+Rp98.500
+14.ORIGINAL Lcd Led LaptopASUS E410MA-BV SERIES ASUS E410MAO-HD ASUS EXPERTBOOK B1400CEAE-BV SERIES ASUS EXPERTBOOK B1400CEPE-BV SERIES ASUS X409FA-BV,A409FA-BV SERIES ASUS X409FB-BV, A409FB-BV SERIES ASUS X409FJ-BV, A409FJ-BV ASUS X409FJ-HT, A409FJ-HT
+Rp530.000
+15.Layar LCD LED laptop Asus A44 A44H A44HR A44L A44LY
+Rp220.000
+Produk yang Mungkin Kamu Suka
+Lenovo Yoga Slim 7i
+Keyboard 60%
+Helm Keren Anak Muda
+Ifly Keyboard
+Mouse Keyboard Jenis Perangkat
+Kartu Sd Harga
+Resolusi Ipad Mini
+Service Printer
+Samsung Privacy Display
+Apple Wwdc 2025
+Tegek Zoom
+Adobe PDF
+Wifi Koin
+Ruang Gtk Laptop
+Macbook Iphone
+Layanan Pelanggan
+Bantuan
+Metode Pembayaran
+ShopeePay
+Koin Shopee
+Lacak Pesanan Pembeli
+Lacak Pengiriman Penjual
+Gratis Ongkir
+Pengembalian Barang & Dana
+Garansi Shopee
+XTRA Aman
+Hubungi Kami
+Jelajahi Shopee
+Tentang Kami
+Karir
+Kebijakan
+Kebijakan Privasi Shopee
+Blog
+Shopee Mall
+Seller Centre
+Flash Sale
+Kontak Media
+Shopee Affiliate
+Pembayaran
+Pengiriman
+Ikuti Kami
+Facebook
+Instagram
+Twitter
+LinkedIn
+Kampus Shopee
+Keamanan
+Download Aplikasi Shopee
+© Shopee 2026. Hak Cipta Dilindungi
+Negara:
+Argentina
+Singapura
+Indonesia
+Thailand
+Malaysia
+Vietnam
+Filipina
+Brazil
+México
+Taiwan
+2

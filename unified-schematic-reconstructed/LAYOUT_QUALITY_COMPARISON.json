@@ -1,0 +1,103 @@
+{
+  "before": {
+    "canvas_units": [
+      4676,
+      3304
+    ],
+    "canvas_area_units2": 15449504,
+    "pdf": {
+      "page_pt": [
+        3373.199951171875,
+        2386.550048828125
+      ],
+      "page_mm": [
+        1189.99,
+        841.92
+      ],
+      "refs_found": 46,
+      "ref_bbox_pt": [
+        107.38603591918945,
+        177.24565887451172,
+        3203.3861083984375,
+        1764.8456420898438
+      ],
+      "ref_bbox_ratio": 0.610561500467666,
+      "width_util": 0.9178228736199509,
+      "height_util": 0.6652280282137373,
+      "avg_nn_pt": 167.16253768168576,
+      "min_nn_pt": 32.85661666097037,
+      "min_font_pt": 4.418181896209717,
+      "text_spans": 721
+    },
+    "stub_length_units": 80,
+    "stub_wires": 134,
+    "total_stub_length": 10720,
+    "direct_links": 7,
+    "components": 46,
+    "mapped_pins": 134,
+    "nets": 23
+  },
+  "after": {
+    "canvas_units": [
+      4676,
+      1900
+    ],
+    "canvas_area_units2": 8884400,
+    "pdf": {
+      "page_pt": [
+        3373.199951171875,
+        1375.6700439453125
+      ],
+      "page_mm": [
+        1189.99,
+        485.31
+      ],
+      "refs_found": 46,
+      "ref_bbox_pt": [
+        108.98312759399414,
+        69.96562957763672,
+        3156.4393310546875,
+        861.9656372070312
+      ],
+      "ref_bbox_ratio": 0.5201232803441782,
+      "width_util": 0.9034318295901742,
+      "height_util": 0.5757194547596612,
+      "avg_nn_pt": 164.2030408389388,
+      "min_nn_pt": 72.0,
+      "min_font_pt": 4.418181896209717,
+      "text_spans": 705
+    },
+    "stub_length_units": 55,
+    "stub_wires": 134,
+    "total_stub_length": 7370,
+    "direct_links": 7,
+    "components": 46,
+    "mapped_pins": 134,
+    "nets": 23
+  },
+  "change": {
+    "canvas_area_reduction_pct": 42.5,
+    "component_density_increase_pct": 73.9,
+    "stub_length_reduction_pct": 31.2,
+    "avg_nn_change": -3.0,
+    "min_nn_change": 39.1,
+    "width_util_change_pp": -1.4,
+    "height_util_change_pp": -9.0,
+    "ref_bbox_ratio_change_pp": -9.0
+  },
+  "direct_wiring": {
+    "direct_nets": 7,
+    "direct_nets_total": 23,
+    "direct_net_pct": 30.4,
+    "direct_pin_endpoints": 19,
+    "mapped_pins": 134,
+    "endpoint_pct": 14.2,
+    "external_cables": 16,
+    "external_direct_coverage_pct": 0.0,
+    "classification_counts": {
+      "DIRECT_NATIVE_WIRE_WITH_LABEL": 19,
+      "COMMON_RAIL_LABEL": 67,
+      "NET_LABEL_ONLY": 48
+    }
+  }
+}

@@ -1,0 +1,49 @@
+board,ref,inventory,assembly_drawing,placement_drawing,bom_classification,soldering_guide,polarity_verification,inspection_checklist,verification_status,notes
+CARRIER,H1,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,Mechanical PCB feature; no component purchase.
+CARRIER,J3,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,Connector; verify pinout and mating part.; Verify keying and pin 1 marking.
+CARRIER,JP1,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,YES,YES,PASS,Solder jumper; default/open state must be verified.; Verify keying and pin 1 marking.
+CARRIER,TP1,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,Test pad; no physical test-point component assumed.
+CARRIER,J6,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,Connector; verify pinout and mating part.; Verify keying and pin 1 marking.
+CARRIER,H3,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,Mechanical PCB feature; no component purchase.
+CARRIER,H2,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,Mechanical PCB feature; no component purchase.
+CARRIER,C1,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,SMD component.; Verify body marking against pad 1/polarity marking.
+CARRIER,FID3,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,PCB fiducial; no component purchase.
+CARRIER,R4,YES,YES,YES,COMPATIBLE CANDIDATE,YES,N/A,YES,PASS,SMD component.
+CARRIER,R8,YES,YES,YES,COMPATIBLE CANDIDATE,YES,N/A,YES,PASS,SMD component.
+CARRIER,TP4,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,Test pad; no physical test-point component assumed.
+CARRIER,TP2,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,Test pad; no physical test-point component assumed.
+CARRIER,C2,YES,YES,YES,COMPATIBLE CANDIDATE,YES,N/A,YES,PASS,SMD component.
+CARRIER,Q1,YES,YES,YES,NEEDS CONFIRMATION,YES,YES,YES,PASS,SMD component.; Verify AO3400A marking and pinout.
+CARRIER,FID1,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,PCB fiducial; no component purchase.
+CARRIER,R2,YES,YES,YES,COMPATIBLE CANDIDATE,YES,N/A,YES,PASS,SMD component.
+CARRIER,FID2,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,PCB fiducial; no component purchase.
+CARRIER,C4,YES,YES,YES,COMPATIBLE CANDIDATE,YES,N/A,YES,PASS,SMD component.
+CARRIER,J8,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,Connector; verify pinout and mating part.; Verify keying and pin 1 marking.
+CARRIER,U9,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,74HCT125D is SOP-14; adapter required.; Adapter mapping must be continuity-checked.
+CARRIER,R5,YES,YES,YES,COMPATIBLE CANDIDATE,YES,N/A,YES,PASS,SMD component.
+CARRIER,R1,YES,YES,YES,COMPATIBLE CANDIDATE,YES,N/A,YES,PASS,SMD component.
+CARRIER,J2,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,Connector; verify pinout and mating part.; Verify keying and pin 1 marking.
+CARRIER,J1B,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,1x22 female socket for ESP32-S3-DevKitC-1.; Verify keying and pin 1 marking.
+CARRIER,C3,YES,YES,YES,COMPATIBLE CANDIDATE,YES,N/A,YES,PASS,SMD component.
+CARRIER,H4,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,Mechanical PCB feature; no component purchase.
+CARRIER,TP5,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,Test pad; no physical test-point component assumed.
+CARRIER,J1A,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,1x22 female socket for ESP32-S3-DevKitC-1.; Verify keying and pin 1 marking.
+PSU,C1,YES,YES,YES,HOLD,YES,YES,YES,PASS,Through-hole component.; Verify body marking against pad 1/polarity marking.
+PSU,TB2,YES,YES,YES,NEEDS CONFIRMATION,YES,YES,YES,PASS,Connector; verify pinout and mating part.; Pin 1 defined by footprint; wire polarity must be verified.
+PSU,J7,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,Connector; verify pinout and mating part.; Verify keying and pin 1 marking.
+PSU,TF1,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,Through-hole component.
+PSU,J5,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,Connector; verify pinout and mating part.; Verify keying and pin 1 marking.
+PSU,H3,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,Mechanical PCB feature; no component purchase.
+PSU,J6,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,Connector; verify pinout and mating part.; Verify keying and pin 1 marking.
+PSU,TB1,YES,YES,YES,NEEDS CONFIRMATION,YES,YES,YES,PASS,Connector; verify pinout and mating part.; Pin 1 defined by footprint; wire polarity must be verified.
+PSU,FID2,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,PCB fiducial; no component purchase.
+PSU,FID3,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,PCB fiducial; no component purchase.
+PSU,H1,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,Mechanical PCB feature; no component purchase.
+PSU,MOV1,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,Through-hole component.
+PSU,F2,YES,YES,YES,COMPATIBLE CANDIDATE,YES,N/A,YES,PASS,SMD component.
+PSU,C2,YES,YES,YES,COMPATIBLE CANDIDATE,YES,N/A,YES,PASS,SMD component.
+PSU,D1,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,SMD component.; HOLD: verify cathode/anode against schematic before soldering.
+PSU,F1,YES,YES,YES,COMPATIBLE CANDIDATE,YES,YES,YES,PASS,Through-hole component.
+PSU,H4,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,Mechanical PCB feature; no component purchase.
+PSU,PS1,YES,YES,YES,NEEDS CONFIRMATION,YES,YES,YES,PASS,Through-hole component.; HOLD: verify HLK-5M05 pin identities and isolation.
+PSU,FID1,YES,YES,YES,NOT A PURCHASABLE COMPONENT,N/A,N/A,YES,PASS,PCB fiducial; no component purchase.

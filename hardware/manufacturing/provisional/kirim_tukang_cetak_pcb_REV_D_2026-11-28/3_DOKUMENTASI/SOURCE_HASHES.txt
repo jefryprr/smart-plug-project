@@ -1,0 +1,36 @@
+design_revision: REV_D_CORE_ONLY
+package_date: 2026-11-28
+toolchain: KiCad 10.0.8
+kicad_cli: tools/kicad/bin/kicad-cli.exe
+
+carrier_source: 2_FILE_KICAD_NATIVE/CARRIER/smartplug.kicad_pcb
+carrier_sha256: 572F8A7DC8EB41B5B965E4AA2573E4A78EF78F3560FDB1D9AFC741BE0BE547F2
+carrier_size_mm: 100.0 x 70.0
+carrier_layers: 2
+carrier_copper: 1 oz both sides
+
+psu_source: 2_FILE_KICAD_NATIVE/PSU/psu_rev_d.kicad_pcb
+psu_sha256: B02657FEEB968879C1F470FD06BE188E7B6BB1A174D19F154D1C0BADC5F91F4E
+psu_size_mm: 50.0 x 65.0
+psu_layers: 2
+psu_copper: 2 oz target both sides
+
+native_carrier_drc: 0 violations, 0 unconnected
+native_psu_drc: 0 violations, 0 unconnected
+native_replot_vs_verified_package: 0 differences (timestamps normalized)
+
+carrier_gerber_zip: 1_KIRIM_KE_TUKANG/SMARTPLUG_CARRIER_REV_D_2026-11-27.zip
+carrier_gerber_zip_sha256: 7ef2f56044f2de250fe46f7ec96ce11820099f14b6c5c95b79254af23798c7ed
+
+psu_gerber_zip: 1_KIRIM_KE_TUKANG/SMARTPLUG_PSU_REV_D_2026-11-27.zip
+psu_gerber_zip_sha256: 409ca951de5e103bbd5bf74769de584edfd2771468139bbd69e36f6459483ed2
+
+notes:
+- The Gerber ZIPs are the verified fabrication set from
+  hardware/manufacturing/provisional/fabset_REV_D_2026-11-27/.
+- The native KiCad files are self-contained board files. Opening the carrier
+  project also needs the included .kicad_sch files.
+- The PSU project is intentionally standalone (no schematic sheet references).
+- Native KiCad is not a fabrication format; use Gerber unless the shop asks
+  for KiCad.
+- PSU mains safety is still BLOCKED/UNVERIFIED. Do not energize.

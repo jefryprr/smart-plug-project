@@ -1,0 +1,34 @@
+🎚 **Header Male 40 Pin Straight Lurus Single Row 1x40 Pitch 2.54mm Warna Hitam Merah Kuning Hijau Biru Putih**
+7 variants | Warna
+
+1. **Kuning**
+   💰 Rp550
+   ✅ In stock | 🆔 model_id: `277412473511`
+
+2. **Hijau**
+   💰 Rp550
+   ✅ In stock | 🆔 model_id: `277412473512`
+
+3. **Biru**
+   💰 Rp550
+   ✅ In stock | 🆔 model_id: `277412473513`
+
+4. **Putih**
+   💰 Rp550
+   ✅ In stock | 🆔 model_id: `277412473514`
+
+5. **Hitam Bengkok Siku**
+   💰 Rp900
+   ✅ In stock | 🆔 model_id: `277412473515`
+
+6. **Hitam**
+   💰 Rp450
+   ❌ Out of stock | 🆔 model_id: `277412473509`
+
+7. **Merah**
+   💰 Rp550
+   ✅ In stock | 🆔 model_id: `277412473510`
+
+💡 Set `includeStock=true` for exact per-variant stock counts.
+
+🔗 https://shopee.co.id/product/70136393/40928804310

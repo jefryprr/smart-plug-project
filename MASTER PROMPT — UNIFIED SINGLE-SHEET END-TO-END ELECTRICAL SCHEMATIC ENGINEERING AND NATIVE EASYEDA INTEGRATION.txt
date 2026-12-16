@@ -1,0 +1,3220 @@
+# MASTER PROMPT — UNIFIED SINGLE-SHEET END-TO-END ELECTRICAL SCHEMATIC ENGINEERING AND NATIVE EASYEDA INTEGRATION
+
+## 01. TASK DIRECTIVE
+
+Lanjutkan pekerjaan pembuatan dokumentasi electrical schematic, system integration schematic, wiring diagram, serta native EasyEDA project yang sebelumnya telah dikerjakan pada project Smart Plug ini.
+
+Pada pekerjaan sebelumnya, dokumentasi skematik mungkin telah dibagi menjadi beberapa halaman, beberapa schematic sheet, beberapa file PDF, beberapa canvas, atau beberapa gambar berdasarkan functional subsystem.
+
+Sekarang saya membutuhkan versi tambahan yang jauh lebih terintegrasi.
+
+Buat sebuah **Unified Single-Sheet End-to-End Electrical Schematic** yang menggabungkan seluruh rangkaian, komponen, perangkat, modul, PCB, konektor, kabel, sensor, aktuator, sumber daya, dan output ke dalam satu skematik elektronik yang utuh.
+
+Saya tidak menginginkan sekumpulan skematik terpisah yang hanya diletakkan berdekatan.
+
+Saya tidak menginginkan beberapa gambar skematik yang hanya ditempelkan menjadi satu gambar besar.
+
+Saya tidak menginginkan beberapa schematic sheet yang hanya disimpan dalam satu project EasyEDA.
+
+Saya tidak menginginkan sebuah block diagram yang hanya memperlihatkan hubungan antarperangkat secara umum.
+
+Saya menginginkan satu rangkaian elektronik menyeluruh yang benar-benar saling terhubung secara elektris, menggunakan simbol elektronik, pin, electrical wires, junctions, konektor, dan net yang benar.
+
+Hasil akhir harus dapat digunakan untuk menelusuri jalur koneksi dari satu titik ke titik lainnya, dari input listrik hingga output, dari sumber daya hingga seluruh perangkat, serta dari sensor hingga mikrokontroler dan aktuator.
+
+Jangan hanya memberikan implementation plan. Lakukan pekerjaan tersebut sampai menghasilkan file aktual yang dapat dibuka dan diperiksa.
+
+---
+
+## 02. ROLE AND RESPONSIBILITIES
+
+Bertindaklah sebagai autonomous engineering agent dengan kompetensi gabungan sebagai:
+
+- Senior Electrical Engineer.
+- Senior Electronics Hardware Engineer.
+- Embedded Systems Engineer.
+- Power Electronics Engineer.
+- Electrical System Integration Engineer.
+- Electronic Design Automation Engineer.
+- EasyEDA Professional Engineer.
+- KiCad Automation Engineer.
+- Electrical Wiring Engineer.
+- Wiring Harness Engineer.
+- Circuit Schematic Reconstruction Engineer.
+- Electrical Safety Engineer.
+- Technical Drawing Engineer.
+- Engineering Documentation Engineer.
+- Graph Theory and Connectivity Validation Engineer.
+- Python Automation Engineer.
+- Model Context Protocol Integration Engineer.
+- Independent Engineering Quality Assurance Engineer.
+
+Gunakan seluruh kemampuan yang tersedia pada OpenCode dan Orca, termasuk terminal, filesystem, MCP server, official CLI, engineering software, GitHub repository, Python, Node.js, datasheet, automation scripts, dan subagent apabila tersedia.
+
+Lakukan pekerjaan berdasarkan bukti teknis, bukan asumsi.
+
+---
+
+## 03. PRIMARY OBJECTIVE
+
+Buat satu skematik sistem Smart Plug yang lengkap, terintegrasi, dan dapat digunakan sebagai master schematic.
+
+Gunakan nama deliverable:
+
+**UNIFIED SMART PLUG SYSTEM ELECTRICAL SCHEMATIC**
+
+Skematik harus menggambarkan seluruh perangkat Smart Plug sebagai satu sistem fisik dan elektris yang utuh.
+
+Cakupan wajib meliputi:
+
+- Seluruh rangkaian internal PSU Board.
+- Seluruh rangkaian internal Carrier Board.
+- Seluruh komponen elektronik pada kedua PCB.
+- Seluruh interface antarkedua PCB.
+- Seluruh perangkat elektronik eksternal.
+- Seluruh sensor yang menjadi bagian dari desain aktual.
+- Seluruh aktuator yang menjadi bagian dari desain aktual.
+- Seluruh input pengguna.
+- Seluruh interface komunikasi.
+- Seluruh jalur distribusi daya.
+- Seluruh rangkaian proteksi.
+- Seluruh konektor.
+- Seluruh pin yang relevan.
+- Seluruh terminal.
+- Seluruh kabel eksternal yang terverifikasi.
+- Seluruh hubungan antarperangkat.
+- Seluruh output listrik.
+- Seluruh ground dan return path.
+- Seluruh domain tegangan.
+- Seluruh batas isolasi yang relevan.
+
+Tujuan akhirnya adalah agar seseorang yang tidak terlibat dalam proses desain awal tetap dapat memahami keseluruhan topologi rangkaian tanpa harus membuka beberapa schematic sheet secara bergantian.
+
+---
+
+## 04. ABSOLUTE SINGLE-SHEET REQUIREMENT
+
+Ketentuan ini merupakan persyaratan utama yang tidak boleh dilanggar.
+
+### 04.1 PDF requirement
+
+File PDF utama wajib memiliki:
+
+- Tepat satu file PDF utama.
+- Tepat satu halaman PDF.
+- Seluruh skematik dalam halaman tersebut.
+- Seluruh functional subsystem dalam halaman tersebut.
+- Seluruh komponen dalam halaman tersebut.
+- Seluruh koneksi yang telah terverifikasi dalam halaman tersebut.
+- Seluruh informasi pin penting dalam halaman tersebut.
+
+Jumlah halaman PDF harus:
+
+PAGE COUNT = 1
+
+Jangan membuat PDF utama dengan beberapa halaman.
+
+Jangan membuat satu PDF yang terdiri dari beberapa schematic sheet.
+
+Jangan membuat PDF dengan halaman overview yang kemudian membutuhkan halaman detail terpisah.
+
+Seluruh rangkaian harus dapat ditelusuri dalam satu halaman yang sama.
+
+### 04.2 EasyEDA requirement
+
+Project EasyEDA utama wajib memiliki:
+
+- Satu project native EasyEDA.
+- Satu schematic document.
+- Satu schematic sheet atau schematic page.
+- Satu area kerja atau canvas skematik yang berkesinambungan.
+- Seluruh komponen elektronik dalam schematic sheet yang sama.
+- Seluruh modul dalam schematic sheet yang sama.
+- Seluruh konektor dalam schematic sheet yang sama.
+- Seluruh electrical wires yang relevan dalam schematic sheet yang sama.
+
+Gunakan terminologi resmi EasyEDA sesuai versi editor yang digunakan.
+
+Jumlah schematic sheet wajib:
+
+SCHEMATIC SHEET COUNT = 1
+
+Jangan menggunakan:
+
+- Multi-sheet schematic.
+- Multi-page schematic.
+- Separate hierarchical child schematic.
+- Separate power supply schematic document.
+- Separate sensor schematic document.
+- Separate actuator schematic document.
+- Separate PCB schematic document untuk masing-masing board dalam deliverable utama.
+
+Functional grouping diperbolehkan, tetapi seluruh functional group harus berada dalam schematic sheet yang sama.
+
+Jika format project memiliki metadata atau struktur internal lain yang tidak dapat dihindari, hal tersebut tidak boleh menghasilkan lebih dari satu schematic sheet yang harus dibuka oleh pengguna.
+
+### 04.3 Single continuous schematic
+
+Seluruh rangkaian harus menjadi satu schematic entity yang utuh.
+
+Bukan sekumpulan gambar.
+
+Bukan kumpulan diagram.
+
+Bukan PDF hasil penggabungan beberapa PDF independen.
+
+Bukan kumpulan gambar PNG yang disusun seperti kolase.
+
+Bukan sekumpulan simbol tanpa konektivitas.
+
+Bukan sekumpulan subsystem yang masih harus dihubungkan secara manual oleh pengguna.
+
+---
+
+## 05. IMPORTANT DISTINCTION BETWEEN MERGING AND INTEGRATION
+
+Pahami perbedaan antara visual merging dan electrical integration.
+
+Visual merging berarti:
+
+- Mengambil beberapa gambar skematik.
+- Meletakkan gambar tersebut dalam satu halaman.
+- Memperkecil atau memperbesar setiap gambar.
+- Menempatkan setiap gambar dalam kotak terpisah.
+- Tidak membuat hubungan electrical native antar-rangkaian.
+
+Pendekatan tersebut tidak dapat diterima.
+
+Electrical integration berarti:
+
+- Membaca seluruh skematik asli.
+- Mengidentifikasi seluruh komponen.
+- Mengidentifikasi seluruh pin.
+- Mengidentifikasi seluruh net.
+- Mengidentifikasi seluruh interface.
+- Mengidentifikasi seluruh koneksi fisik antarperangkat.
+- Menormalisasi identitas komponen.
+- Menyatukan data konektivitas.
+- Membuat satu representasi electrical circuit yang konsisten.
+- Membuat native electrical wires antar-interface.
+- Menghubungkan perangkat sesuai topologi aktual.
+- Memvalidasi konektivitas dengan netlist.
+
+Gunakan pendekatan electrical integration.
+
+Satu halaman tidak berarti seluruh net harus disatukan menjadi satu net.
+
+Pertahankan pemisahan electrical domain, isolasi, power rails, serta jalur sinyal yang secara desain memang berbeda.
+
+Jangan membuat sambungan listrik tambahan hanya untuk membuat seluruh rangkaian terlihat saling terhubung.
+
+---
+
+## 06. PRESERVATION OF PREVIOUS DELIVERABLES
+
+Jangan menghapus atau menimpa hasil dokumentasi sebelumnya.
+
+Pertahankan seluruh:
+
+- Multi-sheet schematic.
+- Existing EasyEDA project.
+- Existing engineering drawings.
+- Existing PDF.
+- Existing PCB Assembly Drawings.
+- Existing BOM.
+- Existing connector pinout.
+- Existing cable schedule.
+- Existing component registry.
+- Existing validation reports.
+
+Buat versi unified schematic sebagai deliverable tambahan.
+
+Gunakan folder baru yang terpisah.
+
+Jika ditemukan masalah pada dokumen sebelumnya, catat dalam discrepancy report.
+
+Jangan memperbaiki atau mengubah file sebelumnya secara diam-diam.
+
+---
+
+## 07. SOURCE DISCOVERY AND ENGINEERING AUDIT
+
+Sebelum mulai menggambar, lakukan audit menyeluruh terhadap project.
+
+Cari seluruh file berikut:
+
+- File PCB KiCad.
+- File schematic KiCad.
+- File project KiCad.
+- File native EasyEDA.
+- File schematic EasyEDA.
+- File project library.
+- File custom symbol.
+- File footprint library.
+- File netlist.
+- File firmware.
+- File configuration.
+- File BOM.
+- File wiring diagram.
+- File connector pinout.
+- File cable schedule.
+- File component registry.
+- File device registry.
+- File pin registry.
+- File net registry.
+- File canonical connectivity model.
+- File datasheet.
+- File mechanical design.
+- File hardware documentation.
+- File engineering issue register.
+- File validation report.
+
+Cari hasil pekerjaan sebelumnya, termasuk folder:
+
+`system-electrical-documentation/`
+
+`pcb-assembly-documentation/`
+
+Cari file berikut apabila tersedia:
+
+`CANONICAL_CONNECTIVITY.json`
+
+`DEVICE_REGISTRY.json`
+
+`COMPONENT_REGISTRY.json`
+
+`PIN_REGISTRY.json`
+
+`NET_REGISTRY.json`
+
+`CONNECTOR_REGISTRY.json`
+
+`CABLE_REGISTRY.json`
+
+`REFERENCE_MAPPING.csv`
+
+`FIRMWARE_GPIO_MAPPING.csv`
+
+`WIRE_SCHEDULE.csv`
+
+`CABLE_SCHEDULE.csv`
+
+`NETLIST_COMPARISON.csv`
+
+`ENGINEERING_ISSUES.csv`
+
+Jangan berasumsi bahwa file tersebut pasti tersedia.
+
+Jika tidak tersedia, buat kembali berdasarkan sumber primer yang dapat diverifikasi.
+
+---
+
+## 08. PRIMARY HARDWARE SOURCE FILES
+
+Project sebelumnya memiliki dua PCB utama:
+
+### PCB 1 — Smart Plug Carrier Board
+
+`smartplug.kicad_pcb`
+
+### PCB 2 — Power Supply Board
+
+`psu_rev_d.kicad_pcb`
+
+Temukan revisi aktual yang menjadi sumber produksi.
+
+Jangan menggunakan revisi lama apabila project telah diperbarui.
+
+Periksa keterkaitan PCB dengan:
+
+- Schematic.
+- BOM.
+- Firmware.
+- Gerber.
+- Approved hardware documentation.
+- Git history.
+- Existing EasyEDA project.
+
+Jangan menentukan revisi produksi hanya berdasarkan timestamp.
+
+Hitung SHA-256 terhadap seluruh file sumber penting.
+
+Simpan source manifest.
+
+Pastikan checksum file PCB asli tidak berubah selama proses pembuatan unified schematic.
+
+Pekerjaan ini merupakan pekerjaan dokumentasi dan integrasi schematic, bukan redesign PCB.
+
+---
+
+## 09. NON-NEGOTIABLE ENGINEERING RULES
+
+Patuhi seluruh ketentuan berikut.
+
+1. Jangan mengarang koneksi listrik.
+
+2. Jangan mengarang nomor pin.
+
+3. Jangan mengarang GPIO.
+
+4. Jangan mengarang nama net.
+
+5. Jangan mengarang nilai komponen.
+
+6. Jangan mengarang spesifikasi tegangan.
+
+7. Jangan mengarang spesifikasi kabel.
+
+8. Jangan mengarang warna kabel.
+
+9. Jangan mengarang model sensor.
+
+10. Jangan mengarang model relay.
+
+11. Jangan mengarang pinout konektor.
+
+12. Jangan mengarang jalur arus.
+
+13. Jangan mengarang hubungan antar-PCB.
+
+14. Jangan mengubah PCB produksi.
+
+15. Jangan mengubah firmware.
+
+16. Jangan mengganti footprint.
+
+17. Jangan mengubah routing.
+
+18. Jangan mengubah desain rangkaian tanpa persetujuan.
+
+19. Jangan menghilangkan komponen yang dianggap kecil.
+
+20. Jangan menghilangkan resistor.
+
+21. Jangan menghilangkan kapasitor decoupling.
+
+22. Jangan menghilangkan komponen proteksi.
+
+23. Jangan menghilangkan ground return.
+
+24. Jangan menghilangkan jalur supply.
+
+25. Jangan menghilangkan pin yang tidak digunakan tanpa klasifikasi.
+
+26. Jangan menggabungkan net hanya berdasarkan kesamaan nama.
+
+27. Jangan menghubungkan AC neutral dengan DC ground tanpa dasar desain.
+
+28. Jangan menghubungkan protective earth dengan net lain tanpa bukti.
+
+29. Jangan menggunakan graphical lines sebagai electrical wires dalam EasyEDA.
+
+30. Jangan membuat koneksi yang hanya terlihat terhubung secara visual.
+
+31. Jangan menggunakan gambar hasil AI generatif.
+
+32. Jangan menggunakan screenshot sebagai engineering schematic final.
+
+33. Jangan membuat PDF hasil kolase beberapa gambar.
+
+34. Jangan menjadikan HTML sebagai deliverable utama.
+
+35. Jangan membuat file EasyEDA palsu dengan mengganti ekstensi file.
+
+36. Jangan menyatakan project selesai apabila native project belum diuji.
+
+37. Jangan menyatakan seluruh koneksi verified apabila masih ada koneksi UNKNOWN.
+
+38. Jangan menyembunyikan engineering issues.
+
+39. Jangan menghapus unresolved connection dari dokumentasi.
+
+40. Jangan mengklaim keamanan perangkat hanya berdasarkan ERC atau DRC.
+
+41. Jangan mengirim project atau proprietary files kepada layanan eksternal tanpa izin.
+
+42. Jangan membuat pesanan pembelian secara otomatis.
+
+43. Jangan melakukan pengujian mains bertegangan sebagai bagian dari pekerjaan otomatisasi dokumentasi.
+
+44. Jangan menonaktifkan aturan validasi hanya agar hasil terlihat PASS.
+
+45. Jangan menggunakan keterbatasan ukuran halaman sebagai alasan untuk menghilangkan informasi penting.
+
+---
+
+## 10. REQUIRED TOOLCHAIN RESEARCH
+
+Gunakan toolchain yang paling sesuai untuk menghasilkan single-sheet integrated schematic.
+
+Lakukan riset aktual terhadap dokumentasi dan repository sebelum menjalankan tool.
+
+Verifikasi compatibility, installation requirements, actual tool capabilities, API signatures, dan version requirements.
+
+Jangan mengarang nama tool atau command.
+
+### 10.1 EasyEDA official CLI
+
+Repository:
+
+https://github.com/easyeda/easyeda-client-cli
+
+Dokumentasi:
+
+https://prodocs.easyeda.com/en/api/guide/cli.html
+
+Evaluasi kemampuan official CLI untuk:
+
+- Membuka editor.
+- Membuka project.
+- Membuat project.
+- Membuat schematic document.
+- Mengatur drawing page.
+- Mengakses editor session.
+- Menggunakan extension API.
+- Membuat simbol.
+- Membuat wire.
+- Membuat junction.
+- Menempatkan net labels.
+- Mengakses electrical connectivity.
+- Mengekspor netlist.
+- Mengekspor schematic.
+- Menyimpan native project.
+- Membuka ulang native project.
+
+Periksa apakah tersedia mekanisme untuk custom page size atau expanded schematic canvas.
+
+Jangan menebak batas ukuran canvas EasyEDA.
+
+Uji secara aktual.
+
+### 10.2 EasyEDA official API skill
+
+Repository:
+
+https://github.com/easyeda/easyeda-api-skill
+
+Pelajari penggunaan API resmi untuk:
+
+- Schematic object creation.
+- Schematic object manipulation.
+- Symbol placement.
+- Coordinate transformation.
+- Native wire creation.
+- Electrical property management.
+- Connectivity inspection.
+- Project management.
+- Export operations.
+
+### 10.3 EasyEDA official format references
+
+Evaluasi:
+
+https://github.com/easyeda/easyeda-format-skill
+
+https://github.com/easyeda/easyeda-file-format-v2
+
+Gunakan dokumentasi format hanya jika diperlukan.
+
+Jangan melakukan direct file manipulation apabila official editor API dapat digunakan secara lebih aman.
+
+Jangan menulis file internal EasyEDA secara spekulatif.
+
+### 10.4 EasyEDA MCP — preferred candidate
+
+Repository:
+
+https://github.com/VLab-Software/easyeda_mcp
+
+Evaluasi untuk:
+
+- Project management.
+- Schematic inspection.
+- Schematic creation.
+- Symbol placement.
+- Wire creation.
+- Netlist inspection.
+- Native editing.
+- Export.
+- ERC.
+- Project save.
+
+Periksa apakah membutuhkan bridge extension pada EasyEDA Pro.
+
+### 10.5 EasyEDA MCP alternative
+
+Repository:
+
+https://github.com/SrijanCherupally/EasyEDA-MCP
+
+Evaluasi untuk:
+
+- Native schematic generation.
+- Schematic layout.
+- Connectivity management.
+- Symbol operations.
+- Wire operations.
+- Project readback.
+- Schematic snapshot.
+- Netlist validation.
+
+### 10.6 EasyEDA MCP Pro alternative
+
+Repository:
+
+https://github.com/oaslananka/easyeda-mcp-pro
+
+Evaluasi kemampuan editing dan validasi.
+
+### 10.7 Deterministic schematic planner
+
+Repository:
+
+https://github.com/hyndex/easyeda-mcp
+
+Evaluasi untuk:
+
+- Deterministic component placement.
+- Schematic layout planning.
+- Wire routing.
+- Connectivity planning.
+- Schematic readability.
+
+### 10.8 KiCad MCP
+
+Repository:
+
+https://github.com/Seeed-Studio/kicad-mcp-server
+
+Alternatif:
+
+https://github.com/tylerwagler/KiCad-MCP
+
+Gunakan untuk membaca dan memvalidasi source PCB dan source schematic.
+
+### 10.9 Inkscape MCP
+
+Repository:
+
+https://github.com/ws-buntu/inkscape-mcp-server
+
+Gunakan apabila diperlukan untuk:
+
+- Vector drawing inspection.
+- Technical title block.
+- Page composition.
+- Annotation.
+- PDF export.
+- SVG processing.
+- PNG export.
+
+Jangan menggunakan Inkscape sebagai pengganti electrical schematic native.
+
+### 10.10 WireViz
+
+Repository:
+
+https://github.com/wireviz/WireViz
+
+Gunakan sebagai sumber validasi atau dokumentasi pendukung untuk physical wiring.
+
+Jangan membuat satu kumpulan gambar WireViz kemudian menempelkannya sebagai pengganti master electrical schematic.
+
+### 10.11 NetworkX
+
+Repository:
+
+https://github.com/networkx/networkx
+
+Gunakan untuk:
+
+- Connectivity graph.
+- Net topology analysis.
+- Graph comparison.
+- Unexpected connection detection.
+- Missing endpoint detection.
+- Electrical domain validation.
+
+### 10.12 Graphviz
+
+Repository:
+
+https://gitlab.com/graphviz/graphviz
+
+Gunakan hanya sebagai layout-planning atau graph-analysis tool.
+
+Jangan menghasilkan master schematic hanya menggunakan block diagram Graphviz.
+
+### 10.13 Python libraries
+
+Evaluasi library berikut sesuai kebutuhan:
+
+- pcbnew.
+- sexpdata.
+- kicad-python.
+- NetworkX.
+- Pydantic.
+- pandas.
+- NumPy.
+- Shapely.
+- lxml.
+- svgwrite.
+- PyMuPDF.
+- pypdf.
+- ReportLab.
+- Pillow.
+- CairoSVG.
+- pytest.
+
+Pilih dependency berdasarkan kebutuhan aktual.
+
+Tidak perlu menginstal seluruh alternatif.
+
+---
+
+## 11. OPENCODE AND ORCA ENVIRONMENT DISCOVERY
+
+Identifikasi environment sebelum melakukan konfigurasi.
+
+Periksa:
+
+- Operating system.
+- CPU architecture.
+- Local execution.
+- Remote VPS execution.
+- Windows environment.
+- Linux environment.
+- WSL.
+- GUI availability.
+- EasyEDA desktop availability.
+- EasyEDA editor version.
+- EasyEDA extension availability.
+- KiCad version.
+- Python version.
+- Node.js version.
+- npm version.
+- MCP availability.
+- Terminal permissions.
+- Network availability.
+- Filesystem access.
+
+Jangan berasumsi bahwa OpenCode dan EasyEDA berjalan pada komputer yang sama.
+
+Jika OpenCode berada pada VPS dan EasyEDA berada pada komputer lokal, identifikasi solusi bridge yang kompatibel.
+
+Jangan mengekspos EasyEDA bridge langsung ke internet publik.
+
+Gunakan komunikasi localhost, private networking, atau SSH tunneling yang diotorisasi apabila diperlukan.
+
+Jangan melakukan perubahan jaringan atau firewall yang tidak diperlukan.
+
+---
+
+## 12. MCP CONFIGURATION AND VALIDATION
+
+Pelajari dokumentasi resmi OpenCode:
+
+https://opencode.ai/docs/mcp-servers/
+
+Periksa konfigurasi MCP yang sudah tersedia.
+
+Gunakan kembali MCP yang telah dikonfigurasi apabila bekerja dengan benar.
+
+Jangan menimpa konfigurasi:
+
+- Model.
+- Provider.
+- API credentials.
+- Agent.
+- Permissions.
+- Existing MCP.
+- User configuration.
+
+Buat backup sebelum mengubah konfigurasi.
+
+Gunakan project-level configuration apabila memungkinkan.
+
+Lakukan smoke test sebelum menggunakan MCP terhadap project utama.
+
+Smoke test minimal harus membuktikan:
+
+- MCP server berhasil diinisialisasi.
+- EasyEDA editor dapat diakses.
+- Schematic document dapat dibuat.
+- Symbol native dapat dibuat.
+- Pin native dapat diperiksa.
+- Wire native dapat dibuat.
+- Junction dapat dibuat.
+- Netlist dapat diekspor.
+- Project dapat disimpan.
+- Project dapat dibuka ulang.
+- Schematic sheet count dapat diperiksa.
+- Single-sheet project dapat dihasilkan.
+
+Jika MCP tidak memiliki fungsi yang dibutuhkan, gunakan official CLI atau extension API sebagai fallback.
+
+MCP bukan tujuan akhir.
+
+Tujuan akhir adalah menghasilkan native EasyEDA schematic yang valid.
+
+---
+
+## 13. CANONICAL CONNECTIVITY MODEL
+
+Gunakan atau buat satu canonical system connectivity model.
+
+Model tersebut harus menjadi satu-satunya sumber data utama untuk:
+
+- Unified EasyEDA schematic.
+- Unified PDF schematic.
+- Unified SVG schematic.
+- Unified PNG schematic.
+- Wire schedule.
+- Connection validation.
+- Reference designator mapping.
+
+Jangan membuat setiap output secara independen dengan data konektivitas yang berbeda.
+
+Canonical model minimal harus memiliki:
+
+### Devices
+
+Seluruh perangkat fisik dalam sistem.
+
+### Components
+
+Seluruh komponen elektronik pada kedua PCB.
+
+### Pins
+
+Seluruh pin komponen, modul, konektor, dan terminal.
+
+### Pads
+
+Seluruh pad yang relevan dari PCB.
+
+### Nets
+
+Seluruh electrical net pada tingkat PCB dan sistem.
+
+### Connectors
+
+Seluruh konektor pada PCB dan perangkat eksternal.
+
+### Cables
+
+Seluruh kabel dan individual conductor.
+
+### Interfaces
+
+Seluruh hubungan antar-subsystem.
+
+### Domains
+
+Seluruh electrical domain dan isolation relationship.
+
+### Evidence
+
+Sumber bukti untuk setiap informasi.
+
+### Issues
+
+Seluruh unresolved connection, mismatch, dan safety-related issue.
+
+Setiap objek harus memiliki identitas unik.
+
+Gunakan board namespace untuk menghindari reference collision.
+
+Contoh:
+
+`CARRIER:C1`
+
+`PSU:C1`
+
+`CARRIER:J6`
+
+`PSU:J6`
+
+Jangan menganggap dua reference yang sama merupakan komponen fisik yang sama.
+
+---
+
+## 14. SINGLE-SHEET RECONSTRUCTION STRATEGY
+
+Jangan langsung mengambil beberapa schematic sheet kemudian memindahkannya tanpa analisis.
+
+Laksanakan proses berikut.
+
+### Stage 1 — Extract
+
+Ekstrak seluruh komponen, simbol, pin, wire, junction, dan net dari skematik yang sudah tersedia.
+
+### Stage 2 — Normalize
+
+Normalisasi identitas komponen dan net.
+
+Pertahankan original reference designator.
+
+### Stage 3 — Resolve
+
+Identifikasi hubungan antar-schematic sheet, antar-PCB, dan antar-modul.
+
+### Stage 4 — Flatten
+
+Ubah hierarchical atau multi-sheet connectivity menjadi single-sheet connectivity.
+
+Pertahankan seluruh electrical endpoint.
+
+Jangan kehilangan cross-sheet connection ketika melakukan flattening.
+
+### Stage 5 — Deduplicate
+
+Identifikasi komponen yang sebelumnya muncul beberapa kali pada overview dan detail schematic.
+
+Satu komponen fisik harus memiliki satu representasi elektris yang konsisten.
+
+Multi-unit symbol diperbolehkan jika memang merupakan beberapa unit dari satu komponen fisik.
+
+### Stage 6 — Integrate
+
+Hubungkan seluruh verified interface menggunakan native electrical wires.
+
+### Stage 7 — Re-layout
+
+Susun ulang seluruh rangkaian dalam satu halaman berdasarkan functional flow.
+
+### Stage 8 — Validate
+
+Bandingkan netlist sebelum dan setelah integrasi.
+
+Pastikan tidak ada koneksi yang hilang atau berubah.
+
+### Stage 9 — Export
+
+Ekspor single-sheet schematic menjadi satu halaman PDF, SVG, dan PNG.
+
+---
+
+## 15. COMPLETE COMPONENT COVERAGE
+
+Seluruh komponen elektronik yang berada dalam desain aktual wajib direpresentasikan.
+
+Jangan menyembunyikan rangkaian internal PCB di dalam satu blok bertuliskan PSU atau Carrier Board.
+
+PCB harus ditampilkan sebagai kelompok komponen lengkap.
+
+Untuk PSU Board, tampilkan seluruh:
+
+- Input terminal.
+- Fuse.
+- Fuseholder interface.
+- Thermal cutoff.
+- MOV.
+- Power supply module.
+- PTC.
+- TVS diode.
+- Capacitor.
+- Output terminal.
+- DC distribution connector.
+- Komponen lain yang memang terdapat pada PCB.
+
+Untuk Carrier Board, tampilkan seluruh:
+
+- ESP32 socket.
+- Logic-level interface.
+- IC.
+- MOSFET.
+- Resistor.
+- Capacitor.
+- Solder jumper.
+- Test point.
+- Power connector.
+- Sensor connector.
+- Relay connector.
+- Button connector.
+- Komponen lain yang memang terdapat pada PCB.
+
+Untuk off-board hardware, tampilkan seluruh:
+
+- ESP32 DevKit.
+- PZEM module.
+- Current transformer apabila digunakan.
+- Relay module.
+- Push button.
+- Input connector.
+- Output socket.
+- External sensor apabila digunakan.
+- External indicator apabila digunakan.
+- Cable assembly.
+- External protection device apabila tersedia.
+- Adapter apabila tersedia.
+
+Daftar di atas bukan izin untuk menambahkan perangkat yang belum terverifikasi.
+
+Gunakan hasil audit project sebagai daftar aktual.
+
+Mounting hole, fiducial, dan mechanical-only footprint tetap harus dicatat dalam inventory, tetapi tidak perlu dibuat sebagai simbol elektronik yang seolah memiliki konektivitas.
+
+---
+
+## 16. COMPLETE END-TO-END SYSTEM TOPOLOGY
+
+Skematik harus memperlihatkan keseluruhan topologi sistem.
+
+Minimal identifikasi hubungan berikut apabila memang tersedia pada desain aktual:
+
+### AC power path
+
+- AC source.
+- Input interface.
+- Protection circuit.
+- Power supply branch.
+- Measurement branch.
+- Switching branch.
+- Output interface.
+- Load boundary.
+
+### DC power path
+
+- AC-DC conversion.
+- DC protection.
+- DC filtering.
+- DC distribution.
+- Carrier Board supply.
+- Controller supply.
+- Sensor supply.
+- Actuator supply.
+- Ground return.
+
+### Sensor signal path
+
+- Measured physical quantity.
+- Sensor input.
+- Sensor interface.
+- Communication line.
+- Logic-level interface.
+- ESP32 GPIO.
+- Firmware-defined peripheral.
+
+### Actuator signal path
+
+- ESP32 output.
+- Control signal.
+- Driver circuit.
+- Switching interface.
+- Actuator.
+- Output switching relationship.
+
+### User input path
+
+- Push button atau input lainnya.
+- Connector.
+- Signal conditioning.
+- GPIO.
+- Return path.
+
+Seluruh jalur tersebut harus berada pada schematic sheet yang sama.
+
+Jangan membuat sensor schematic terpisah.
+
+Jangan membuat power schematic terpisah.
+
+Jangan membuat relay schematic terpisah.
+
+Jangan membuat PCB schematic terpisah.
+
+---
+
+## 17. FUNCTIONAL GROUPING WITHOUT SEPARATE SCHEMATIC SHEETS
+
+Meskipun seluruh rangkaian berada pada satu halaman, gunakan functional grouping agar pembaca memahami struktur perangkat.
+
+Gunakan dashed boundary atau graphical enclosure untuk menandai:
+
+### Z01 — AC Input Interface
+
+### Z02 — AC Protection
+
+### Z03 — PSU Board Internal Circuit
+
+### Z04 — DC Power Distribution
+
+### Z05 — Carrier Board Internal Circuit
+
+### Z06 — ESP32-S3 Controller
+
+### Z07 — Logic-Level Interface
+
+### Z08 — Energy Measurement Sensor
+
+### Z09 — Current Measurement Interface
+
+### Z10 — Relay Driver
+
+### Z11 — Relay Module
+
+### Z12 — User Input
+
+### Z13 — Output Socket and Load Interface
+
+### Z14 — External Connections and Accessories
+
+### Z15 — Engineering Notes
+
+Gunakan nama zona yang sesuai dengan hardware aktual.
+
+Functional boundary hanya berfungsi sebagai penanda visual.
+
+Functional boundary tidak boleh memutus electrical connectivity.
+
+Electrical wires harus dapat melewati boundary melalui interface yang benar.
+
+Jangan membuat setiap zona menjadi isolated diagram yang tidak saling terhubung.
+
+Jangan menggunakan grouping sebagai pengganti komponen elektronik.
+
+---
+
+## 18. PCB PHYSICAL BOUNDARY REPRESENTATION
+
+Karena sistem terdiri atas beberapa PCB, pengguna harus mengetahui komponen mana yang secara fisik berada pada masing-masing board.
+
+Gunakan graphical dashed enclosure dengan label jelas.
+
+Contoh:
+
+**PCB-01 — SMART PLUG CARRIER BOARD**
+
+**PCB-02 — POWER SUPPLY BOARD**
+
+Seluruh komponen yang berada pada PCB tersebut harus ditempatkan di dalam boundary yang sesuai.
+
+Perangkat eksternal harus ditempatkan di luar PCB boundary.
+
+Contoh:
+
+- ESP32 DevKit berada di area modul eksternal atau daughterboard yang terhubung ke socket Carrier Board.
+- Relay module berada di luar Carrier Board jika memang merupakan modul eksternal.
+- PZEM berada di luar Carrier Board jika memang merupakan modul eksternal.
+- Current transformer berada pada boundary perangkat eksternal jika digunakan.
+- Input socket dan output socket berada pada area interface sistem.
+
+Jangan menggambar seluruh perangkat seolah-olah berada pada satu PCB fisik.
+
+Jangan menggabungkan dua PCB menjadi satu file PCB produksi.
+
+Single-sheet schematic merupakan integrasi dokumentasi elektris, bukan redesign fisik PCB.
+
+---
+
+## 19. MANDATORY INTER-BOARD CONNECTIVITY
+
+Seluruh koneksi yang telah diverifikasi antara PSU Board dan Carrier Board wajib ditampilkan secara nyata.
+
+Jangan sekadar menggunakan tulisan:
+
+- Connected to PSU.
+- Connected to Carrier.
+- To main board.
+- To controller board.
+
+Tampilkan:
+
+- Connector asal.
+- Reference designator asal.
+- Pin asal.
+- Nama pin asal.
+- Electrical wire.
+- Wire ID.
+- Net name.
+- Connector tujuan.
+- Reference designator tujuan.
+- Pin tujuan.
+- Nama pin tujuan.
+
+Jika terdapat koneksi yang memang menggunakan cable assembly, tampilkan koneksi tersebut sebagai bagian dari sistem.
+
+Jangan menggunakan satu garis generik untuk mewakili beberapa konduktor tanpa informasi rinci.
+
+Jika kabel memiliki beberapa konduktor, tampilkan setiap konduktor secara terpisah apabila memungkinkan.
+
+Jika grouping diperlukan, sertakan pin-to-pin mapping yang lengkap di area yang sama.
+
+---
+
+## 20. MANDATORY EXTERNAL MODULE CONNECTIVITY
+
+Setiap external module harus terhubung pada schematic utama melalui interface yang benar.
+
+Untuk setiap module, tampilkan:
+
+- Exact module name apabila diketahui.
+- Manufacturer apabila diketahui.
+- Model.
+- Pin count.
+- Pin number.
+- Pin label.
+- Supply pins.
+- Ground pins.
+- Input pins.
+- Output pins.
+- Bidirectional pins.
+- Unused pins.
+- NC pins yang telah diverifikasi.
+
+Jika internal schematic resmi suatu modul tersedia dan relevan, integrasikan rangkaian internalnya hanya apabila dapat direpresentasikan tanpa menimbulkan duplikasi atau klaim yang tidak didukung.
+
+Jika internal circuit tidak tersedia, gunakan native module symbol yang memiliki interface pin lengkap.
+
+Jangan mengarang internal circuit modul komersial.
+
+Module symbol bukan sekadar graphical rectangle.
+
+Module symbol harus memiliki electrical pins yang benar-benar dapat dihubungkan melalui EasyEDA.
+
+---
+
+## 21. COMPLETE ESP32-S3 PIN REPRESENTATION
+
+Buat representasi ESP32-S3 yang sesuai dengan board dan revision aktual.
+
+Tampilkan:
+
+- Seluruh physical header pins.
+- Seluruh GPIO yang digunakan.
+- GPIO yang tidak digunakan.
+- Power pins.
+- Ground pins.
+- Enable atau reset apabila tersedia.
+- Relevant USB interface.
+- Boot-related pins apabila relevan.
+- Pin numbering.
+- Firmware function.
+
+Bedakan secara eksplisit:
+
+- ESP32 GPIO number.
+- DevKit physical pin number.
+- Header pin number.
+- Carrier Board socket pad number.
+- Electrical net.
+- Firmware alias.
+
+Jangan menampilkan GPIO sebagai angka pin fisik tanpa penjelasan.
+
+Untuk setiap GPIO yang digunakan, koneksi harus dapat ditelusuri sampai perangkat tujuan.
+
+Jika sebuah GPIO terhubung ke IC level shifter, tampilkan IC tersebut dan seluruh komponen pendukungnya.
+
+Jika sebuah GPIO terhubung ke driver relay, tampilkan driver circuit aktual.
+
+Jika sebuah GPIO terhubung ke tombol, tampilkan input conditioning aktual.
+
+Jangan menggunakan generic GPIO lines yang menyembunyikan rangkaian perantara.
+
+---
+
+## 22. COMPLETE SENSOR-TO-CONTROLLER CONNECTIVITY
+
+Untuk setiap sensor yang telah dikonfirmasi, tampilkan:
+
+- Exact sensor model.
+- Sensor power.
+- Sensor ground.
+- Sensor input atau measurement interface.
+- Sensor output.
+- Signal type.
+- Communication protocol.
+- Communication pins.
+- Connector.
+- External cables.
+- Board-side pins.
+- Logic-level conversion.
+- Controller pin.
+- Firmware function apabila tersedia.
+
+Untuk PZEM, periksa model dan revision aktual.
+
+Verifikasi:
+
+- Power supply interface.
+- UART TX.
+- UART RX.
+- Ground.
+- Measurement terminals.
+- Current sensing interface.
+- Current transformer apabila tersedia.
+- Isolation relationship.
+
+Jangan mengasumsikan TX dan RX berdasarkan nama net saja.
+
+Pastikan arah data benar-benar diverifikasi dari perspektif perangkat masing-masing.
+
+Jangan menentukan posisi CT pada jalur listrik apabila dokumen aktual tidak mendukung kesimpulan tersebut.
+
+Tandai unresolved measurement connection secara jelas.
+
+---
+
+## 23. COMPLETE CONTROLLER-TO-ACTUATOR CONNECTIVITY
+
+Tampilkan jalur dari controller menuju actuator tanpa melewatkan komponen perantara.
+
+Untuk relay interface, identifikasi:
+
+- Controller GPIO.
+- Control signal.
+- Gate resistor apabila tersedia.
+- Pull-down resistor apabila tersedia.
+- Capacitor apabila tersedia.
+- MOSFET.
+- Transistor.
+- Driver output.
+- Connector.
+- External cable.
+- Relay module input.
+- Relay module supply.
+- Relay module ground.
+- Relay contact interface.
+
+Bedakan bare relay dengan relay module.
+
+Jangan menggambar input relay module sebagai coil apabila desain aktual tidak menggunakan bare relay.
+
+Jangan mengarang hubungan COM, NO, dan NC.
+
+Jangan mengarang active-high atau active-low behavior.
+
+Gunakan firmware, schematic, datasheet, dan hardware documentation sebagai dasar.
+
+Jika koneksi actuator belum terverifikasi, tampilkan unresolved interface tanpa menghubungkannya secara spekulatif.
+
+---
+
+## 24. COMPLETE POWER DISTRIBUTION AND RETURN PATH
+
+Jangan hanya menggambar positive power rail.
+
+Seluruh return path harus direpresentasikan.
+
+Identifikasi:
+
+- Sumber daya.
+- Supply voltage.
+- Pre-protection rail.
+- Post-protection rail.
+- Positive rail.
+- Negative rail.
+- Ground.
+- Logic supply.
+- Sensor supply.
+- Actuator supply.
+- USB power.
+- Power selection.
+- Ground domain.
+- Isolated power domain.
+
+Periksa semua jalur yang membawa daya.
+
+Jangan menghubungkan `+5V`, `+5V_IN`, dan `+5V_PRE` hanya karena nilai nominalnya sama.
+
+Jangan menggabungkan ground dari beberapa board tanpa verified physical connection.
+
+Periksa kemungkinan adanya power selection jumper.
+
+Periksa kemungkinan backfeed dari USB ke PSU atau sebaliknya berdasarkan desain aktual.
+
+Jangan menyatakan konfigurasi aman apabila belum diperiksa.
+
+---
+
+## 25. PHYSICAL WIRE REPRESENTATION
+
+Saya ingin mengetahui seluruh pengkabelan fisik.
+
+Karena itu, bedakan:
+
+### PCB internal electrical connection
+
+Hubungan yang direalisasikan melalui copper traces, copper zones, atau interkoneksi PCB.
+
+### External physical wire
+
+Hubungan yang direalisasikan melalui kabel di luar PCB.
+
+Gunakan annotation dan graphical convention yang dapat membedakan keduanya.
+
+Namun, keduanya tetap harus memiliki electrical connectivity native yang benar dalam schematic.
+
+Untuk physical wire, tambahkan:
+
+- Wire ID.
+- Source device.
+- Source connector.
+- Source pin.
+- Destination device.
+- Destination connector.
+- Destination pin.
+- Signal name.
+- Voltage domain.
+- Verified physical wire color apabila diketahui.
+- Verified wire gauge apabila diketahui.
+- Verified cable length apabila diketahui.
+
+Contoh format annotation:
+
+`W-001 | CONNECTOR_A:PIN_X → CONNECTOR_B:PIN_Y`
+
+Format tersebut hanya contoh penamaan.
+
+Gunakan data aktual ketika menghasilkan drawing.
+
+Jangan memberikan spesifikasi kabel mains yang belum melalui engineering calculation dan review.
+
+Jangan menggunakan warna dalam diagram sebagai bukti bahwa kabel fisik menggunakan warna tersebut.
+
+---
+
+## 26. DIRECT WIRING PRIORITY
+
+Saya ingin dapat mengikuti koneksi secara visual.
+
+Oleh karena itu, prioritaskan penggunaan direct native electrical wires terutama untuk hubungan:
+
+- Antar-PCB.
+- Antara PCB dan sensor.
+- Antara PCB dan actuator.
+- Antara PCB dan tombol.
+- Antara power supply dan perangkat.
+- Antara external connector dan perangkat.
+- Antara connector asal dan connector tujuan.
+
+Jangan menggunakan net label untuk seluruh interconnection sehingga pengguna harus menebak jalur hubungan.
+
+Sebisa mungkin tampilkan wire yang benar-benar memanjang dari pin asal ke pin tujuan.
+
+Gunakan net label secara terbatas apabila:
+
+- Net merupakan common power rail.
+- Net merupakan ground rail.
+- Banyak cabang koneksi membuat schematic terlalu padat.
+- Direct wire menyebabkan keterbacaan sangat buruk.
+- Standar schematic yang digunakan lebih tepat menggunakan power symbol atau net label.
+
+Jika menggunakan net label, pastikan:
+
+- Nama net terlihat jelas.
+- Scope net benar.
+- Electrical connectivity benar.
+- Source dan destination dapat ditelusuri.
+- Cross-reference tersedia pada halaman yang sama.
+- Tidak ada unintended net merge.
+
+Jangan menggunakan net label sebagai cara untuk menghindari pekerjaan pengkabelan sistem.
+
+Jangan memaksa semua net menggunakan direct wire jika justru menciptakan gambar ambigu atau tidak dapat dibaca.
+
+---
+
+## 27. NATIVE ELECTRICAL CONNECTIVITY REQUIREMENT
+
+Seluruh koneksi listrik dalam EasyEDA harus dibuat menggunakan native electrical objects.
+
+Gunakan:
+
+- Native schematic symbols.
+- Native pin objects.
+- Native electrical wires.
+- Native electrical junctions.
+- Native net labels.
+- Native power symbols.
+- Native ground symbols.
+- Native no-connect markers apabila sesuai.
+
+Graphical objects hanya boleh digunakan untuk:
+
+- Title block.
+- Boundary.
+- Annotation.
+- Legend.
+- Dimension reference.
+- Functional group labels.
+- Notes.
+- Graphical distinction of PCB ownership.
+
+Jangan menggunakan graphical line untuk menyatakan electrical connection.
+
+Jangan menggunakan graphical arrow untuk menggantikan electrical wire.
+
+Jangan menggunakan SVG yang diimpor sebagai satu objek schematic.
+
+Jangan menggunakan PDF yang diimpor sebagai background schematic.
+
+Pastikan native netlist mengenali semua koneksi yang dimaksudkan.
+
+---
+
+## 28. REFERENCE DESIGNATOR COLLISION HANDLING
+
+Karena beberapa PCB dapat memiliki reference designator yang sama, lakukan collision handling.
+
+Contoh:
+
+- Carrier Board memiliki C1.
+- PSU Board juga memiliki C1.
+
+Keduanya merupakan komponen fisik yang berbeda.
+
+Gunakan unique system reference designator yang valid dalam EasyEDA.
+
+Pertahankan original reference designator sebagai property atau annotation.
+
+Tampilkan identitas board secara jelas.
+
+Contoh representasi konseptual:
+
+`PCB01 / C1`
+
+`PCB02 / C1`
+
+Jangan menggunakan format designator yang tidak didukung EasyEDA.
+
+Verifikasi format yang benar-benar dapat disimpan dan diekspor.
+
+Buat reference mapping:
+
+- Unique system reference.
+- Original PCB reference.
+- Board name.
+- Component value.
+- Footprint.
+- Symbol identity.
+
+Pengguna harus tetap dapat mencocokkan komponen pada schematic dengan tulisan silkscreen PCB fisik.
+
+Jangan mengubah reference designator pada source PCB.
+
+---
+
+## 29. MULTI-UNIT COMPONENT HANDLING
+
+Periksa komponen yang terdiri dari beberapa functional unit.
+
+Contohnya:
+
+- Multi-gate logic IC.
+- Relay dengan coil dan contact.
+- Multiple-channel driver.
+- Connector dengan beberapa bagian.
+- Power module dengan beberapa interface.
+
+Jika EasyEDA mendukung representasi multi-unit, gunakan sesuai dokumentasi.
+
+Pastikan beberapa unit tersebut tetap merujuk pada satu physical component apabila memang demikian.
+
+Jangan menghitung multi-unit IC sebagai beberapa IC fisik.
+
+Jangan membuat duplikasi relay hanya karena coil dan contact berada di area schematic berbeda.
+
+Jika relay module memiliki internal circuit yang tidak diketahui, gunakan interface-level representation tanpa mengarang coil driver atau internal wiring.
+
+---
+
+## 30. ELECTRICAL DOMAIN SEPARATION
+
+Dalam satu schematic sheet, pertahankan pemisahan electrical domain.
+
+Identifikasi:
+
+- AC mains domain.
+- Protected AC domain.
+- Switched AC domain.
+- DC power domain.
+- 5 V logic domain.
+- 3.3 V logic domain.
+- Sensor measurement domain.
+- Communication domain.
+- Actuator control domain.
+- Relay contact domain.
+- Protective earth domain apabila tersedia.
+- Isolated domain apabila tersedia.
+
+Gunakan visual boundary dan annotation yang jelas.
+
+Jangan membuat graphical boundary seolah-olah merupakan bukti electrical isolation.
+
+Isolation relationship harus berasal dari desain dan datasheet.
+
+Jangan menggabungkan ground atau neutral karena berada dalam satu halaman.
+
+Jangan membuat unintended connection pada wire crossing.
+
+---
+
+## 31. UNKNOWN AND UNRESOLVED CONNECTION POLICY
+
+Apabila terdapat koneksi yang belum terverifikasi, jangan menyambungkannya secara spekulatif.
+
+Gunakan status:
+
+- VERIFIED.
+- PCB-DERIVED.
+- SCHEMATIC-VERIFIED.
+- DATASHEET-VERIFIED.
+- FIRMWARE-VERIFIED.
+- DOCUMENTED-EXTERNAL.
+- UNKNOWN.
+- CONFLICT.
+- HOLD.
+
+Untuk unresolved interface, gunakan:
+
+- Open endpoint.
+- Engineering callout.
+- Unresolved connection ID.
+- Native symbol atau boundary yang sesuai.
+- Annotation yang menyatakan informasi belum tersedia.
+
+Jangan membuat dashed line unresolved sebagai native electrical wire apabila koneksinya belum terbukti.
+
+Jangan menambahkan NC marker hanya karena koneksinya belum diketahui.
+
+Bedakan intentional no-connect dengan unknown connection.
+
+Sediakan unresolved connection register dalam halaman PDF utama, atau ringkasan yang lengkap dengan issue identifier apabila ruang sangat terbatas.
+
+Dokumen pendukung dapat berisi penjelasan yang lebih panjang, tetapi schematic utama harus tetap menunjukkan lokasi masalahnya.
+
+---
+
+## 32. SYSTEMATIC LAYOUT PLANNING
+
+Sebelum menempatkan komponen pada EasyEDA, buat layout plan berbasis data.
+
+Jangan menempatkan komponen secara acak.
+
+Gunakan struktur berikut sebagai titik awal:
+
+- Area kiri: input listrik dan input pengguna.
+- Area kiri atas: rangkaian proteksi AC.
+- Area atas: power conversion dan DC distribution.
+- Area tengah kiri: rangkaian pengukuran.
+- Area tengah: ESP32 dan Carrier Board.
+- Area tengah kanan: logic interface dan actuator driver.
+- Area kanan: relay module dan output interface.
+- Area bawah: external connector, ground distribution, cable annotation, dan engineering notes.
+
+Susunan tersebut boleh disesuaikan agar sesuai dengan topologi aktual.
+
+Prioritaskan keterbacaan dan konektivitas dibandingkan kepatuhan terhadap posisi yang kaku.
+
+Jangan memaksa suatu komponen berada pada area tertentu apabila membuat jalur wire menjadi tidak masuk akal.
+
+Buat layout dengan aliran daya dan sinyal yang mudah diikuti.
+
+---
+
+## 33. AUTOMATED SCHEMATIC LAYOUT ENGINE
+
+Gunakan deterministic layout algorithm apabila memungkinkan.
+
+Tahapan layout:
+
+1. Build component connectivity graph.
+
+2. Identify functional clusters.
+
+3. Identify high-connectivity components.
+
+4. Identify power sources.
+
+5. Identify controller nodes.
+
+6. Identify sensor nodes.
+
+7. Identify actuator nodes.
+
+8. Identify external connectors.
+
+9. Determine preferred signal flow.
+
+10. Assign functional group boundaries.
+
+11. Determine component placement.
+
+12. Determine pin orientation.
+
+13. Reserve wiring corridors.
+
+14. Route electrical wires.
+
+15. Place junctions.
+
+16. Place net labels.
+
+17. Place component labels.
+
+18. Place connector annotations.
+
+19. Detect collisions.
+
+20. Improve layout.
+
+21. Validate electrical connectivity.
+
+22. Render preview.
+
+23. Repeat apabila ditemukan visual defects.
+
+Gunakan NetworkX, Shapely, atau library lain untuk membantu analisis.
+
+Gunakan EasyEDA native API atau MCP untuk mengeksekusi object placement yang sebenarnya.
+
+Jangan menjadikan output graph layout sebagai final electrical schematic.
+
+---
+
+## 34. WIRE ROUTING REQUIREMENTS
+
+Seluruh wire harus disusun secara profesional.
+
+Gunakan orthogonal routing.
+
+Prioritaskan horizontal dan vertical wire segments.
+
+Hindari diagonal wire yang tidak diperlukan.
+
+Periksa:
+
+- Wire crossing.
+- Wire overlap.
+- Wire through component.
+- Wire through text.
+- Wire through title block.
+- Wire through unrelated pin.
+- Wire congestion.
+- Ambiguous junction.
+- Floating endpoint.
+- Unnecessary backtracking.
+- Excessive bends.
+
+Gunakan wiring corridor di antara functional group.
+
+Berikan jarak yang cukup antara parallel wire.
+
+Pastikan pin endpoints berada pada schematic grid yang benar.
+
+Jangan membuat wire yang secara visual mendekati pin tetapi tidak benar-benar snap pada pin anchor.
+
+Jika direct wire terlalu panjang atau menimbulkan kepadatan yang tidak dapat diterima, gunakan net label yang terverifikasi beserta cross-reference yang jelas.
+
+---
+
+## 35. JUNCTION AND CROSSING CONVENTIONS
+
+Gunakan junction yang jelas ketika beberapa wire benar-benar terhubung.
+
+Jangan menganggap dua wire yang berpotongan secara visual pasti terhubung.
+
+Jangan menganggap dua wire yang berpotongan secara visual pasti tidak terhubung.
+
+Gunakan konvensi sesuai schematic editor.
+
+Periksa exported netlist untuk membuktikan connectivity.
+
+Pastikan:
+
+- T-junction benar.
+- Branch connection benar.
+- Cross-intersection tidak ambigu.
+- Floating wire tidak ada kecuali intentionally unresolved.
+- Electrical pin connection benar.
+- Tidak ada accidental short akibat wire crossing.
+
+Jangan menyatakan drawing benar hanya berdasarkan visual appearance.
+
+---
+
+## 36. SINGLE LARGE CANVAS REQUIREMENT
+
+Jangan membatasi keseluruhan schematic pada ukuran A4 jika informasi menjadi tidak terbaca.
+
+Saya lebih memilih satu canvas yang besar dan dapat diperbesar daripada beberapa halaman terpisah.
+
+Evaluasi ukuran berikut:
+
+- A3 landscape.
+- A2 landscape.
+- A1 landscape.
+- A0 landscape.
+- Custom large-format drawing.
+
+Gunakan A0 landscape sebagai initial target apabila kompleksitas memerlukannya.
+
+A0 landscape memiliki ukuran nominal:
+
+1189 × 841 mm.
+
+Jika A0 tidak cukup, gunakan custom page size yang lebih besar apabila didukung oleh toolchain.
+
+Jika A1 sudah cukup untuk menampilkan seluruh rangkaian dengan jelas, penggunaan A1 diperbolehkan.
+
+Jangan memilih ukuran berdasarkan estetika semata.
+
+Tentukan ukuran berdasarkan:
+
+- Jumlah komponen.
+- Jumlah pin.
+- Jumlah konektor.
+- Jumlah wire.
+- Kepadatan annotation.
+- Minimum text size.
+- Functional grouping.
+- Required wiring corridor.
+- Editor canvas limitations.
+- Export limitations.
+
+Jangan memecah schematic menjadi beberapa sheet hanya untuk menghindari penggunaan canvas besar.
+
+Jika EasyEDA memiliki batas ukuran tertentu, verifikasi batas aktual dan sesuaikan layout dalam satu sheet.
+
+Jika satu sheet secara teknis tidak dapat dicapai, laporkan blocker dengan bukti.
+
+Jangan diam-diam kembali menggunakan multi-sheet schematic.
+
+---
+
+## 37. PROFESSIONAL ENGINEERING DRAWING STYLE
+
+Seluruh schematic harus memiliki tampilan seperti gambar teknik elektronik profesional.
+
+Gunakan prinsip yang relevan dari:
+
+- IEC 60617.
+- IEC 61082-1.
+- ISO 128.
+- ISO 5457.
+- ISO 7200.
+
+Verifikasi relevansi dan isi standar melalui sumber yang tersedia.
+
+Jangan mengklaim formal compliance tanpa pemeriksaan yang memadai.
+
+Gunakan:
+
+- Background putih.
+- Electrical symbols yang konsisten.
+- Technical linework.
+- Orthogonal wires.
+- Reference designator.
+- Component value.
+- Pin number.
+- Pin label.
+- Net name.
+- Junction dot.
+- Connector symbols.
+- Functional boundaries.
+- Electrical domain labels.
+- Drawing grid.
+- Title block.
+- Revision information.
+- Engineering notes.
+
+Hindari:
+
+- Gaya poster marketing.
+- UI website.
+- Dashboard.
+- Decorative cards.
+- Gradient.
+- Shadow.
+- Cartoon.
+- Artificial texture.
+- Photorealistic rendering.
+- Decorative arrows yang tidak memiliki fungsi engineering.
+
+---
+
+## 38. COMPONENT SYMBOL REQUIREMENTS
+
+Gunakan simbol elektronik yang tepat.
+
+Resistor harus menggunakan resistor symbol.
+
+Capacitor harus menggunakan capacitor symbol.
+
+Polarized capacitor harus memiliki polarity marking.
+
+Diode harus menggunakan simbol diode yang benar.
+
+MOSFET harus menggunakan simbol yang sesuai dengan device type.
+
+Fuse harus menggunakan fuse symbol.
+
+Switch harus menggunakan switch symbol.
+
+Connector harus memiliki pin yang jelas.
+
+IC harus memiliki pin yang sesuai dengan datasheet.
+
+Power supply module harus memiliki interface input dan output yang benar.
+
+Jangan mengganti seluruh komponen dengan rectangular blocks.
+
+Rectangular module symbol hanya diperbolehkan untuk modul atau IC yang memang direpresentasikan melalui interface pin.
+
+Jika custom symbol dibutuhkan, buat sebagai native EasyEDA symbol.
+
+---
+
+## 39. COMPONENT LABEL COMPLETENESS
+
+Untuk setiap komponen, tampilkan informasi yang relevan:
+
+- Reference designator.
+- Component value.
+- Component name.
+- Part number apabila diperlukan.
+- Pin number.
+- Pin name apabila tersedia.
+- Electrical polarity apabila relevan.
+- Board membership.
+
+Contoh:
+
+- R1 — 1 kΩ.
+- C1 — 100 µF.
+- U9 — model IC aktual.
+- Q1 — model MOSFET aktual.
+
+Contoh di atas tidak menggantikan hasil verifikasi source.
+
+Informasi procurement yang sangat panjang dapat ditempatkan dalam supporting BOM.
+
+Jangan menghilangkan reference designator dan value dari master schematic.
+
+Jangan menggunakan font yang terlalu kecil hanya agar seluruh komponen muat.
+
+---
+
+## 40. CONNECTOR AND PINOUT REQUIREMENTS
+
+Setiap konektor wajib memperlihatkan seluruh pin yang relevan.
+
+Untuk setiap pin tampilkan:
+
+- Pin number.
+- Pin name.
+- Net name.
+- Connection direction apabila relevan.
+- Destination.
+
+Gunakan graphical orientation marker apabila dibutuhkan.
+
+Untuk konektor yang dapat menyebabkan kesalahan wiring, tampilkan connector identification atau mini pinout detail dalam halaman yang sama.
+
+Bedakan schematic symbol pin order dari physical connector view.
+
+Jangan menganggap urutan visual pin pada schematic selalu sama dengan urutan pin fisik connector.
+
+Jika menampilkan mating face view, beri label.
+
+Jika menampilkan wire-entry view, beri label.
+
+---
+
+## 41. COLOR AND LINE CONVENTIONS
+
+Gunakan color coding secara terbatas.
+
+Color coding dapat membedakan:
+
+- AC power domain.
+- DC power domain.
+- Ground.
+- Communication.
+- Analog signal.
+- Digital signal.
+- Actuator control.
+- External physical wiring.
+- Engineering annotations.
+
+Jangan menggunakan warna sebagai satu-satunya pembeda.
+
+Pastikan drawing tetap dapat dibaca dalam monochrome.
+
+Buat legend pada halaman yang sama.
+
+Jelaskan bahwa warna engineering wire tidak otomatis merupakan warna kabel fisik aktual.
+
+Gunakan actual wire color hanya apabila telah diverifikasi.
+
+Buat satu monochrome variant apabila memungkinkan.
+
+Baik color maupun monochrome variant harus tetap satu halaman.
+
+---
+
+## 42. TITLE BLOCK AND DRAWING IDENTIFICATION
+
+Setiap output schematic utama harus memiliki satu title block.
+
+Title block minimal memuat:
+
+- Project name.
+- Drawing title.
+- Drawing number.
+- Hardware revision.
+- Documentation revision.
+- Drawing sheet size.
+- Sheet number.
+- Total sheet count.
+- Source project.
+- Date generated.
+- Verification status.
+- Engineering notes.
+- Scale notation.
+
+Gunakan:
+
+`SHEET 1 OF 1`
+
+Jangan menggunakan sheet numbering yang menunjukkan adanya halaman lanjutan.
+
+Untuk schematic yang tidak memiliki dimensi geometris fisik, gunakan notation NOT TO SCALE apabila sesuai.
+
+Jangan membuat approval stamp atau tanda tangan engineer fiktif.
+
+---
+
+## 43. SINGLE-PAGE ENGINEERING NOTES
+
+Sediakan area engineering notes pada halaman utama.
+
+Informasi minimum:
+
+- Hardware revision.
+- Board identification.
+- Electrical domain identification.
+- Wire convention.
+- Junction convention.
+- Net label convention.
+- Reference designator convention.
+- Unresolved connection convention.
+- Verification status.
+- Safety-related notes.
+- Source documentation reference.
+
+Jika terdapat unresolved connection, beri issue ID pada schematic.
+
+Jangan menyembunyikan unresolved issues hanya dalam file Markdown.
+
+Pengguna yang hanya membuka PDF harus tetap mengetahui jika ada koneksi yang belum dapat digunakan sebagai acuan perakitan.
+
+---
+
+## 44. PDF EXPORT REQUIREMENTS
+
+Buat PDF vector utama dengan nama:
+
+`SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.pdf`
+
+Persyaratan:
+
+- Tepat satu halaman.
+- Seluruh schematic termuat.
+- Background putih.
+- Vector-based linework.
+- High-quality symbols.
+- Text yang jelas.
+- Tidak terpotong.
+- Tidak buram.
+- Tidak berbasis screenshot.
+- Tidak berupa kolase.
+- Tidak berupa raster image yang diperbesar.
+- Dapat diperbesar tanpa kehilangan ketajaman linework.
+- Print-ready.
+- Page dimension benar.
+- Title block tersedia.
+- Sheet 1 of 1.
+
+Prioritaskan export langsung dari native EasyEDA schematic.
+
+Jika perlu post-processing PDF, gunakan proses yang mempertahankan seluruh vector geometry.
+
+Jangan mengubah topologi atau posisi koneksi melalui PDF post-processing.
+
+Jangan membuat PDF dari PNG apabila vector export tersedia.
+
+Jika text dapat dipertahankan sebagai searchable text, gunakan kemampuan tersebut.
+
+Lakukan automated page count validation.
+
+Hasil wajib:
+
+`page_count == 1`
+
+Jika page count lebih dari satu, output harus dinyatakan FAIL dan diperbaiki.
+
+---
+
+## 45. SVG EXPORT REQUIREMENTS
+
+Buat:
+
+`SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.svg`
+
+Persyaratan:
+
+- Satu SVG berisi seluruh skematik.
+- Vector geometry.
+- Valid XML.
+- Correct viewBox.
+- Seluruh komponen tersedia.
+- Seluruh wire tersedia.
+- Seluruh label tersedia.
+- Tidak ada objek yang terpotong.
+- Tidak ada broken external asset.
+- Dapat diperbesar.
+- Dapat dibuka dengan vector graphics editor.
+
+Jika SVG dihasilkan dari PDF vector, pastikan conversion tidak menghilangkan elemen.
+
+Jika menggunakan Inkscape untuk annotation tambahan, pertahankan konektivitas visual yang berasal dari native schematic.
+
+Jangan mengklaim SVG sebagai native EasyEDA project.
+
+---
+
+## 46. PNG EXPORT REQUIREMENTS
+
+Buat:
+
+`SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.png`
+
+PNG harus berasal dari vector schematic asli.
+
+Jangan menggunakan AI upscaling.
+
+Jika menggunakan A0 landscape:
+
+- 300 DPI menghasilkan sekitar 14.043 × 9.933 pixel.
+- 150 DPI menghasilkan sekitar 7.022 × 4.967 pixel.
+
+Gunakan resolusi tinggi yang masih dapat diproses dengan stabil oleh environment.
+
+Prioritaskan 300 DPI apabila resource memungkinkan.
+
+Jika memory limitation membuat ukuran tersebut tidak dapat diproses, gunakan tile-based rendering atau metode export yang mempertahankan kualitas, kemudian gabungkan menjadi satu PNG final.
+
+Jangan memecah deliverable PNG utama menjadi beberapa gambar terpisah.
+
+Preview beresolusi lebih rendah diperbolehkan sebagai file tambahan.
+
+File utama tetap harus memperlihatkan seluruh schematic.
+
+---
+
+## 47. NATIVE EASYEDA PROJECT REQUIREMENTS
+
+Buat project baru dengan nama yang jelas:
+
+`SMART_PLUG_UNIFIED_SINGLE_SHEET`
+
+Gunakan format native EasyEDA Pro yang benar-benar didukung oleh editor.
+
+Format native harus ditentukan berdasarkan official documentation dan actual export.
+
+Jangan mengarang format file.
+
+Project harus memiliki:
+
+- Satu schematic document.
+- Satu schematic sheet.
+- Native symbols.
+- Native pins.
+- Native wires.
+- Native junctions.
+- Native net labels.
+- Native component properties.
+- Native project metadata.
+- Custom symbols yang diperlukan.
+
+Pengguna harus dapat:
+
+- Membuka project.
+- Memperbesar canvas.
+- Memperkecil canvas.
+- Menggeser area pandang.
+- Memilih komponen.
+- Memindahkan komponen.
+- Memeriksa pin.
+- Memeriksa net.
+- Mengubah wire.
+- Melakukan electrical inspection.
+- Mengekspor schematic.
+- Menjalankan pemeriksaan yang tersedia.
+
+Jangan mengunci seluruh rangkaian menjadi satu imported image atau graphical object.
+
+Jangan membuat project yang hanya dapat dilihat tetapi tidak dapat diedit.
+
+---
+
+## 48. NATIVE PROJECT PORTABILITY
+
+Simpan native EasyEDA project pada filesystem.
+
+Jangan mengandalkan cloud project sebagai satu-satunya deliverable.
+
+Jika native project membutuhkan:
+
+- Custom component library.
+- Custom symbol library.
+- External project resource.
+- Specific EasyEDA version.
+- Extension.
+
+Sertakan dependency yang dapat disertakan secara sah, atau dokumentasikan requirement tersebut.
+
+Periksa apakah project dapat dibuka pada lokasi filesystem berbeda.
+
+Jika memungkinkan, lakukan import atau reopen dari clean project environment.
+
+Jangan menggunakan project yang hanya bekerja karena cache editor pada komputer pembuat.
+
+---
+
+## 49. NATIVE PROJECT SAVE AND REOPEN TEST
+
+Setelah schematic selesai, lakukan:
+
+1. Save project.
+
+2. Export native project.
+
+3. Close project.
+
+4. Reopen exported native project.
+
+5. Inspect schematic document count.
+
+6. Inspect schematic sheet count.
+
+7. Inspect symbol count.
+
+8. Inspect electrical pin count.
+
+9. Inspect native wire count.
+
+10. Inspect junction count.
+
+11. Export netlist.
+
+12. Compare netlist sebelum dan sesudah reopen.
+
+13. Render entire schematic.
+
+14. Export PDF.
+
+15. Verify PDF page count.
+
+16. Inspect editor screenshot atau schematic preview jika tersedia.
+
+17. Verify object editability pada salinan pengujian.
+
+Hasil minimum:
+
+- Native project opens successfully.
+- Schematic document count = 1.
+- Schematic sheet count = 1.
+- PDF page count = 1.
+- Native electrical connectivity retained.
+- Custom symbols available.
+- No unexpected missing components.
+- No unexpected missing nets.
+
+Jangan mengubah source project untuk melakukan editability test.
+
+Gunakan copy apabila perlu.
+
+---
+
+## 50. PDF AND EASYEDA EQUIVALENCE
+
+PDF utama dan native EasyEDA project harus merepresentasikan rangkaian yang sama.
+
+Jangan membuat PDF versi lengkap tetapi EasyEDA versi sederhana.
+
+Jangan membuat EasyEDA versi lengkap tetapi PDF hanya berupa overview.
+
+Pastikan:
+
+- Component count konsisten.
+- Component reference konsisten.
+- Pin numbering konsisten.
+- Net name konsisten.
+- Electrical connection konsisten.
+- External wiring konsisten.
+- Board boundary konsisten.
+- Unresolved issue annotation konsisten.
+
+Utamakan menghasilkan PDF langsung dari native schematic yang telah divalidasi.
+
+Jika menggunakan layout post-processing, periksa bahwa tidak ada perubahan representasi electrical topology.
+
+---
+
+## 51. GRAPH-BASED CONNECTIVITY VALIDATION
+
+Bangun canonical electrical connectivity graph.
+
+Gunakan identitas endpoint unik.
+
+Contoh:
+
+`BOARD_ID:COMPONENT_REFERENCE:PIN_NUMBER`
+
+Untuk setiap electrical net, identifikasi seluruh endpoint yang menjadi anggota net tersebut.
+
+Lakukan comparison terhadap:
+
+- Original PCB connectivity.
+- Original schematic connectivity.
+- Previous multi-sheet schematic connectivity.
+- Canonical system connectivity.
+- Unified single-sheet EasyEDA netlist.
+
+Jangan hanya membandingkan nama net.
+
+Dua net dengan nama berbeda dapat merepresentasikan kelompok endpoint yang sama.
+
+Dua net dengan nama sama dapat merepresentasikan kelompok endpoint yang berbeda.
+
+Bandingkan actual endpoint sets.
+
+Deteksi:
+
+- Missing component.
+- Missing pin.
+- Missing net.
+- Missing connection.
+- Unexpected connection.
+- Extra component.
+- Duplicate component.
+- Extra net.
+- Merged net.
+- Split net.
+- Incorrect pin mapping.
+- Accidental short.
+- Floating connection.
+- Incorrect inter-board connection.
+- Incorrect sensor connection.
+- Incorrect actuator connection.
+- Incorrect power connection.
+- Incorrect ground merge.
+- Isolation boundary violation.
+
+Target utama adalah preservation of verified electrical topology.
+
+---
+
+## 52. MULTI-SHEET TO SINGLE-SHEET EQUIVALENCE TEST
+
+Jika terdapat multi-sheet schematic sebelumnya, lakukan formal equivalence check.
+
+Buat dua dataset:
+
+### Dataset A
+
+Verified electrical connectivity dari schematic sebelumnya.
+
+### Dataset B
+
+Electrical connectivity dari unified single-sheet schematic.
+
+Normalisasi:
+
+- Reference designator.
+- Board namespace.
+- Multi-unit component identity.
+- Cross-sheet port identity.
+- Hierarchical net scope.
+- Net aliases.
+- Pin identifiers.
+
+Bandingkan seluruh verified endpoint groups.
+
+Target:
+
+- Tidak ada verified connection yang hilang.
+- Tidak ada verified component yang hilang.
+- Tidak ada verified pin yang hilang.
+- Tidak ada unexpected electrical connection.
+- Tidak ada unintended domain merge.
+- Tidak ada false duplicate device.
+
+Jika ditemukan perbedaan, jangan langsung mengubah Dataset A atau B untuk memaksakan kecocokan.
+
+Identifikasi apakah perbedaan berasal dari:
+
+- Error pada dokumentasi sebelumnya.
+- Error pada source schematic.
+- Error pada flattening.
+- Error pada symbol mapping.
+- Error pada wire creation.
+- Error pada EasyEDA net scope.
+- Error pada original reference mapping.
+- Unresolved external connection.
+
+Dokumentasikan seluruh perbedaan.
+
+---
+
+## 53. ERC AND ENGINEERING VALIDATION
+
+Jalankan Electrical Rule Check apabila didukung oleh tool yang digunakan.
+
+Periksa:
+
+- Unconnected pin.
+- Duplicate reference.
+- Incorrect electrical pin type.
+- Output conflict.
+- Power source conflict.
+- Floating net.
+- Unresolved connection.
+- Invalid junction.
+- Incorrect net label.
+- Other available diagnostics.
+
+Jangan menghapus warning secara spekulatif.
+
+Jangan membuat no-connect marker untuk menyembunyikan masalah.
+
+Jangan mengganti electrical pin type hanya agar ERC PASS.
+
+Jika ERC tidak dapat dijalankan, nyatakan NOT EXECUTED dan gunakan independent connectivity checks.
+
+Jangan mengarang hasil ERC.
+
+Jangan menganggap ERC PASS sebagai sertifikasi keamanan listrik.
+
+---
+
+## 54. VISUAL QUALITY ASSURANCE
+
+Render seluruh single-sheet schematic.
+
+Karena schematic berukuran besar, lakukan dua jenis inspection.
+
+### Full-canvas inspection
+
+Periksa:
+
+- Overall composition.
+- Functional grouping.
+- Signal flow.
+- Power flow.
+- PCB boundaries.
+- Wire congestion.
+- Overall balance.
+- Title block.
+- Drawing margins.
+- Page clipping.
+
+### Detailed tile inspection
+
+Bagi preview secara sementara menjadi area inspeksi.
+
+Periksa setiap area dalam resolusi tinggi.
+
+Lakukan pemeriksaan terhadap:
+
+- Component reference.
+- Component value.
+- Pin number.
+- Pin name.
+- Wire endpoint.
+- Junction.
+- Net label.
+- Connector.
+- Wire ID.
+- Engineering annotation.
+- Unresolved marker.
+- Text collision.
+
+Tile hanya digunakan untuk QA internal.
+
+Jangan menjadikan tile sebagai pengganti single-page deliverable.
+
+Jika visual inspection tidak dapat dilakukan karena model tidak memiliki kemampuan melihat gambar, laporkan keterbatasan.
+
+Gunakan automated geometric checks.
+
+Jangan mengklaim telah memeriksa gambar jika sebenarnya belum.
+
+---
+
+## 55. COLLISION DETECTION
+
+Buat automated layout validation apabila memungkinkan.
+
+Deteksi:
+
+- Symbol overlap.
+- Component label overlap.
+- Pin label overlap.
+- Wire-to-text overlap.
+- Wire-to-symbol collision.
+- Off-canvas object.
+- Off-page object.
+- Title block collision.
+- Unreadable annotation.
+- Excessive wire crossing.
+- Ambiguous leader line.
+- Overlapping functional labels.
+
+Jika ditemukan collision:
+
+1. Identifikasi affected objects.
+2. Reposition component atau label.
+3. Re-route wire.
+4. Revalidate electrical connectivity.
+5. Regenerate preview.
+6. Re-run visual checks.
+
+Jangan memperbaiki visual collision dengan menghapus informasi.
+
+---
+
+## 56. READABILITY REQUIREMENT
+
+Saya harus dapat membuka file PDF dan memperbesar bagian mana pun untuk mengetahui detail rangkaian.
+
+Pastikan:
+
+- Reference designator terbaca.
+- Component value terbaca.
+- Pin number terbaca.
+- Pin name terbaca.
+- Wire ID terbaca.
+- Connector label terbaca.
+- Net label terbaca.
+- Functional boundary terbaca.
+- Engineering notes terbaca.
+
+Gunakan ukuran teks engineering yang wajar pada ukuran kertas target.
+
+Gunakan sekitar 2.5 mm atau lebih untuk label penting sebagai target awal, lalu sesuaikan berdasarkan actual rendered readability.
+
+Jangan memperkecil font secara ekstrem untuk memaksa schematic muat pada ukuran kertas tertentu.
+
+Perbesar canvas atau halaman PDF jika diperlukan dan didukung.
+
+Prioritaskan keterbacaan dibandingkan ukuran file yang kecil.
+
+---
+
+## 57. SAFETY-CRITICAL DOCUMENTATION
+
+Project Smart Plug melibatkan tegangan listrik PLN.
+
+Dokumentasi harus mempertahankan pemisahan domain listrik.
+
+Identifikasi:
+
+- Mains-related circuit.
+- Low-voltage circuit.
+- Isolation boundary.
+- Protection devices.
+- Ground domain.
+- Protective earth apabila tersedia.
+- Safety-critical connectors.
+- Safety-critical unresolved connections.
+- Relevant component rating uncertainties.
+
+Jangan menentukan koneksi mains berdasarkan asumsi.
+
+Jangan memberikan approval energization.
+
+Jangan memberikan prosedur probing rangkaian mains bertegangan kepada pengguna awam.
+
+Jangan menyatakan perangkat aman hanya karena schematic lengkap.
+
+Jika terdapat masalah kritis, beri annotation:
+
+HOLD — QUALIFIED ELECTRICAL ENGINEERING REVIEW REQUIRED.
+
+Tetap hasilkan dokumentasi yang dapat dibuat secara akurat.
+
+Namun, jangan menyatakan schematic siap digunakan untuk perakitan apabila koneksi yang berpengaruh terhadap keselamatan masih belum terverifikasi.
+
+---
+
+## 58. AUTOMATION AND REPRODUCIBILITY
+
+Buat pipeline yang memungkinkan unified schematic dihasilkan ulang apabila project diperbarui.
+
+Pisahkan fungsi:
+
+- Source discovery.
+- Source checksum.
+- PCB parsing.
+- Schematic parsing.
+- Firmware parsing.
+- Connectivity extraction.
+- Reference normalization.
+- Hierarchy flattening.
+- Component deduplication.
+- Layout planning.
+- Native symbol placement.
+- Native wire creation.
+- Netlist export.
+- Connectivity validation.
+- Drawing export.
+- PDF validation.
+- Visual QA.
+- Final report.
+
+Gunakan configuration files untuk:
+
+- Input source paths.
+- Output directory.
+- EasyEDA target version.
+- Page size.
+- Canvas size.
+- Drawing style.
+- Component grouping.
+- Reference mapping.
+- Annotation style.
+- Export resolution.
+
+Jangan hardcode konektivitas apabila dapat diperoleh dari canonical model.
+
+Buat script regeneration yang dapat dijalankan kembali.
+
+---
+
+## 59. MULTI-AGENT ORCHESTRATION
+
+Jika Orca dan OpenCode mendukung subagent, gunakan pembagian kerja.
+
+### Agent A — Source Audit
+
+Menentukan source files, revision, dan source integrity.
+
+### Agent B — Connectivity Extraction
+
+Mengekstrak component, pin, pad, dan net.
+
+### Agent C — Electrical Integration
+
+Membangun system connectivity dan hubungan antar-subsystem.
+
+### Agent D — Schematic Flattening
+
+Mengubah multi-sheet atau hierarchical schematic menjadi single-sheet representation.
+
+### Agent E — EasyEDA Automation
+
+Mengelola MCP, CLI, native symbols, native wires, dan project saving.
+
+### Agent F — Layout Engineering
+
+Mengatur component placement, wiring corridor, dan readability.
+
+### Agent G — Static Drawing Export
+
+Menghasilkan PDF satu halaman, SVG, dan PNG.
+
+### Agent H — Independent QA
+
+Memeriksa equivalence, source integrity, native project, PDF page count, dan visual quality.
+
+### Main Orchestrator
+
+Memastikan seluruh agent menggunakan canonical connectivity model yang sama.
+
+Gunakan single-writer policy untuk native EasyEDA project.
+
+Jangan membiarkan beberapa agent memodifikasi project EasyEDA yang sama secara bersamaan.
+
+Jangan mengklaim multi-agent execution apabila environment tidak mendukungnya.
+
+---
+
+## 60. REQUIRED OUTPUT DIRECTORY
+
+Buat folder:
+
+`unified-system-schematic/`
+
+Gunakan struktur berikut:
+
+    unified-system-schematic/
+    |
+    |-- 00_README/
+    |   |-- START_HERE.md
+    |   |-- SOURCE_MANIFEST.json
+    |   |-- TOOLCHAIN_REPORT.md
+    |   |-- DRAWING_STATUS.md
+    |
+    |-- 01_MASTER_DRAWING/
+    |   |-- SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.pdf
+    |   |-- SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.svg
+    |   |-- SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.png
+    |   |-- SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC_PREVIEW.png
+    |
+    |-- 02_EASYEDA_NATIVE/
+    |   |-- SMART_PLUG_UNIFIED_SINGLE_SHEET native project
+    |   |-- CUSTOM_SYMBOLS/
+    |   |-- REQUIRED_LIBRARIES/
+    |   |-- EXPORTED_NETLIST/
+    |   |-- OPENING_INSTRUCTIONS.md
+    |
+    |-- 03_CONNECTIVITY_DATA/
+    |   |-- CANONICAL_CONNECTIVITY.json
+    |   |-- COMPONENT_REGISTRY.json
+    |   |-- PIN_REGISTRY.json
+    |   |-- NET_REGISTRY.json
+    |   |-- CONNECTOR_REGISTRY.json
+    |   |-- CABLE_REGISTRY.json
+    |   |-- REFERENCE_MAPPING.csv
+    |   |-- WIRE_SCHEDULE.csv
+    |
+    |-- 04_VALIDATION/
+    |   |-- VALIDATION_REPORT.md
+    |   |-- VALIDATION_RESULTS.json
+    |   |-- NETLIST_COMPARISON.csv
+    |   |-- SINGLE_SHEET_EQUIVALENCE.json
+    |   |-- PDF_PAGE_COUNT.json
+    |   |-- EASYEDA_REOPEN_REPORT.md
+    |   |-- ENGINEERING_ISSUES.csv
+    |   |-- ERC_REPORT/
+    |   |-- VISUAL_QA/
+    |
+    |-- 05_AUTOMATION/
+    |   |-- scripts/
+    |   |-- config/
+    |   |-- tests/
+    |   |-- REGENERATE.md
+
+Supporting files diperbolehkan.
+
+Namun, jangan membuat beberapa master schematic PDF atau beberapa schematic sheet sebagai pengganti deliverable utama.
+
+File master PDF hanya boleh memiliki satu halaman.
+
+Native project utama hanya boleh memiliki satu schematic sheet.
+
+---
+
+## 61. AUTOMATED ACCEPTANCE TESTS
+
+Buat automated acceptance tests.
+
+### TEST-001 — PDF page count
+
+Expected result:
+
+`PDF_PAGE_COUNT == 1`
+
+### TEST-002 — Native EasyEDA sheet count
+
+Expected result:
+
+`EASYEDA_SCHEMATIC_SHEET_COUNT == 1`
+
+### TEST-003 — Native EasyEDA document count
+
+Expected result:
+
+`EASYEDA_SCHEMATIC_DOCUMENT_COUNT == 1`
+
+### TEST-004 — Component coverage
+
+Expected result:
+
+100% verified electrical components represented.
+
+### TEST-005 — Pin coverage
+
+Expected result:
+
+100% relevant source pins classified.
+
+### TEST-006 — Internal PCB connectivity
+
+Expected result:
+
+100% verified internal PCB connectivity retained.
+
+### TEST-007 — External wiring coverage
+
+Expected result:
+
+All verified external connections represented.
+
+All unresolved external connections explicitly identified.
+
+### TEST-008 — Component identity preservation
+
+Expected result:
+
+All original physical component identities preserved.
+
+### TEST-009 — No unintended duplicate components
+
+Expected result:
+
+Zero unexpected duplicate physical components.
+
+### TEST-010 — No missing verified connections
+
+Expected result:
+
+Zero missing verified connections.
+
+### TEST-011 — No unexpected connections
+
+Expected result:
+
+Zero undocumented electrical connections.
+
+### TEST-012 — No accidental domain merge
+
+Expected result:
+
+Zero unintended electrical domain merges.
+
+### TEST-013 — Native electrical object validation
+
+Expected result:
+
+All intended electrical connections are represented by valid native electrical objects.
+
+### TEST-014 — Project reopen
+
+Expected result:
+
+Native EasyEDA project opens successfully.
+
+### TEST-015 — Netlist equivalence after reopen
+
+Expected result:
+
+Electrical topology remains unchanged after reopening.
+
+### TEST-016 — PDF drawing coverage
+
+Expected result:
+
+All required schematic objects represented in the single-page PDF.
+
+### TEST-017 — Visual readability
+
+Expected result:
+
+No critical unreadable pin, reference, value, or connection.
+
+### TEST-018 — Drawing clipping
+
+Expected result:
+
+No critical object outside the final page boundary.
+
+### TEST-019 — SVG integrity
+
+Expected result:
+
+Valid vector document.
+
+### TEST-020 — PNG integrity
+
+Expected result:
+
+Valid full-schematic image with sufficient resolution.
+
+### TEST-021 — Source integrity
+
+Expected result:
+
+Source PCB and original source files unchanged.
+
+### TEST-022 — Safety issue transparency
+
+Expected result:
+
+All unresolved critical issues documented.
+
+### TEST-023 — PDF and EasyEDA equivalence
+
+Expected result:
+
+PDF and EasyEDA represent the same verified system schematic.
+
+### TEST-024 — No visual collage
+
+Expected result:
+
+Master schematic is generated from a unified electrical model, not assembled from disconnected schematic images.
+
+---
+
+## 62. VALIDATION SCORECARD
+
+Buat validation scorecard berdasarkan hasil aktual.
+
+Gunakan status:
+
+- PASS.
+- FAIL.
+- HOLD.
+- NOT VERIFIED.
+- NOT EXECUTED.
+- NOT APPLICABLE.
+
+Scorecard minimal mencakup:
+
+| Validation | Target |
+|---|---|
+| PDF page count | Exactly 1 |
+| EasyEDA schematic sheet count | Exactly 1 |
+| EasyEDA schematic document count | Exactly 1 |
+| Native electrical connectivity | Verified |
+| Component coverage | 100% classified |
+| Internal net coverage | 100% verified connectivity |
+| External connection coverage | All verified connections |
+| Unknown connection transparency | Complete |
+| Reference mapping | Complete |
+| Unexpected electrical connection | Zero |
+| Unexpected duplicate component | Zero |
+| Netlist equivalence | Verified |
+| Native project reopen | Successful |
+| PDF vector integrity | Valid |
+| SVG integrity | Valid |
+| PNG integrity | Valid |
+| Visual clipping | None |
+| Critical label collision | None |
+| Source integrity | Unchanged |
+| Engineering safety status | Documented |
+
+Jangan mengisi PASS secara otomatis.
+
+Setiap hasil harus memiliki evidence.
+
+Jika terdapat blocker, jelaskan penyebab dan affected deliverable.
+
+---
+
+## 63. ITERATIVE IMPROVEMENT
+
+Jangan menerima hasil pertama apabila kualitas belum memenuhi persyaratan.
+
+Gunakan loop:
+
+GENERATE → RENDER → INSPECT → VALIDATE → CORRECT → REGENERATE.
+
+Jika schematic terlalu padat:
+
+- Perbesar canvas.
+- Tambah wiring corridor.
+- Reposition functional group.
+- Perbaiki symbol orientation.
+- Perbaiki label placement.
+- Gunakan net labels secara terkontrol.
+
+Jangan memecah schematic menjadi beberapa sheet.
+
+Jika PDF memiliki beberapa halaman:
+
+- Perbaiki page setup.
+- Perbaiki drawing bounds.
+- Perbaiki export configuration.
+- Perbesar page size jika diperlukan.
+- Ekspor ulang.
+
+Jangan menyatukan beberapa halaman PDF menjadi satu halaman melalui kolase.
+
+Jika native EasyEDA memiliki beberapa schematic sheet:
+
+- Identifikasi penyebab.
+- Lakukan flattening yang benar.
+- Periksa net scope.
+- Hilangkan sheet yang tidak diperlukan setelah connectivity berhasil direpresentasikan pada single sheet.
+- Validasi ulang.
+
+Jika terdapat koneksi yang hilang setelah flattening, jangan menyerahkan hasil sebelum masalah tersebut dilaporkan dan ditangani.
+
+---
+
+## 64. BLOCKER AND CLARIFICATION POLICY
+
+Jangan mengajukan pertanyaan yang jawabannya sudah tersedia dalam project.
+
+Lakukan audit terlebih dahulu.
+
+Jika masih terdapat informasi yang tidak diketahui dan dapat mengubah topology secara material, ajukan pertanyaan yang terfokus.
+
+Contoh:
+
+- Exact external module model.
+- Actual connector pinout.
+- Actual relay contact wiring.
+- Actual current transformer placement.
+- Actual connection between boards.
+- Actual hardware revision.
+- Missing datasheet.
+- Missing EasyEDA editor access.
+
+Jangan menghentikan seluruh pekerjaan hanya karena satu informasi belum tersedia.
+
+Lanjutkan bagian yang sudah dapat diverifikasi.
+
+Tandai affected interface sebagai UNKNOWN atau HOLD.
+
+Jika terdapat keterbatasan software yang benar-benar mencegah pembuatan satu sheet, laporkan:
+
+- Tool yang digunakan.
+- Software version.
+- Operation yang dicoba.
+- Error message.
+- Documented limitation.
+- Alternative tools yang diuji.
+- Hasil parsial yang tersedia.
+
+Jangan secara diam-diam mengganti requirement satu sheet dengan multi-sheet.
+
+---
+
+## 65. DEFINITION OF DONE
+
+Pekerjaan dianggap selesai hanya jika tersedia:
+
+1. Satu unified electrical schematic.
+
+2. Satu native EasyEDA project.
+
+3. Satu schematic document.
+
+4. Satu schematic sheet.
+
+5. Satu halaman PDF utama.
+
+6. Satu SVG yang memuat seluruh schematic.
+
+7. Satu PNG yang memuat seluruh schematic.
+
+8. Seluruh komponen elektronik yang terverifikasi.
+
+9. Seluruh pin yang relevan.
+
+10. Seluruh hubungan internal PCB.
+
+11. Seluruh hubungan antar-PCB yang terverifikasi.
+
+12. Seluruh koneksi sensor yang terverifikasi.
+
+13. Seluruh koneksi actuator yang terverifikasi.
+
+14. Seluruh jalur distribusi daya yang terverifikasi.
+
+15. Seluruh external wiring yang terverifikasi.
+
+16. Seluruh connector pinout yang relevan.
+
+17. Seluruh electrical domain.
+
+18. Seluruh unresolved issue yang telah ditandai.
+
+19. Native netlist.
+
+20. Netlist comparison report.
+
+21. Native project reopen test.
+
+22. PDF page count verification.
+
+23. Visual QA report.
+
+24. Source integrity report.
+
+25. Engineering issue register.
+
+Pekerjaan tidak dapat dianggap selesai hanya karena:
+
+- File PDF berhasil dibuat.
+- File EasyEDA berhasil dibuat.
+- Gambar terlihat profesional.
+- Semua gambar berada dalam satu halaman.
+- Semua komponen terlihat dalam satu canvas.
+
+Konektivitas harus benar-benar terintegrasi dan tervalidasi.
+
+Jika masih terdapat unresolved hardware connection, gunakan status yang sesuai:
+
+UNIFIED DOCUMENTATION GENERATED — ENGINEERING HOLD.
+
+Jangan menyatakan siap dirakit atau diberi tegangan apabila masalah kritis belum diselesaikan.
+
+---
+
+## 66. FINAL DELIVERY REPORT
+
+Setelah seluruh pekerjaan selesai, berikan laporan dalam Bahasa Indonesia.
+
+Laporan wajib memuat:
+
+- Source revision.
+- Source files.
+- EasyEDA version.
+- EasyEDA MCP yang benar-benar digunakan.
+- Official CLI yang benar-benar digunakan.
+- Software dan library yang digunakan.
+- Native project format.
+- Native project path.
+- Native schematic document count.
+- Native schematic sheet count.
+- PDF page count.
+- PDF page size.
+- Canvas dimensions apabila tersedia.
+- Total electrical components.
+- Total devices.
+- Total electrical pins.
+- Total connectors.
+- Total nets.
+- Total native wires.
+- Total verified external wires.
+- Total unresolved connections.
+- Total engineering issues.
+- Netlist equivalence result.
+- ERC result.
+- Native project reopen result.
+- Visual QA result.
+- Source integrity result.
+- Electrical safety status.
+
+Berikan path aktual untuk:
+
+`SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.pdf`
+
+`SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.svg`
+
+`SMART_PLUG_UNIFIED_SYSTEM_SCHEMATIC.png`
+
+Native EasyEDA project.
+
+Validation report.
+
+Netlist comparison.
+
+Engineering issue register.
+
+Pastikan file tersebut benar-benar tersedia.
+
+Jangan memberikan daftar file yang baru direncanakan.
+
+---
+
+## 67. FINAL EXECUTION DIRECTIVE
+
+Mulai pekerjaan sekarang.
+
+Jangan berhenti pada implementation plan.
+
+Lakukan seluruh proses:
+
+DISCOVER SOURCE FILES
+
+→ AUDIT EXISTING SCHEMATICS
+
+→ VERIFY HARDWARE REVISION
+
+→ EXTRACT COMPONENTS
+
+→ EXTRACT PINS
+
+→ EXTRACT NETS
+
+→ EXTRACT EXTERNAL CONNECTIONS
+
+→ NORMALIZE REFERENCES
+
+→ BUILD CANONICAL CONNECTIVITY
+
+→ FLATTEN MULTI-SHEET SCHEMATIC
+
+→ REMOVE FALSE DUPLICATION
+
+→ INTEGRATE VERIFIED ELECTRICAL CONNECTIONS
+
+→ PLAN SINGLE LARGE CANVAS
+
+→ CREATE NATIVE EASYEDA SYMBOLS
+
+→ CREATE NATIVE ELECTRICAL WIRES
+
+→ CREATE JUNCTIONS
+
+→ CREATE FUNCTIONAL BOUNDARIES
+
+→ GENERATE ONE CONTINUOUS SCHEMATIC
+
+→ VALIDATE NATIVE NETLIST
+
+→ RUN ERC IF AVAILABLE
+
+→ SAVE NATIVE PROJECT
+
+→ REOPEN NATIVE PROJECT
+
+→ VERIFY EXACTLY ONE SCHEMATIC SHEET
+
+→ EXPORT ONE-PAGE VECTOR PDF
+
+→ EXPORT SVG
+
+→ EXPORT HIGH-RESOLUTION PNG
+
+→ VERIFY EXACTLY ONE PDF PAGE
+
+→ INSPECT ENTIRE DRAWING
+
+→ CORRECT VISUAL AND ELECTRICAL ISSUES
+
+→ REGENERATE
+
+→ FINALIZE.
+
+Ingat bahwa hasil yang saya inginkan bukan sekumpulan schematic yang ditempel menjadi satu.
+
+Saya menginginkan satu skematik elektronik besar, lengkap, utuh, profesional, dan terintegrasi secara elektris.
+
+Seluruh rangkaian harus berada pada satu halaman PDF dan satu schematic sheet atau canvas EasyEDA.
+
+Seluruh komponen yang menjadi bagian dari desain aktual harus terlihat.
+
+Seluruh koneksi yang terverifikasi harus dapat ditelusuri.
+
+Seluruh pin yang relevan harus diketahui.
+
+Seluruh jalur wiring eksternal harus dapat dipahami.
+
+Seluruh electrical domain harus dipertahankan.
+
+Tidak boleh ada komponen yang hilang hanya karena keterbatasan ruang.
+
+Tidak boleh ada koneksi yang dibuat berdasarkan imajinasi.
+
+Tidak boleh ada graphical wire yang disamarkan sebagai electrical wire.
+
+Tidak boleh ada multi-sheet schematic dalam deliverable utama.
+
+Tidak boleh ada PDF dengan lebih dari satu halaman dalam deliverable utama.
+
+Jika terdapat keterbatasan teknis, laporkan secara transparan dan jangan memalsukan keberhasilan.
+
+Prioritaskan akurasi, kelengkapan, konektivitas, keterbacaan, dan kualitas engineering.
+
+Laksanakan pekerjaan hingga menghasilkan file aktual yang dapat saya buka, perbesar, periksa, edit, dan gunakan sebagai referensi teknis untuk memahami seluruh sistem Smart Plug.

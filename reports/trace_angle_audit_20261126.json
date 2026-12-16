@@ -1,0 +1,556 @@
+{
+  "generated_at": "2026-11-26",
+  "note": "Corner-angle screen only. 90-degree corners are generally acceptable for 50 Hz mains, DC, and low-speed signals; acute (<80 deg) corners are the DFM concern.",
+  "boards": [
+    {
+      "board": "psu",
+      "file": "hardware\\kicad\\psu_rev_d.kicad_pcb",
+      "corners_total": 16,
+      "trace_bends_excluding_pads_vias": 14,
+      "overlap_lt_10": 0,
+      "acute_10_80": 0,
+      "right_80_100": 14,
+      "other_100_170": 0,
+      "straight_ge_170": 0,
+      "right_by_net": {
+        "+5V": 2,
+        "+5V_PRE": 1,
+        "GND": 2,
+        "L_FUSED": 2,
+        "L_IN": 1,
+        "L_LOAD": 4,
+        "N_MAINS": 2
+      },
+      "acute_by_net": {},
+      "overlap_by_net": {},
+      "right_on_mains": [
+        {
+          "net": "L_IN",
+          "layer": "F.Cu",
+          "x": 43.5,
+          "y": 62.0,
+          "angle_deg": 90.0,
+          "width_mm": 2.5,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "N_MAINS",
+          "layer": "F.Cu",
+          "x": 23.5,
+          "y": 62.0,
+          "angle_deg": 90.0,
+          "width_mm": 2.5,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "N_MAINS",
+          "layer": "F.Cu",
+          "x": 23.5,
+          "y": 5.0,
+          "angle_deg": 90.0,
+          "width_mm": 2.5,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "L_FUSED",
+          "layer": "F.Cu",
+          "x": 27.0,
+          "y": 45.5,
+          "angle_deg": 90.0,
+          "width_mm": 1.5,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "L_FUSED",
+          "layer": "F.Cu",
+          "x": 43.5,
+          "y": 45.5,
+          "angle_deg": 90.0,
+          "width_mm": 1.5,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "L_LOAD",
+          "layer": "F.Cu",
+          "x": 38.0,
+          "y": 4.0,
+          "angle_deg": 90.0,
+          "width_mm": 2.5,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "L_LOAD",
+          "layer": "F.Cu",
+          "x": 42.0,
+          "y": 34.0,
+          "angle_deg": 90.0,
+          "width_mm": 2.5,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "L_LOAD",
+          "layer": "F.Cu",
+          "x": 42.0,
+          "y": 18.5,
+          "angle_deg": 90.0,
+          "width_mm": 2.5,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "L_LOAD",
+          "layer": "F.Cu",
+          "x": 38.0,
+          "y": 34.0,
+          "angle_deg": 90.0,
+          "width_mm": 2.5,
+          "at_pad": false,
+          "at_via": false
+        }
+      ],
+      "right_on_power": [
+        {
+          "net": "+5V_PRE",
+          "layer": "F.Cu",
+          "x": 12.0,
+          "y": 30.5,
+          "angle_deg": 90.0,
+          "width_mm": 1.0,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 2.0,
+          "y": 55.0,
+          "angle_deg": 90.0,
+          "width_mm": 1.0,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 2.0,
+          "y": 12.0,
+          "angle_deg": 90.0,
+          "width_mm": 1.0,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "GND",
+          "layer": "F.Cu",
+          "x": 9.2,
+          "y": 12.0,
+          "angle_deg": 90.0,
+          "width_mm": 1.0,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "GND",
+          "layer": "F.Cu",
+          "x": 9.2,
+          "y": 55.0,
+          "angle_deg": 90.0,
+          "width_mm": 1.0,
+          "at_pad": false,
+          "at_via": false
+        }
+      ],
+      "acute_details": [],
+      "overlap_details": []
+    },
+    {
+      "board": "carrier",
+      "file": "hardware\\kicad\\smartplug.kicad_pcb",
+      "corners_total": 74,
+      "trace_bends_excluding_pads_vias": 74,
+      "overlap_lt_10": 1,
+      "acute_10_80": 0,
+      "right_80_100": 73,
+      "other_100_170": 0,
+      "straight_ge_170": 0,
+      "right_by_net": {
+        "+3V3": 3,
+        "+5V": 31,
+        "BUTTON": 7,
+        "PZEM_RX_3V3": 3,
+        "PZEM_RX_5V": 10,
+        "PZEM_TX_3V3": 3,
+        "PZEM_TX_5V": 1,
+        "RELAY_CTRL": 9,
+        "RELAY_GATE": 6
+      },
+      "acute_by_net": {},
+      "overlap_by_net": {
+        "+5V": 1
+      },
+      "right_on_mains": [],
+      "right_on_power": [
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 53.0,
+          "y": 42.0,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 53.0,
+          "y": 56.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 88.0,
+          "y": 16.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 88.0,
+          "y": 23.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 61.5,
+          "y": 4.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 74.5,
+          "y": 39.0,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 73.5,
+          "y": 39.0,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 74.5,
+          "y": 51.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 74.5,
+          "y": 40.0,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 58.5,
+          "y": 56.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 82.0,
+          "y": 23.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 82.0,
+          "y": 32.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 58.5,
+          "y": 65.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 60.5,
+          "y": 62.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 55.0,
+          "y": 43.0,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 54.0,
+          "y": 43.0,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 75.5,
+          "y": 34.0,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 84.0,
+          "y": 4.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 69.5,
+          "y": 57.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 69.5,
+          "y": 51.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 75.5,
+          "y": 40.0,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 61.5,
+          "y": 64.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 65.0,
+          "y": 64.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 55.0,
+          "y": 50.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 73.5,
+          "y": 50.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 54.0,
+          "y": 55.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 74.5,
+          "y": 32.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 65.0,
+          "y": 57.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 84.0,
+          "y": 16.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 61.5,
+          "y": 65.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+5V",
+          "layer": "B.Cu",
+          "x": 76.0,
+          "y": 33.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+3V3",
+          "layer": "F.Cu",
+          "x": 19.0,
+          "y": 53.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+3V3",
+          "layer": "F.Cu",
+          "x": 13.0,
+          "y": 31.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        },
+        {
+          "net": "+3V3",
+          "layer": "F.Cu",
+          "x": 19.0,
+          "y": 31.5,
+          "angle_deg": 90.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        }
+      ],
+      "acute_details": [],
+      "overlap_details": [
+        {
+          "net": "+5V",
+          "layer": "F.Cu",
+          "x": 55.0,
+          "y": 42.5,
+          "angle_deg": 0.0,
+          "width_mm": 0.6,
+          "at_pad": false,
+          "at_via": false
+        }
+      ]
+    }
+  ]
+}

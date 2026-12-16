@@ -23,6 +23,9 @@ connectors:
   X1:
     type: Type F socket output (16 A class)
     pinlabels: [L, N, PE]
+  PE1:
+    type: Chassis PE stud (M4, dedicated bonding point, tool-access)
+    pinlabels: [PE]
   PSU_J5:
     type: PSU 5 V OUT1 (carrier)
     pinlabels: [+5V, GND]
@@ -34,7 +37,7 @@ connectors:
     pinlabels: [+5V, GND]
   J3:
     type: Carrier relay connector (JST-XH 4)
-    pinlabels: [+5V, GND, RELAY_IN1, RELAY_IN2]
+    pinlabels: [NC, GND, RELAY_IN1, RELAY_IN2]
 cables:
   WL:
     gauge: 1.5 mm2
@@ -46,9 +49,14 @@ cables:
     length: 0.20 m
     wirecount: 1
     color: BU
-  WPE:
+  WPE_IN:
     gauge: 1.5 mm2
     length: 0.20 m
+    wirecount: 1
+    color: GNYE
+  WPE_OUT:
+    gauge: 1.5 mm2
+    length: 0.15 m
     wirecount: 1
     color: GNYE
   WL_OUT:
@@ -96,7 +104,8 @@ connections:
   - [PS2: N, WN_OUT: [1], K1: COM2]
   - [K1: NO1, WOUT_L: [1], X1: L]
   - [K1: NO2, WOUT_N: [1], X1: N]
-  - [P1: PE, WPE: [1], X1: PE]
+  - [P1: PE, WPE_IN: [1], PE1: PE]
+  - [PE1: PE, WPE_OUT: [1], X1: PE]
   - [PSU_J5: [+5V, GND], W5V_CARRIER: [1, 2], J8: [+5V, GND]]
   - [PSU_J6: [+5V, GND], W5V_RELAY: [1, 2], K1: [VCC, GND]]
   - [J3: [RELAY_IN1, RELAY_IN2], WRELAY: [1, 2], K1: [IN1, IN2]]
